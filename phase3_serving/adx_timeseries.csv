@@ -1,0 +1,516 @@
+﻿event_timestamp,category,event_count
+"12/1/2026, 12:00:00 AM",Smartphones,5
+"12/1/2026, 12:00:00 AM",Smart Watches,1
+"12/1/2026, 12:00:00 AM",Tablets,2
+"12/2/2026, 12:00:00 AM",Laptops,3
+"12/2/2026, 12:00:00 AM",Smartphones,1
+"12/2/2026, 12:00:00 AM",Tablets,2
+"12/2/2026, 12:00:00 AM",Headphones,2
+"12/3/2026, 12:00:00 AM",Tablets,2
+"12/3/2026, 12:00:00 AM",Smartphones,2
+"12/3/2026, 12:00:00 AM",Smart Watches,1
+"12/3/2026, 12:00:00 AM",Headphones,2
+"12/3/2026, 12:00:00 AM",Laptops,1
+"12/4/2026, 12:00:00 AM",Headphones,2
+"12/4/2026, 12:00:00 AM",Laptops,1
+"12/4/2026, 12:00:00 AM",Tablets,2
+"12/4/2026, 12:00:00 AM",Smartphones,2
+"12/4/2026, 12:00:00 AM",Smart Watches,1
+"12/5/2026, 12:00:00 AM",Tablets,2
+"12/5/2026, 12:00:00 AM",Smartphones,3
+"12/5/2026, 12:00:00 AM",Headphones,1
+"12/5/2026, 12:00:00 AM",Laptops,1
+"12/5/2026, 12:00:00 AM",Smart Watches,1
+"12/6/2026, 12:00:00 AM",Smart Watches,3
+"12/6/2026, 12:00:00 AM",Tablets,2
+"12/6/2026, 12:00:00 AM",Headphones,1
+"12/6/2026, 12:00:00 AM",Smartphones,1
+"12/6/2026, 12:00:00 AM",Laptops,1
+"12/7/2026, 12:00:00 AM",Smart Watches,3
+"12/7/2026, 12:00:00 AM",Smartphones,3
+"12/7/2026, 12:00:00 AM",Laptops,1
+"12/7/2026, 12:00:00 AM",Tablets,1
+"12/8/2026, 12:00:00 AM",Smart Watches,2
+"12/8/2026, 12:00:00 AM",Laptops,2
+"12/8/2026, 12:00:00 AM",Tablets,3
+"12/8/2026, 12:00:00 AM",Headphones,1
+"12/9/2026, 12:00:00 AM",Smartphones,2
+"12/9/2026, 12:00:00 AM",Smart Watches,5
+"12/9/2026, 12:00:00 AM",Tablets,1
+"12/10/2026, 12:00:00 AM",Headphones,1
+"12/10/2026, 12:00:00 AM",Smart Watches,1
+"12/10/2026, 12:00:00 AM",Tablets,3
+"12/10/2026, 12:00:00 AM",Smartphones,3
+"12/11/2026, 12:00:00 AM",Headphones,1
+"12/11/2026, 12:00:00 AM",Smart Watches,2
+"12/11/2026, 12:00:00 AM",Tablets,3
+"12/11/2026, 12:00:00 AM",Smartphones,1
+"12/11/2026, 12:00:00 AM",Laptops,1
+"12/12/2026, 12:00:00 AM",Headphones,3
+"12/12/2026, 12:00:00 AM",Laptops,1
+"12/12/2026, 12:00:00 AM",Smart Watches,2
+"12/12/2026, 12:00:00 AM",Tablets,1
+"12/12/2026, 12:00:00 AM",Smartphones,1
+"12/13/2026, 12:00:00 AM",Headphones,5
+"12/13/2026, 12:00:00 AM",Smart Watches,2
+"12/13/2026, 12:00:00 AM",Laptops,1
+"12/14/2026, 12:00:00 AM",Smart Watches,2
+"12/14/2026, 12:00:00 AM",Headphones,2
+"12/14/2026, 12:00:00 AM",Laptops,3
+"12/14/2026, 12:00:00 AM",Tablets,1
+"12/15/2026, 12:00:00 AM",Headphones,2
+"12/15/2026, 12:00:00 AM",Smart Watches,2
+"12/15/2026, 12:00:00 AM",Smartphones,1
+"12/15/2026, 12:00:00 AM",Laptops,2
+"12/15/2026, 12:00:00 AM",Tablets,1
+"12/16/2026, 12:00:00 AM",Headphones,2
+"12/16/2026, 12:00:00 AM",Laptops,3
+"12/16/2026, 12:00:00 AM",Tablets,2
+"12/16/2026, 12:00:00 AM",Smartphones,1
+"12/17/2026, 12:00:00 AM",Smartphones,4
+"12/17/2026, 12:00:00 AM",Smart Watches,1
+"12/17/2026, 12:00:00 AM",Laptops,2
+"12/17/2026, 12:00:00 AM",Headphones,1
+"12/18/2026, 12:00:00 AM",Headphones,2
+"12/18/2026, 12:00:00 AM",Smart Watches,2
+"12/18/2026, 12:00:00 AM",Tablets,2
+"12/18/2026, 12:00:00 AM",Smartphones,2
+"12/19/2026, 12:00:00 AM",Smartphones,3
+"12/19/2026, 12:00:00 AM",Smart Watches,2
+"12/19/2026, 12:00:00 AM",Tablets,1
+"12/19/2026, 12:00:00 AM",Laptops,1
+"12/19/2026, 12:00:00 AM",Headphones,1
+"12/20/2026, 12:00:00 AM",Laptops,2
+"12/20/2026, 12:00:00 AM",Smartphones,4
+"12/20/2026, 12:00:00 AM",Smart Watches,2
+"12/21/2026, 12:00:00 AM",Tablets,2
+"12/21/2026, 12:00:00 AM",Headphones,3
+"12/21/2026, 12:00:00 AM",Laptops,1
+"12/21/2026, 12:00:00 AM",Smart Watches,2
+"12/22/2026, 12:00:00 AM",Tablets,1
+"12/22/2026, 12:00:00 AM",Smartphones,3
+"12/22/2026, 12:00:00 AM",Headphones,3
+"12/22/2026, 12:00:00 AM",Smart Watches,1
+"12/23/2026, 12:00:00 AM",Headphones,3
+"12/23/2026, 12:00:00 AM",Tablets,1
+"12/23/2026, 12:00:00 AM",Laptops,2
+"12/23/2026, 12:00:00 AM",Smart Watches,1
+"12/23/2026, 12:00:00 AM",Smartphones,1
+"12/24/2026, 12:00:00 AM",Smartphones,1
+"12/24/2026, 12:00:00 AM",Laptops,3
+"12/24/2026, 12:00:00 AM",Smart Watches,1
+"12/24/2026, 12:00:00 AM",Tablets,2
+"12/24/2026, 12:00:00 AM",Headphones,1
+"12/25/2026, 12:00:00 AM",Smart Watches,3
+"12/25/2026, 12:00:00 AM",Headphones,3
+"12/25/2026, 12:00:00 AM",Smartphones,1
+"12/25/2026, 12:00:00 AM",Laptops,1
+"12/26/2026, 12:00:00 AM",Tablets,3
+"12/26/2026, 12:00:00 AM",Laptops,2
+"12/26/2026, 12:00:00 AM",Headphones,1
+"12/26/2026, 12:00:00 AM",Smart Watches,1
+"12/26/2026, 12:00:00 AM",Smartphones,1
+"12/27/2026, 12:00:00 AM",Laptops,3
+"12/27/2026, 12:00:00 AM",Headphones,3
+"12/27/2026, 12:00:00 AM",Tablets,2
+"12/28/2026, 12:00:00 AM",Headphones,5
+"12/28/2026, 12:00:00 AM",Tablets,1
+"12/28/2026, 12:00:00 AM",Laptops,1
+"12/28/2026, 12:00:00 AM",Smart Watches,1
+"12/29/2026, 12:00:00 AM",Smart Watches,1
+"12/29/2026, 12:00:00 AM",Headphones,2
+"12/29/2026, 12:00:00 AM",Tablets,3
+"12/29/2026, 12:00:00 AM",Smartphones,1
+"12/29/2026, 12:00:00 AM",Laptops,1
+"12/30/2026, 12:00:00 AM",Smart Watches,3
+"12/30/2026, 12:00:00 AM",Smartphones,2
+"12/30/2026, 12:00:00 AM",Headphones,2
+"12/30/2026, 12:00:00 AM",Tablets,1
+"12/31/2026, 12:00:00 AM",Headphones,1
+"12/31/2026, 12:00:00 AM",Smartphones,5
+"12/31/2026, 12:00:00 AM",Smart Watches,1
+"12/31/2026, 12:00:00 AM",Tablets,1
+"1/1/2027, 12:00:00 AM",Smartphones,4
+"1/1/2027, 12:00:00 AM",Laptops,1
+"1/1/2027, 12:00:00 AM",Headphones,2
+"1/1/2027, 12:00:00 AM",Smart Watches,1
+"1/2/2027, 12:00:00 AM",Smartphones,3
+"1/2/2027, 12:00:00 AM",Smart Watches,1
+"1/2/2027, 12:00:00 AM",Laptops,1
+"1/2/2027, 12:00:00 AM",Headphones,3
+"1/3/2027, 12:00:00 AM",Smartphones,3
+"1/3/2027, 12:00:00 AM",Headphones,3
+"1/3/2027, 12:00:00 AM",Laptops,1
+"1/3/2027, 12:00:00 AM",Smart Watches,1
+"1/4/2027, 12:00:00 AM",Laptops,3
+"1/4/2027, 12:00:00 AM",Tablets,4
+"1/4/2027, 12:00:00 AM",Headphones,1
+"1/5/2027, 12:00:00 AM",Laptops,1
+"1/5/2027, 12:00:00 AM",Smartphones,4
+"1/5/2027, 12:00:00 AM",Smart Watches,2
+"1/5/2027, 12:00:00 AM",Tablets,1
+"1/6/2027, 12:00:00 AM",Headphones,5
+"1/6/2027, 12:00:00 AM",Smart Watches,1
+"1/6/2027, 12:00:00 AM",Smartphones,2
+"1/7/2027, 12:00:00 AM",Laptops,2
+"1/7/2027, 12:00:00 AM",Tablets,1
+"1/7/2027, 12:00:00 AM",Headphones,2
+"1/7/2027, 12:00:00 AM",Smartphones,1
+"1/7/2027, 12:00:00 AM",Smart Watches,2
+"1/8/2027, 12:00:00 AM",Laptops,2
+"1/8/2027, 12:00:00 AM",Headphones,3
+"1/8/2027, 12:00:00 AM",Smart Watches,3
+"1/9/2027, 12:00:00 AM",Laptops,4
+"1/9/2027, 12:00:00 AM",Smart Watches,1
+"1/9/2027, 12:00:00 AM",Headphones,3
+"1/10/2027, 12:00:00 AM",Headphones,1
+"1/10/2027, 12:00:00 AM",Tablets,3
+"1/10/2027, 12:00:00 AM",Laptops,4
+"1/11/2027, 12:00:00 AM",Smartphones,2
+"1/11/2027, 12:00:00 AM",Smart Watches,4
+"1/11/2027, 12:00:00 AM",Laptops,2
+"1/12/2027, 12:00:00 AM",Tablets,1
+"1/12/2027, 12:00:00 AM",Smartphones,3
+"1/12/2027, 12:00:00 AM",Headphones,2
+"1/12/2027, 12:00:00 AM",Laptops,1
+"1/12/2027, 12:00:00 AM",Smart Watches,1
+"1/13/2027, 12:00:00 AM",Headphones,2
+"1/13/2027, 12:00:00 AM",Smartphones,2
+"1/13/2027, 12:00:00 AM",Tablets,2
+"1/13/2027, 12:00:00 AM",Laptops,2
+"1/14/2027, 12:00:00 AM",Headphones,3
+"1/14/2027, 12:00:00 AM",Smart Watches,2
+"1/14/2027, 12:00:00 AM",Laptops,2
+"1/14/2027, 12:00:00 AM",Tablets,1
+"1/15/2027, 12:00:00 AM",Laptops,2
+"1/15/2027, 12:00:00 AM",Smart Watches,4
+"1/15/2027, 12:00:00 AM",Headphones,1
+"1/15/2027, 12:00:00 AM",Smartphones,1
+"1/16/2027, 12:00:00 AM",Tablets,2
+"1/16/2027, 12:00:00 AM",Headphones,2
+"1/16/2027, 12:00:00 AM",Smartphones,1
+"1/16/2027, 12:00:00 AM",Laptops,1
+"1/16/2027, 12:00:00 AM",Smart Watches,2
+"1/17/2027, 12:00:00 AM",Tablets,3
+"1/17/2027, 12:00:00 AM",Smartphones,2
+"1/17/2027, 12:00:00 AM",Headphones,2
+"1/17/2027, 12:00:00 AM",Smart Watches,1
+"1/18/2027, 12:00:00 AM",Tablets,2
+"1/18/2027, 12:00:00 AM",Headphones,1
+"1/18/2027, 12:00:00 AM",Smart Watches,2
+"1/18/2027, 12:00:00 AM",Smartphones,3
+"1/19/2027, 12:00:00 AM",Tablets,2
+"1/19/2027, 12:00:00 AM",Smartphones,2
+"1/19/2027, 12:00:00 AM",Smart Watches,2
+"1/19/2027, 12:00:00 AM",Laptops,2
+"1/20/2027, 12:00:00 AM",Headphones,2
+"1/20/2027, 12:00:00 AM",Tablets,3
+"1/20/2027, 12:00:00 AM",Smart Watches,1
+"1/20/2027, 12:00:00 AM",Laptops,1
+"1/20/2027, 12:00:00 AM",Smartphones,1
+"1/21/2027, 12:00:00 AM",Smartphones,1
+"1/21/2027, 12:00:00 AM",Headphones,3
+"1/21/2027, 12:00:00 AM",Tablets,1
+"1/21/2027, 12:00:00 AM",Smart Watches,3
+"1/22/2027, 12:00:00 AM",Smart Watches,3
+"1/22/2027, 12:00:00 AM",Laptops,2
+"1/22/2027, 12:00:00 AM",Smartphones,2
+"1/22/2027, 12:00:00 AM",Tablets,1
+"1/23/2027, 12:00:00 AM",Smartphones,2
+"1/23/2027, 12:00:00 AM",Laptops,2
+"1/23/2027, 12:00:00 AM",Headphones,2
+"1/23/2027, 12:00:00 AM",Smart Watches,1
+"1/23/2027, 12:00:00 AM",Tablets,1
+"1/24/2027, 12:00:00 AM",Tablets,4
+"1/24/2027, 12:00:00 AM",Smart Watches,2
+"1/24/2027, 12:00:00 AM",Headphones,1
+"1/24/2027, 12:00:00 AM",Laptops,1
+"1/25/2027, 12:00:00 AM",Smartphones,2
+"1/25/2027, 12:00:00 AM",Smart Watches,1
+"1/25/2027, 12:00:00 AM",Headphones,3
+"1/25/2027, 12:00:00 AM",Laptops,1
+"1/25/2027, 12:00:00 AM",Tablets,1
+"1/26/2027, 12:00:00 AM",Tablets,1
+"1/26/2027, 12:00:00 AM",Smart Watches,5
+"1/26/2027, 12:00:00 AM",Headphones,1
+"1/26/2027, 12:00:00 AM",Smartphones,1
+"1/27/2027, 12:00:00 AM",Smartphones,3
+"1/27/2027, 12:00:00 AM",Laptops,3
+"1/27/2027, 12:00:00 AM",Tablets,2
+"1/28/2027, 12:00:00 AM",Tablets,3
+"1/28/2027, 12:00:00 AM",Smartphones,1
+"1/28/2027, 12:00:00 AM",Smart Watches,2
+"1/28/2027, 12:00:00 AM",Laptops,2
+"1/29/2027, 12:00:00 AM",Tablets,2
+"1/29/2027, 12:00:00 AM",Headphones,1
+"1/29/2027, 12:00:00 AM",Smartphones,3
+"1/29/2027, 12:00:00 AM",Laptops,2
+"1/30/2027, 12:00:00 AM",Headphones,1
+"1/30/2027, 12:00:00 AM",Smart Watches,3
+"1/30/2027, 12:00:00 AM",Smartphones,1
+"1/30/2027, 12:00:00 AM",Laptops,2
+"1/30/2027, 12:00:00 AM",Tablets,1
+"1/31/2027, 12:00:00 AM",Tablets,1
+"1/31/2027, 12:00:00 AM",Laptops,1
+"1/31/2027, 12:00:00 AM",Smart Watches,3
+"1/31/2027, 12:00:00 AM",Headphones,2
+"1/31/2027, 12:00:00 AM",Smartphones,1
+"2/1/2027, 12:00:00 AM",Smartphones,2
+"2/1/2027, 12:00:00 AM",Tablets,1
+"2/1/2027, 12:00:00 AM",Laptops,3
+"2/1/2027, 12:00:00 AM",Headphones,1
+"2/1/2027, 12:00:00 AM",Smart Watches,1
+"2/2/2027, 12:00:00 AM",Smartphones,2
+"2/2/2027, 12:00:00 AM",Headphones,4
+"2/2/2027, 12:00:00 AM",Smart Watches,1
+"2/2/2027, 12:00:00 AM",Tablets,1
+"2/3/2027, 12:00:00 AM",Headphones,2
+"2/3/2027, 12:00:00 AM",Tablets,4
+"2/3/2027, 12:00:00 AM",Laptops,2
+"2/4/2027, 12:00:00 AM",Smartphones,3
+"2/4/2027, 12:00:00 AM",Tablets,4
+"2/4/2027, 12:00:00 AM",Headphones,1
+"2/5/2027, 12:00:00 AM",Smartphones,2
+"2/5/2027, 12:00:00 AM",Tablets,2
+"2/5/2027, 12:00:00 AM",Smart Watches,2
+"2/5/2027, 12:00:00 AM",Laptops,1
+"2/5/2027, 12:00:00 AM",Headphones,1
+"2/6/2027, 12:00:00 AM",Headphones,3
+"2/6/2027, 12:00:00 AM",Smartphones,2
+"2/6/2027, 12:00:00 AM",Laptops,2
+"2/6/2027, 12:00:00 AM",Smart Watches,1
+"2/7/2027, 12:00:00 AM",Smart Watches,2
+"2/7/2027, 12:00:00 AM",Headphones,1
+"2/7/2027, 12:00:00 AM",Laptops,2
+"2/7/2027, 12:00:00 AM",Tablets,2
+"2/7/2027, 12:00:00 AM",Smartphones,1
+"2/8/2027, 12:00:00 AM",Smart Watches,3
+"2/8/2027, 12:00:00 AM",Smartphones,1
+"2/8/2027, 12:00:00 AM",Laptops,3
+"2/8/2027, 12:00:00 AM",Tablets,1
+"2/9/2027, 12:00:00 AM",Smartphones,2
+"2/9/2027, 12:00:00 AM",Headphones,3
+"2/9/2027, 12:00:00 AM",Smart Watches,2
+"2/9/2027, 12:00:00 AM",Laptops,1
+"2/10/2027, 12:00:00 AM",Tablets,2
+"2/10/2027, 12:00:00 AM",Smartphones,1
+"2/10/2027, 12:00:00 AM",Laptops,2
+"2/10/2027, 12:00:00 AM",Smart Watches,2
+"2/10/2027, 12:00:00 AM",Headphones,1
+"2/11/2027, 12:00:00 AM",Tablets,2
+"2/11/2027, 12:00:00 AM",Smartphones,4
+"2/11/2027, 12:00:00 AM",Laptops,1
+"2/11/2027, 12:00:00 AM",Headphones,1
+"2/12/2027, 12:00:00 AM",Laptops,2
+"2/12/2027, 12:00:00 AM",Smartphones,3
+"2/12/2027, 12:00:00 AM",Smart Watches,1
+"2/12/2027, 12:00:00 AM",Headphones,2
+"2/13/2027, 12:00:00 AM",Tablets,1
+"2/13/2027, 12:00:00 AM",Smart Watches,3
+"2/13/2027, 12:00:00 AM",Smartphones,1
+"2/13/2027, 12:00:00 AM",Laptops,2
+"2/13/2027, 12:00:00 AM",Headphones,1
+"2/14/2027, 12:00:00 AM",Laptops,4
+"2/14/2027, 12:00:00 AM",Headphones,3
+"2/14/2027, 12:00:00 AM",Tablets,1
+"2/15/2027, 12:00:00 AM",Laptops,3
+"2/15/2027, 12:00:00 AM",Smart Watches,3
+"2/15/2027, 12:00:00 AM",Smartphones,2
+"2/16/2027, 12:00:00 AM",Smartphones,3
+"2/16/2027, 12:00:00 AM",Laptops,2
+"2/16/2027, 12:00:00 AM",Tablets,2
+"2/16/2027, 12:00:00 AM",Headphones,1
+"2/17/2027, 12:00:00 AM",Smartphones,3
+"2/17/2027, 12:00:00 AM",Headphones,2
+"2/17/2027, 12:00:00 AM",Smart Watches,2
+"2/17/2027, 12:00:00 AM",Tablets,1
+"2/18/2027, 12:00:00 AM",Headphones,1
+"2/18/2027, 12:00:00 AM",Laptops,6
+"2/18/2027, 12:00:00 AM",Smartphones,1
+"2/19/2027, 12:00:00 AM",Tablets,1
+"2/19/2027, 12:00:00 AM",Laptops,6
+"2/19/2027, 12:00:00 AM",Headphones,1
+"2/20/2027, 12:00:00 AM",Smartphones,1
+"2/20/2027, 12:00:00 AM",Headphones,2
+"2/20/2027, 12:00:00 AM",Laptops,3
+"2/20/2027, 12:00:00 AM",Smart Watches,1
+"2/20/2027, 12:00:00 AM",Tablets,1
+"2/21/2027, 12:00:00 AM",Smartphones,4
+"2/21/2027, 12:00:00 AM",Laptops,1
+"2/21/2027, 12:00:00 AM",Smart Watches,2
+"2/21/2027, 12:00:00 AM",Headphones,1
+"2/22/2027, 12:00:00 AM",Smartphones,3
+"2/22/2027, 12:00:00 AM",Tablets,2
+"2/22/2027, 12:00:00 AM",Laptops,2
+"2/22/2027, 12:00:00 AM",Headphones,1
+"2/23/2027, 12:00:00 AM",Headphones,2
+"2/23/2027, 12:00:00 AM",Smartphones,3
+"2/23/2027, 12:00:00 AM",Tablets,2
+"2/23/2027, 12:00:00 AM",Smart Watches,1
+"2/24/2027, 12:00:00 AM",Smart Watches,1
+"2/24/2027, 12:00:00 AM",Tablets,2
+"2/24/2027, 12:00:00 AM",Smartphones,3
+"2/24/2027, 12:00:00 AM",Laptops,1
+"2/24/2027, 12:00:00 AM",Headphones,1
+"2/25/2027, 12:00:00 AM",Smart Watches,4
+"2/25/2027, 12:00:00 AM",Headphones,4
+"2/26/2027, 12:00:00 AM",Laptops,3
+"2/26/2027, 12:00:00 AM",Tablets,3
+"2/26/2027, 12:00:00 AM",Headphones,1
+"2/26/2027, 12:00:00 AM",Smartphones,1
+"2/27/2027, 12:00:00 AM",Smartphones,1
+"2/27/2027, 12:00:00 AM",Headphones,2
+"2/27/2027, 12:00:00 AM",Smart Watches,1
+"2/27/2027, 12:00:00 AM",Laptops,3
+"2/27/2027, 12:00:00 AM",Tablets,1
+"2/28/2027, 12:00:00 AM",Smart Watches,4
+"2/28/2027, 12:00:00 AM",Headphones,1
+"2/28/2027, 12:00:00 AM",Smartphones,1
+"2/28/2027, 12:00:00 AM",Tablets,1
+"2/28/2027, 12:00:00 AM",Laptops,1
+"3/1/2027, 12:00:00 AM",Laptops,2
+"3/1/2027, 12:00:00 AM",Smartphones,3
+"3/1/2027, 12:00:00 AM",Tablets,2
+"3/1/2027, 12:00:00 AM",Smart Watches,1
+"3/2/2027, 12:00:00 AM",Tablets,1
+"3/2/2027, 12:00:00 AM",Smart Watches,3
+"3/2/2027, 12:00:00 AM",Headphones,2
+"3/2/2027, 12:00:00 AM",Smartphones,1
+"3/2/2027, 12:00:00 AM",Laptops,1
+"3/3/2027, 12:00:00 AM",Tablets,1
+"3/3/2027, 12:00:00 AM",Smart Watches,1
+"3/3/2027, 12:00:00 AM",Smartphones,2
+"3/3/2027, 12:00:00 AM",Laptops,2
+"3/3/2027, 12:00:00 AM",Headphones,2
+"3/4/2027, 12:00:00 AM",Smart Watches,2
+"3/4/2027, 12:00:00 AM",Smartphones,1
+"3/4/2027, 12:00:00 AM",Laptops,2
+"3/4/2027, 12:00:00 AM",Tablets,3
+"3/5/2027, 12:00:00 AM",Laptops,5
+"3/5/2027, 12:00:00 AM",Headphones,1
+"3/5/2027, 12:00:00 AM",Smartphones,2
+"3/6/2027, 12:00:00 AM",Laptops,1
+"3/6/2027, 12:00:00 AM",Headphones,2
+"3/6/2027, 12:00:00 AM",Smart Watches,2
+"3/6/2027, 12:00:00 AM",Tablets,2
+"3/6/2027, 12:00:00 AM",Smartphones,1
+"3/7/2027, 12:00:00 AM",Headphones,2
+"3/7/2027, 12:00:00 AM",Smartphones,3
+"3/7/2027, 12:00:00 AM",Smart Watches,1
+"3/7/2027, 12:00:00 AM",Tablets,2
+"3/8/2027, 12:00:00 AM",Laptops,6
+"3/8/2027, 12:00:00 AM",Tablets,2
+"3/9/2027, 12:00:00 AM",Tablets,1
+"3/9/2027, 12:00:00 AM",Smartphones,4
+"3/9/2027, 12:00:00 AM",Headphones,1
+"3/9/2027, 12:00:00 AM",Laptops,2
+"3/10/2027, 12:00:00 AM",Headphones,1
+"3/10/2027, 12:00:00 AM",Smartphones,2
+"3/10/2027, 12:00:00 AM",Smart Watches,2
+"3/10/2027, 12:00:00 AM",Tablets,2
+"3/10/2027, 12:00:00 AM",Laptops,1
+"3/11/2027, 12:00:00 AM",Laptops,2
+"3/11/2027, 12:00:00 AM",Headphones,3
+"3/11/2027, 12:00:00 AM",Smart Watches,3
+"3/12/2027, 12:00:00 AM",Smartphones,2
+"3/12/2027, 12:00:00 AM",Headphones,3
+"3/12/2027, 12:00:00 AM",Tablets,1
+"3/12/2027, 12:00:00 AM",Laptops,1
+"3/12/2027, 12:00:00 AM",Smart Watches,1
+"3/13/2027, 12:00:00 AM",Laptops,1
+"3/13/2027, 12:00:00 AM",Smart Watches,3
+"3/13/2027, 12:00:00 AM",Smartphones,1
+"3/13/2027, 12:00:00 AM",Headphones,1
+"3/13/2027, 12:00:00 AM",Tablets,2
+"3/14/2027, 12:00:00 AM",Smartphones,2
+"3/14/2027, 12:00:00 AM",Headphones,1
+"3/14/2027, 12:00:00 AM",Laptops,2
+"3/14/2027, 12:00:00 AM",Tablets,2
+"3/14/2027, 12:00:00 AM",Smart Watches,1
+"3/15/2027, 12:00:00 AM",Smartphones,3
+"3/15/2027, 12:00:00 AM",Headphones,2
+"3/15/2027, 12:00:00 AM",Smart Watches,3
+"3/16/2027, 12:00:00 AM",Smartphones,2
+"3/16/2027, 12:00:00 AM",Tablets,2
+"3/16/2027, 12:00:00 AM",Headphones,1
+"3/16/2027, 12:00:00 AM",Smart Watches,2
+"3/16/2027, 12:00:00 AM",Laptops,1
+"3/17/2027, 12:00:00 AM",Tablets,4
+"3/17/2027, 12:00:00 AM",Headphones,2
+"3/17/2027, 12:00:00 AM",Smartphones,1
+"3/17/2027, 12:00:00 AM",Smart Watches,1
+"3/18/2027, 12:00:00 AM",Tablets,2
+"3/18/2027, 12:00:00 AM",Smart Watches,1
+"3/18/2027, 12:00:00 AM",Headphones,1
+"3/18/2027, 12:00:00 AM",Laptops,3
+"3/18/2027, 12:00:00 AM",Smartphones,1
+"3/19/2027, 12:00:00 AM",Smart Watches,3
+"3/19/2027, 12:00:00 AM",Smartphones,3
+"3/19/2027, 12:00:00 AM",Laptops,2
+"3/20/2027, 12:00:00 AM",Laptops,2
+"3/20/2027, 12:00:00 AM",Tablets,2
+"3/20/2027, 12:00:00 AM",Headphones,2
+"3/20/2027, 12:00:00 AM",Smart Watches,1
+"3/20/2027, 12:00:00 AM",Smartphones,1
+"3/21/2027, 12:00:00 AM",Smartphones,2
+"3/21/2027, 12:00:00 AM",Headphones,2
+"3/21/2027, 12:00:00 AM",Laptops,3
+"3/21/2027, 12:00:00 AM",Smart Watches,1
+"3/22/2027, 12:00:00 AM",Laptops,2
+"3/22/2027, 12:00:00 AM",Smart Watches,2
+"3/22/2027, 12:00:00 AM",Headphones,1
+"3/22/2027, 12:00:00 AM",Tablets,1
+"3/22/2027, 12:00:00 AM",Smartphones,2
+"3/23/2027, 12:00:00 AM",Headphones,3
+"3/23/2027, 12:00:00 AM",Laptops,2
+"3/23/2027, 12:00:00 AM",Tablets,2
+"3/23/2027, 12:00:00 AM",Smartphones,1
+"3/24/2027, 12:00:00 AM",Smart Watches,4
+"3/24/2027, 12:00:00 AM",Laptops,2
+"3/24/2027, 12:00:00 AM",Smartphones,1
+"3/24/2027, 12:00:00 AM",Headphones,1
+"3/25/2027, 12:00:00 AM",Laptops,2
+"3/25/2027, 12:00:00 AM",Smart Watches,2
+"3/25/2027, 12:00:00 AM",Smartphones,2
+"3/25/2027, 12:00:00 AM",Headphones,1
+"3/25/2027, 12:00:00 AM",Tablets,1
+"3/26/2027, 12:00:00 AM",Laptops,4
+"3/26/2027, 12:00:00 AM",Headphones,2
+"3/26/2027, 12:00:00 AM",Smartphones,2
+"3/27/2027, 12:00:00 AM",Headphones,4
+"3/27/2027, 12:00:00 AM",Smart Watches,1
+"3/27/2027, 12:00:00 AM",Tablets,3
+"3/28/2027, 12:00:00 AM",Laptops,2
+"3/28/2027, 12:00:00 AM",Smartphones,3
+"3/28/2027, 12:00:00 AM",Tablets,1
+"3/28/2027, 12:00:00 AM",Headphones,2
+"3/29/2027, 12:00:00 AM",Headphones,3
+"3/29/2027, 12:00:00 AM",Laptops,2
+"3/29/2027, 12:00:00 AM",Smart Watches,2
+"3/29/2027, 12:00:00 AM",Smartphones,1
+"3/30/2027, 12:00:00 AM",Smart Watches,2
+"3/30/2027, 12:00:00 AM",Laptops,2
+"3/30/2027, 12:00:00 AM",Headphones,1
+"3/30/2027, 12:00:00 AM",Tablets,2
+"3/30/2027, 12:00:00 AM",Smartphones,1
+"3/31/2027, 12:00:00 AM",Laptops,1
+"3/31/2027, 12:00:00 AM",Smartphones,3
+"3/31/2027, 12:00:00 AM",Tablets,2
+"3/31/2027, 12:00:00 AM",Smart Watches,1
+"3/31/2027, 12:00:00 AM",Headphones,1
+"4/1/2027, 12:00:00 AM",Smartphones,1
+"4/1/2027, 12:00:00 AM",Smart Watches,3
+"4/1/2027, 12:00:00 AM",Tablets,2
+"4/1/2027, 12:00:00 AM",Laptops,2
+"4/2/2027, 12:00:00 AM",Headphones,5
+"4/2/2027, 12:00:00 AM",Smartphones,1
+"4/2/2027, 12:00:00 AM",Tablets,2
+"4/3/2027, 12:00:00 AM",Smartphones,1
+"4/3/2027, 12:00:00 AM",Tablets,2
+"4/3/2027, 12:00:00 AM",Smart Watches,2
+"4/3/2027, 12:00:00 AM",Laptops,2
+"4/3/2027, 12:00:00 AM",Headphones,1
+"4/4/2027, 12:00:00 AM",Headphones,4
+"4/4/2027, 12:00:00 AM",Smart Watches,2
+"4/4/2027, 12:00:00 AM",Smartphones,1
+"4/4/2027, 12:00:00 AM",Laptops,1

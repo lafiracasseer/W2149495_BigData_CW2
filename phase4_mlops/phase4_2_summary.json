@@ -1,0 +1,12 @@
+{
+  "key_findings": [
+    "Processed 10 grounded records (5 odd product/sentiment records, 5 even inventory/sensor records) for filter {'group': 'WH-01'}.",
+    "Odd-record scope covers categories ['Electronics'] and brands ['VoltEdge'] with mean price 149.99.",
+    "Even-record scope shows mean stock 126.0 and mean temperature 19.5."
+  ],
+  "evidence_fields": [
+    "odd_records: category, brand, price, satisfaction_agg, purchase_intention_agg",
+    "even_records: stock, capacity, temperature, delay_agg, inventory_status_agg"
+  ],
+  "recommended_action": "Review inventory and delay aggregates alongside product satisfaction scores for the filtered group, and connect a live OpenAI-compatible or Azure OpenAI endpoint via environment variables once available."
+}

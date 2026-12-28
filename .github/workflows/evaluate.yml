@@ -1,0 +1,21 @@
+﻿name: Phase 4.3 Evaluate
+
+on:
+  push:
+    branches: [ "**" ]
+  pull_request:
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install pytest openai
+      - name: Run Phase 4.2 local-grounded summary
+        run: python phase4_mlops/llm_inference.py --mode local-grounded --output /tmp/phase4_2_summary.json
+      - name: Run Phase 4.3 tests & safety checks
+        run: pytest -v phase4_mlops/test_phase4.py

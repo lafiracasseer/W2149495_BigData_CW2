@@ -1,0 +1,1001 @@
+record_id,product_id,category,primary_metric,secondary_metric,target_label,event_timestamp,summary_context
+REC-0,5874,Smartphones,312.94966810515353,1,0,2026-12-01T00:00:00+00:00,Smartphones item 5874 priced at 312.95 with satisfaction 1
+REC-1,5875,Smart Watches,980.3894043187454,2,1,2026-12-01T03:00:00+00:00,Smart Watches item 5875 priced at 980.39 with satisfaction 2
+REC-2,5876,Tablets,2606.718292835622,5,1,2026-12-01T06:00:00+00:00,Tablets item 5876 priced at 2606.72 with satisfaction 5
+REC-3,5877,Smartphones,870.3954502496597,3,1,2026-12-01T09:00:00+00:00,Smartphones item 5877 priced at 870.4 with satisfaction 3
+REC-4,5878,Tablets,1798.9558746776083,3,0,2026-12-01T12:00:00+00:00,Tablets item 5878 priced at 1798.96 with satisfaction 3
+REC-5,5879,Smartphones,373.1483247868712,1,1,2026-12-01T15:00:00+00:00,Smartphones item 5879 priced at 373.15 with satisfaction 1
+REC-6,5880,Smartphones,2330.036775244811,5,1,2026-12-01T18:00:00+00:00,Smartphones item 5880 priced at 2330.04 with satisfaction 5
+REC-7,5881,Smartphones,780.1014938488929,5,1,2026-12-01T21:00:00+00:00,Smartphones item 5881 priced at 780.1 with satisfaction 5
+REC-8,5882,Laptops,2264.5615834054943,4,1,2026-12-02T00:00:00+00:00,Laptops item 5882 priced at 2264.56 with satisfaction 4
+REC-9,5883,Laptops,1001.6240058234738,4,1,2026-12-02T03:00:00+00:00,Laptops item 5883 priced at 1001.62 with satisfaction 4
+REC-10,5884,Smartphones,879.1223675529482,3,0,2026-12-02T06:00:00+00:00,Smartphones item 5884 priced at 879.12 with satisfaction 3
+REC-11,5885,Laptops,1563.857731658311,2,1,2026-12-02T09:00:00+00:00,Laptops item 5885 priced at 1563.86 with satisfaction 2
+REC-12,5886,Tablets,1297.3669317328886,3,0,2026-12-02T12:00:00+00:00,Tablets item 5886 priced at 1297.37 with satisfaction 3
+REC-13,5887,Headphones,1756.8383091267897,5,1,2026-12-02T15:00:00+00:00,Headphones item 5887 priced at 1756.84 with satisfaction 5
+REC-14,5888,Headphones,2486.693286619063,4,1,2026-12-02T18:00:00+00:00,Headphones item 5888 priced at 2486.69 with satisfaction 4
+REC-15,5889,Tablets,1280.4560806972363,2,0,2026-12-02T21:00:00+00:00,Tablets item 5889 priced at 1280.46 with satisfaction 2
+REC-16,5890,Tablets,2388.495395185978,4,1,2026-12-03T00:00:00+00:00,Tablets item 5890 priced at 2388.5 with satisfaction 4
+REC-17,5891,Smartphones,420.7798214919339,1,0,2026-12-03T03:00:00+00:00,Smartphones item 5891 priced at 420.78 with satisfaction 1
+REC-18,5892,Tablets,1224.1746781069862,5,0,2026-12-03T06:00:00+00:00,Tablets item 5892 priced at 1224.17 with satisfaction 5
+REC-19,5893,Smart Watches,2441.4327370561437,5,1,2026-12-03T09:00:00+00:00,Smart Watches item 5893 priced at 2441.43 with satisfaction 5
+REC-20,5894,Smartphones,1073.0660159873928,3,0,2026-12-03T12:00:00+00:00,Smartphones item 5894 priced at 1073.07 with satisfaction 3
+REC-21,5895,Headphones,2815.031730919124,2,0,2026-12-03T15:00:00+00:00,Headphones item 5895 priced at 2815.03 with satisfaction 2
+REC-22,5896,Laptops,206.6678154064927,4,1,2026-12-03T18:00:00+00:00,Laptops item 5896 priced at 206.67 with satisfaction 4
+REC-23,5897,Headphones,374.52638381129236,5,1,2026-12-03T21:00:00+00:00,Headphones item 5897 priced at 374.53 with satisfaction 5
+REC-24,5898,Headphones,835.6847452912937,2,0,2026-12-04T00:00:00+00:00,Headphones item 5898 priced at 835.68 with satisfaction 2
+REC-25,5899,Laptops,887.2720459258376,1,1,2026-12-04T03:00:00+00:00,Laptops item 5899 priced at 887.27 with satisfaction 1
+REC-26,5900,Tablets,2158.442394780764,4,1,2026-12-04T06:00:00+00:00,Tablets item 5900 priced at 2158.44 with satisfaction 4
+REC-27,5901,Smartphones,1581.9731763039106,5,1,2026-12-04T09:00:00+00:00,Smartphones item 5901 priced at 1581.97 with satisfaction 5
+REC-28,5902,Smart Watches,2096.8888459460813,1,0,2026-12-04T12:00:00+00:00,Smart Watches item 5902 priced at 2096.89 with satisfaction 1
+REC-29,5903,Headphones,2106.7327650499637,5,1,2026-12-04T15:00:00+00:00,Headphones item 5903 priced at 2106.73 with satisfaction 5
+REC-30,5904,Smartphones,2697.271509962217,2,1,2026-12-04T18:00:00+00:00,Smartphones item 5904 priced at 2697.27 with satisfaction 2
+REC-31,5905,Tablets,1342.5833893635875,4,1,2026-12-04T21:00:00+00:00,Tablets item 5905 priced at 1342.58 with satisfaction 4
+REC-32,5906,Tablets,2633.699012968075,2,0,2026-12-05T00:00:00+00:00,Tablets item 5906 priced at 2633.7 with satisfaction 2
+REC-33,5907,Smartphones,958.3976167280938,2,1,2026-12-05T03:00:00+00:00,Smartphones item 5907 priced at 958.4 with satisfaction 2
+REC-34,5908,Smartphones,2417.0329199644775,4,1,2026-12-05T06:00:00+00:00,Smartphones item 5908 priced at 2417.03 with satisfaction 4
+REC-35,5909,Smartphones,1678.2869837094277,5,1,2026-12-05T09:00:00+00:00,Smartphones item 5909 priced at 1678.29 with satisfaction 5
+REC-36,5910,Headphones,2522.5280253448286,5,1,2026-12-05T12:00:00+00:00,Headphones item 5910 priced at 2522.53 with satisfaction 5
+REC-37,5911,Tablets,1440.0111227950943,2,1,2026-12-05T15:00:00+00:00,Tablets item 5911 priced at 1440.01 with satisfaction 2
+REC-38,5912,Laptops,322.67334163205305,3,0,2026-12-05T18:00:00+00:00,Laptops item 5912 priced at 322.67 with satisfaction 3
+REC-39,5913,Smart Watches,688.2640303377825,2,0,2026-12-05T21:00:00+00:00,Smart Watches item 5913 priced at 688.26 with satisfaction 2
+REC-40,5914,Smart Watches,947.0584631657031,2,0,2026-12-06T00:00:00+00:00,Smart Watches item 5914 priced at 947.06 with satisfaction 2
+REC-41,5915,Smart Watches,2265.9182058536057,2,1,2026-12-06T03:00:00+00:00,Smart Watches item 5915 priced at 2265.92 with satisfaction 2
+REC-42,5916,Tablets,1951.991750219611,1,0,2026-12-06T06:00:00+00:00,Tablets item 5916 priced at 1951.99 with satisfaction 1
+REC-43,5917,Headphones,2303.116596130776,3,1,2026-12-06T09:00:00+00:00,Headphones item 5917 priced at 2303.12 with satisfaction 3
+REC-44,5918,Smart Watches,2618.423157158488,5,1,2026-12-06T12:00:00+00:00,Smart Watches item 5918 priced at 2618.42 with satisfaction 5
+REC-45,5919,Smartphones,660.132983195642,1,0,2026-12-06T15:00:00+00:00,Smartphones item 5919 priced at 660.13 with satisfaction 1
+REC-46,5920,Tablets,1568.823404515806,3,1,2026-12-06T18:00:00+00:00,Tablets item 5920 priced at 1568.82 with satisfaction 3
+REC-47,5921,Laptops,2164.422876906346,3,0,2026-12-06T21:00:00+00:00,Laptops item 5921 priced at 2164.42 with satisfaction 3
+REC-48,5922,Smart Watches,364.19049763848017,4,1,2026-12-07T00:00:00+00:00,Smart Watches item 5922 priced at 364.19 with satisfaction 4
+REC-49,5923,Smartphones,1513.5041070427055,5,1,2026-12-07T03:00:00+00:00,Smartphones item 5923 priced at 1513.5 with satisfaction 5
+REC-50,5924,Laptops,1172.248335400585,2,0,2026-12-07T06:00:00+00:00,Laptops item 5924 priced at 1172.25 with satisfaction 2
+REC-51,5925,Tablets,1012.1081059199164,5,0,2026-12-07T09:00:00+00:00,Tablets item 5925 priced at 1012.11 with satisfaction 5
+REC-52,5926,Smart Watches,1283.7024652961493,4,1,2026-12-07T12:00:00+00:00,Smart Watches item 5926 priced at 1283.7 with satisfaction 4
+REC-53,5927,Smartphones,2828.711372651023,2,0,2026-12-07T15:00:00+00:00,Smartphones item 5927 priced at 2828.71 with satisfaction 2
+REC-54,5928,Smartphones,202.46539779332682,5,0,2026-12-07T18:00:00+00:00,Smartphones item 5928 priced at 202.47 with satisfaction 5
+REC-55,5929,Smart Watches,551.4949064847992,4,1,2026-12-07T21:00:00+00:00,Smart Watches item 5929 priced at 551.49 with satisfaction 4
+REC-56,5930,Smart Watches,2674.5475999615637,2,0,2026-12-08T00:00:00+00:00,Smart Watches item 5930 priced at 2674.55 with satisfaction 2
+REC-57,5931,Laptops,803.5864283952769,5,0,2026-12-08T03:00:00+00:00,Laptops item 5931 priced at 803.59 with satisfaction 5
+REC-58,5932,Tablets,2721.57863227861,3,0,2026-12-08T06:00:00+00:00,Tablets item 5932 priced at 2721.58 with satisfaction 3
+REC-59,5933,Tablets,468.4546849683096,3,0,2026-12-08T09:00:00+00:00,Tablets item 5933 priced at 468.45 with satisfaction 3
+REC-60,5934,Headphones,1836.615958725286,2,0,2026-12-08T12:00:00+00:00,Headphones item 5934 priced at 1836.62 with satisfaction 2
+REC-61,5935,Smart Watches,1659.246074043603,5,1,2026-12-08T15:00:00+00:00,Smart Watches item 5935 priced at 1659.25 with satisfaction 5
+REC-62,5936,Tablets,2093.9952113395857,3,0,2026-12-08T18:00:00+00:00,Tablets item 5936 priced at 2094.0 with satisfaction 3
+REC-63,5937,Laptops,585.7831178887856,4,1,2026-12-08T21:00:00+00:00,Laptops item 5937 priced at 585.78 with satisfaction 4
+REC-64,5938,Smartphones,2724.6530347420517,1,0,2026-12-09T00:00:00+00:00,Smartphones item 5938 priced at 2724.65 with satisfaction 1
+REC-65,5939,Smart Watches,1360.8525588751738,5,1,2026-12-09T03:00:00+00:00,Smart Watches item 5939 priced at 1360.85 with satisfaction 5
+REC-66,5940,Smartphones,2956.233181351217,5,0,2026-12-09T06:00:00+00:00,Smartphones item 5940 priced at 2956.23 with satisfaction 5
+REC-67,5941,Tablets,750.9570883233584,5,0,2026-12-09T09:00:00+00:00,Tablets item 5941 priced at 750.96 with satisfaction 5
+REC-68,5942,Smart Watches,2130.7860102308196,2,0,2026-12-09T12:00:00+00:00,Smart Watches item 5942 priced at 2130.79 with satisfaction 2
+REC-69,5943,Smart Watches,385.29802215306364,4,1,2026-12-09T15:00:00+00:00,Smart Watches item 5943 priced at 385.3 with satisfaction 4
+REC-70,5944,Smart Watches,2865.4575424544582,5,1,2026-12-09T18:00:00+00:00,Smart Watches item 5944 priced at 2865.46 with satisfaction 5
+REC-71,5945,Smart Watches,1975.582755196506,1,0,2026-12-09T21:00:00+00:00,Smart Watches item 5945 priced at 1975.58 with satisfaction 1
+REC-72,5946,Headphones,2559.972025462975,5,1,2026-12-10T00:00:00+00:00,Headphones item 5946 priced at 2559.97 with satisfaction 5
+REC-73,5947,Smart Watches,1613.4590505446263,2,0,2026-12-10T03:00:00+00:00,Smart Watches item 5947 priced at 1613.46 with satisfaction 2
+REC-74,5948,Tablets,1500.030111824888,3,0,2026-12-10T06:00:00+00:00,Tablets item 5948 priced at 1500.03 with satisfaction 3
+REC-75,5949,Smartphones,1969.6545621764626,1,0,2026-12-10T09:00:00+00:00,Smartphones item 5949 priced at 1969.65 with satisfaction 1
+REC-76,5950,Tablets,262.1532767012959,4,1,2026-12-10T12:00:00+00:00,Tablets item 5950 priced at 262.15 with satisfaction 4
+REC-77,5951,Tablets,1797.2982467754682,4,1,2026-12-10T15:00:00+00:00,Tablets item 5951 priced at 1797.3 with satisfaction 4
+REC-78,5952,Smartphones,789.3074817382742,4,1,2026-12-10T18:00:00+00:00,Smartphones item 5952 priced at 789.31 with satisfaction 4
+REC-79,5953,Smartphones,826.6047852365798,5,0,2026-12-10T21:00:00+00:00,Smartphones item 5953 priced at 826.6 with satisfaction 5
+REC-80,5954,Headphones,2351.62742300165,4,1,2026-12-11T00:00:00+00:00,Headphones item 5954 priced at 2351.63 with satisfaction 4
+REC-81,5955,Smart Watches,1227.804031228086,1,0,2026-12-11T03:00:00+00:00,Smart Watches item 5955 priced at 1227.8 with satisfaction 1
+REC-82,5956,Smart Watches,124.8272897450507,3,1,2026-12-11T06:00:00+00:00,Smart Watches item 5956 priced at 124.83 with satisfaction 3
+REC-83,5957,Tablets,1111.6083652815587,3,0,2026-12-11T09:00:00+00:00,Tablets item 5957 priced at 1111.61 with satisfaction 3
+REC-84,5958,Smartphones,2647.021562406322,2,0,2026-12-11T12:00:00+00:00,Smartphones item 5958 priced at 2647.02 with satisfaction 2
+REC-85,5959,Tablets,1351.257829183865,1,1,2026-12-11T15:00:00+00:00,Tablets item 5959 priced at 1351.26 with satisfaction 1
+REC-86,5960,Laptops,233.6745297715764,1,0,2026-12-11T18:00:00+00:00,Laptops item 5960 priced at 233.67 with satisfaction 1
+REC-87,5961,Tablets,1191.1999374916875,5,1,2026-12-11T21:00:00+00:00,Tablets item 5961 priced at 1191.2 with satisfaction 5
+REC-88,5962,Headphones,2487.8792930551213,2,1,2026-12-12T00:00:00+00:00,Headphones item 5962 priced at 2487.88 with satisfaction 2
+REC-89,5963,Headphones,1261.535157368096,5,1,2026-12-12T03:00:00+00:00,Headphones item 5963 priced at 1261.54 with satisfaction 5
+REC-90,5964,Laptops,109.28990807512898,4,1,2026-12-12T06:00:00+00:00,Laptops item 5964 priced at 109.29 with satisfaction 4
+REC-91,5965,Headphones,2506.175754907102,4,1,2026-12-12T09:00:00+00:00,Headphones item 5965 priced at 2506.18 with satisfaction 4
+REC-92,5966,Smart Watches,2679.3341228366403,1,0,2026-12-12T12:00:00+00:00,Smart Watches item 5966 priced at 2679.33 with satisfaction 1
+REC-93,5967,Tablets,1237.469184528068,2,0,2026-12-12T15:00:00+00:00,Tablets item 5967 priced at 1237.47 with satisfaction 2
+REC-94,5968,Smart Watches,2679.3034245803124,4,1,2026-12-12T18:00:00+00:00,Smart Watches item 5968 priced at 2679.3 with satisfaction 4
+REC-95,5969,Smartphones,409.9001007860951,1,0,2026-12-12T21:00:00+00:00,Smartphones item 5969 priced at 409.9 with satisfaction 1
+REC-96,5970,Headphones,1505.0060063198766,2,0,2026-12-13T00:00:00+00:00,Headphones item 5970 priced at 1505.01 with satisfaction 2
+REC-97,5971,Smart Watches,223.06840256621987,5,1,2026-12-13T03:00:00+00:00,Smart Watches item 5971 priced at 223.07 with satisfaction 5
+REC-98,5972,Smart Watches,1374.365141788454,4,1,2026-12-13T06:00:00+00:00,Smart Watches item 5972 priced at 1374.37 with satisfaction 4
+REC-99,5973,Headphones,1505.999434916964,3,1,2026-12-13T09:00:00+00:00,Headphones item 5973 priced at 1506.0 with satisfaction 3
+REC-100,5974,Headphones,1678.637668454201,3,0,2026-12-13T12:00:00+00:00,Headphones item 5974 priced at 1678.64 with satisfaction 3
+REC-101,5975,Headphones,224.4303474526278,2,0,2026-12-13T15:00:00+00:00,Headphones item 5975 priced at 224.43 with satisfaction 2
+REC-102,5976,Headphones,2509.9505692922,3,0,2026-12-13T18:00:00+00:00,Headphones item 5976 priced at 2509.95 with satisfaction 3
+REC-103,5977,Laptops,1186.2486718027963,5,1,2026-12-13T21:00:00+00:00,Laptops item 5977 priced at 1186.25 with satisfaction 5
+REC-104,5978,Smart Watches,2866.7931990800776,2,1,2026-12-14T00:00:00+00:00,Smart Watches item 5978 priced at 2866.79 with satisfaction 2
+REC-105,5979,Headphones,2761.429390181537,4,1,2026-12-14T03:00:00+00:00,Headphones item 5979 priced at 2761.43 with satisfaction 4
+REC-106,5980,Laptops,2335.0390105651386,3,0,2026-12-14T06:00:00+00:00,Laptops item 5980 priced at 2335.04 with satisfaction 3
+REC-107,5981,Smart Watches,1531.7353152746998,3,1,2026-12-14T09:00:00+00:00,Smart Watches item 5981 priced at 1531.74 with satisfaction 3
+REC-108,5982,Laptops,2315.520847632006,2,0,2026-12-14T12:00:00+00:00,Laptops item 5982 priced at 2315.52 with satisfaction 2
+REC-109,5983,Tablets,2775.551511545713,4,1,2026-12-14T15:00:00+00:00,Tablets item 5983 priced at 2775.55 with satisfaction 4
+REC-110,5984,Headphones,853.2988944490827,5,1,2026-12-14T18:00:00+00:00,Headphones item 5984 priced at 853.3 with satisfaction 5
+REC-111,5985,Laptops,576.7247113478368,5,1,2026-12-14T21:00:00+00:00,Laptops item 5985 priced at 576.72 with satisfaction 5
+REC-112,5986,Headphones,492.36298431923336,4,1,2026-12-15T00:00:00+00:00,Headphones item 5986 priced at 492.36 with satisfaction 4
+REC-113,5987,Smart Watches,2403.957553340061,2,0,2026-12-15T03:00:00+00:00,Smart Watches item 5987 priced at 2403.96 with satisfaction 2
+REC-114,5988,Smartphones,2709.9467523392004,4,1,2026-12-15T06:00:00+00:00,Smartphones item 5988 priced at 2709.95 with satisfaction 4
+REC-115,5989,Headphones,1966.8083835418656,1,0,2026-12-15T09:00:00+00:00,Headphones item 5989 priced at 1966.81 with satisfaction 1
+REC-116,5990,Laptops,1950.151112343442,2,0,2026-12-15T12:00:00+00:00,Laptops item 5990 priced at 1950.15 with satisfaction 2
+REC-117,5991,Smart Watches,2765.7383053925237,2,1,2026-12-15T15:00:00+00:00,Smart Watches item 5991 priced at 2765.74 with satisfaction 2
+REC-118,5992,Tablets,1929.6955318207756,5,0,2026-12-15T18:00:00+00:00,Tablets item 5992 priced at 1929.7 with satisfaction 5
+REC-119,5993,Laptops,2843.819525046022,5,0,2026-12-15T21:00:00+00:00,Laptops item 5993 priced at 2843.82 with satisfaction 5
+REC-120,5994,Headphones,2315.6767355229026,3,0,2026-12-16T00:00:00+00:00,Headphones item 5994 priced at 2315.68 with satisfaction 3
+REC-121,5995,Laptops,1478.5295189680994,3,0,2026-12-16T03:00:00+00:00,Laptops item 5995 priced at 1478.53 with satisfaction 3
+REC-122,5996,Tablets,2432.4615991254886,1,1,2026-12-16T06:00:00+00:00,Tablets item 5996 priced at 2432.46 with satisfaction 1
+REC-123,5997,Laptops,2584.5296482255976,1,0,2026-12-16T09:00:00+00:00,Laptops item 5997 priced at 2584.53 with satisfaction 1
+REC-124,5998,Laptops,1984.015783673458,3,1,2026-12-16T12:00:00+00:00,Laptops item 5998 priced at 1984.02 with satisfaction 3
+REC-125,5999,Smartphones,1395.0931103444623,4,1,2026-12-16T15:00:00+00:00,Smartphones item 5999 priced at 1395.09 with satisfaction 4
+REC-126,6000,Headphones,2096.721431458816,3,0,2026-12-16T18:00:00+00:00,Headphones item 6000 priced at 2096.72 with satisfaction 3
+REC-127,6001,Tablets,2446.9218997818625,4,1,2026-12-16T21:00:00+00:00,Tablets item 6001 priced at 2446.92 with satisfaction 4
+REC-128,6002,Smartphones,1479.706109542381,5,1,2026-12-17T00:00:00+00:00,Smartphones item 6002 priced at 1479.71 with satisfaction 5
+REC-129,6003,Smart Watches,2578.6241108513013,1,0,2026-12-17T03:00:00+00:00,Smart Watches item 6003 priced at 2578.62 with satisfaction 1
+REC-130,6004,Laptops,565.0344341017734,3,0,2026-12-17T06:00:00+00:00,Laptops item 6004 priced at 565.03 with satisfaction 3
+REC-131,6005,Laptops,1615.6047000199005,2,0,2026-12-17T09:00:00+00:00,Laptops item 6005 priced at 1615.6 with satisfaction 2
+REC-132,6006,Smartphones,1375.7755520320643,3,1,2026-12-17T12:00:00+00:00,Smartphones item 6006 priced at 1375.78 with satisfaction 3
+REC-133,6007,Smartphones,1704.3833056430387,3,0,2026-12-17T15:00:00+00:00,Smartphones item 6007 priced at 1704.38 with satisfaction 3
+REC-134,6008,Headphones,2566.6971184307254,3,0,2026-12-17T18:00:00+00:00,Headphones item 6008 priced at 2566.7 with satisfaction 3
+REC-135,6009,Smartphones,2574.2493744621306,5,1,2026-12-17T21:00:00+00:00,Smartphones item 6009 priced at 2574.25 with satisfaction 5
+REC-136,6010,Headphones,1019.437435539791,3,0,2026-12-18T00:00:00+00:00,Headphones item 6010 priced at 1019.44 with satisfaction 3
+REC-137,6011,Smart Watches,1405.3517096508644,2,0,2026-12-18T03:00:00+00:00,Smart Watches item 6011 priced at 1405.35 with satisfaction 2
+REC-138,6012,Tablets,772.3063687282204,2,0,2026-12-18T06:00:00+00:00,Tablets item 6012 priced at 772.31 with satisfaction 2
+REC-139,6013,Smartphones,2723.0553681347196,1,0,2026-12-18T09:00:00+00:00,Smartphones item 6013 priced at 2723.06 with satisfaction 1
+REC-140,6014,Tablets,383.81439363465324,3,1,2026-12-18T12:00:00+00:00,Tablets item 6014 priced at 383.81 with satisfaction 3
+REC-141,6015,Headphones,1913.8773969026108,2,0,2026-12-18T15:00:00+00:00,Headphones item 6015 priced at 1913.88 with satisfaction 2
+REC-142,6016,Smart Watches,2782.6474891245784,5,1,2026-12-18T18:00:00+00:00,Smart Watches item 6016 priced at 2782.65 with satisfaction 5
+REC-143,6017,Smartphones,466.83120320422705,4,1,2026-12-18T21:00:00+00:00,Smartphones item 6017 priced at 466.83 with satisfaction 4
+REC-144,6018,Smartphones,1048.8250188239565,5,1,2026-12-19T00:00:00+00:00,Smartphones item 6018 priced at 1048.83 with satisfaction 5
+REC-145,6019,Smart Watches,1806.0570221521634,2,0,2026-12-19T03:00:00+00:00,Smart Watches item 6019 priced at 1806.06 with satisfaction 2
+REC-146,6020,Tablets,2865.1876590026327,5,1,2026-12-19T06:00:00+00:00,Tablets item 6020 priced at 2865.19 with satisfaction 5
+REC-147,6021,Smartphones,1481.546199983753,4,1,2026-12-19T09:00:00+00:00,Smartphones item 6021 priced at 1481.55 with satisfaction 4
+REC-148,6022,Smart Watches,233.2655319086016,2,1,2026-12-19T12:00:00+00:00,Smart Watches item 6022 priced at 233.27 with satisfaction 2
+REC-149,6023,Smartphones,2090.798833907924,5,1,2026-12-19T15:00:00+00:00,Smartphones item 6023 priced at 2090.8 with satisfaction 5
+REC-150,6024,Laptops,1468.9669599162746,1,0,2026-12-19T18:00:00+00:00,Laptops item 6024 priced at 1468.97 with satisfaction 1
+REC-151,6025,Headphones,731.4370941764115,3,0,2026-12-19T21:00:00+00:00,Headphones item 6025 priced at 731.44 with satisfaction 3
+REC-152,6026,Laptops,2983.494261829323,2,0,2026-12-20T00:00:00+00:00,Laptops item 6026 priced at 2983.49 with satisfaction 2
+REC-153,6027,Smartphones,1997.9179888285212,4,1,2026-12-20T03:00:00+00:00,Smartphones item 6027 priced at 1997.92 with satisfaction 4
+REC-154,6028,Smartphones,1206.7120470825025,1,0,2026-12-20T06:00:00+00:00,Smartphones item 6028 priced at 1206.71 with satisfaction 1
+REC-155,6029,Laptops,1752.1573382093582,3,1,2026-12-20T09:00:00+00:00,Laptops item 6029 priced at 1752.16 with satisfaction 3
+REC-156,6030,Smartphones,936.4659101132988,4,1,2026-12-20T12:00:00+00:00,Smartphones item 6030 priced at 936.47 with satisfaction 4
+REC-157,6031,Smart Watches,420.50198491131266,5,1,2026-12-20T15:00:00+00:00,Smart Watches item 6031 priced at 420.5 with satisfaction 5
+REC-158,6032,Smartphones,2291.5266503266093,1,1,2026-12-20T18:00:00+00:00,Smartphones item 6032 priced at 2291.53 with satisfaction 1
+REC-159,6033,Smart Watches,2441.3913968901543,4,1,2026-12-20T21:00:00+00:00,Smart Watches item 6033 priced at 2441.39 with satisfaction 4
+REC-160,6034,Tablets,345.794948671479,4,1,2026-12-21T00:00:00+00:00,Tablets item 6034 priced at 345.79 with satisfaction 4
+REC-161,6035,Headphones,832.2568828364172,3,1,2026-12-21T03:00:00+00:00,Headphones item 6035 priced at 832.26 with satisfaction 3
+REC-162,6036,Tablets,1667.943513750575,5,1,2026-12-21T06:00:00+00:00,Tablets item 6036 priced at 1667.94 with satisfaction 5
+REC-163,6037,Laptops,330.12003630302024,1,1,2026-12-21T09:00:00+00:00,Laptops item 6037 priced at 330.12 with satisfaction 1
+REC-164,6038,Smart Watches,2884.8734423338365,5,1,2026-12-21T12:00:00+00:00,Smart Watches item 6038 priced at 2884.87 with satisfaction 5
+REC-165,6039,Smart Watches,162.87623923022613,5,1,2026-12-21T15:00:00+00:00,Smart Watches item 6039 priced at 162.88 with satisfaction 5
+REC-166,6040,Headphones,1636.489675630084,4,1,2026-12-21T18:00:00+00:00,Headphones item 6040 priced at 1636.49 with satisfaction 4
+REC-167,6041,Headphones,1402.744497621219,4,1,2026-12-21T21:00:00+00:00,Headphones item 6041 priced at 1402.74 with satisfaction 4
+REC-168,6042,Tablets,1951.5184076665118,3,0,2026-12-22T00:00:00+00:00,Tablets item 6042 priced at 1951.52 with satisfaction 3
+REC-169,6043,Smartphones,1909.92069511967,3,0,2026-12-22T03:00:00+00:00,Smartphones item 6043 priced at 1909.92 with satisfaction 3
+REC-170,6044,Smartphones,351.3871156538159,1,0,2026-12-22T06:00:00+00:00,Smartphones item 6044 priced at 351.39 with satisfaction 1
+REC-171,6045,Headphones,1488.2453992869573,1,1,2026-12-22T09:00:00+00:00,Headphones item 6045 priced at 1488.25 with satisfaction 1
+REC-172,6046,Smartphones,1674.8073744116755,1,1,2026-12-22T12:00:00+00:00,Smartphones item 6046 priced at 1674.81 with satisfaction 1
+REC-173,6047,Smart Watches,782.2358143367167,3,1,2026-12-22T15:00:00+00:00,Smart Watches item 6047 priced at 782.24 with satisfaction 3
+REC-174,6048,Headphones,400.464165086736,2,1,2026-12-22T18:00:00+00:00,Headphones item 6048 priced at 400.46 with satisfaction 2
+REC-175,6049,Headphones,1508.4845582598707,3,0,2026-12-22T21:00:00+00:00,Headphones item 6049 priced at 1508.48 with satisfaction 3
+REC-176,6050,Headphones,906.067430346667,2,0,2026-12-23T00:00:00+00:00,Headphones item 6050 priced at 906.07 with satisfaction 2
+REC-177,6051,Headphones,510.14134185496636,1,0,2026-12-23T03:00:00+00:00,Headphones item 6051 priced at 510.14 with satisfaction 1
+REC-178,6052,Headphones,2994.1742125666256,3,0,2026-12-23T06:00:00+00:00,Headphones item 6052 priced at 2994.17 with satisfaction 3
+REC-179,6053,Tablets,979.329985871985,3,0,2026-12-23T09:00:00+00:00,Tablets item 6053 priced at 979.33 with satisfaction 3
+REC-180,6054,Laptops,941.6391260814773,5,1,2026-12-23T12:00:00+00:00,Laptops item 6054 priced at 941.64 with satisfaction 5
+REC-181,6055,Laptops,139.04013446607513,1,1,2026-12-23T15:00:00+00:00,Laptops item 6055 priced at 139.04 with satisfaction 1
+REC-182,6056,Smart Watches,785.5687269456176,4,0,2026-12-23T18:00:00+00:00,Smart Watches item 6056 priced at 785.57 with satisfaction 4
+REC-183,6057,Smartphones,1152.8754139299526,1,0,2026-12-23T21:00:00+00:00,Smartphones item 6057 priced at 1152.88 with satisfaction 1
+REC-184,6058,Smartphones,178.22928714724907,4,0,2026-12-24T00:00:00+00:00,Smartphones item 6058 priced at 178.23 with satisfaction 4
+REC-185,6059,Laptops,2971.874535398601,3,0,2026-12-24T03:00:00+00:00,Laptops item 6059 priced at 2971.87 with satisfaction 3
+REC-186,6060,Laptops,2195.7516492435866,3,1,2026-12-24T06:00:00+00:00,Laptops item 6060 priced at 2195.75 with satisfaction 3
+REC-187,6061,Smart Watches,1222.9421230104956,3,0,2026-12-24T09:00:00+00:00,Smart Watches item 6061 priced at 1222.94 with satisfaction 3
+REC-188,6062,Tablets,2834.3363657450313,2,0,2026-12-24T12:00:00+00:00,Tablets item 6062 priced at 2834.34 with satisfaction 2
+REC-189,6063,Laptops,2805.299985108147,5,0,2026-12-24T15:00:00+00:00,Laptops item 6063 priced at 2805.3 with satisfaction 5
+REC-190,6064,Tablets,1993.7769194596658,1,0,2026-12-24T18:00:00+00:00,Tablets item 6064 priced at 1993.78 with satisfaction 1
+REC-191,6065,Headphones,2132.557084721233,3,1,2026-12-24T21:00:00+00:00,Headphones item 6065 priced at 2132.56 with satisfaction 3
+REC-192,6066,Smart Watches,2150.786710238623,3,0,2026-12-25T00:00:00+00:00,Smart Watches item 6066 priced at 2150.79 with satisfaction 3
+REC-193,6067,Headphones,2303.051475189634,4,1,2026-12-25T03:00:00+00:00,Headphones item 6067 priced at 2303.05 with satisfaction 4
+REC-194,6068,Headphones,2573.580671347022,2,1,2026-12-25T06:00:00+00:00,Headphones item 6068 priced at 2573.58 with satisfaction 2
+REC-195,6069,Smartphones,1745.2160111116443,4,1,2026-12-25T09:00:00+00:00,Smartphones item 6069 priced at 1745.22 with satisfaction 4
+REC-196,6070,Smart Watches,2348.4476811506324,4,1,2026-12-25T12:00:00+00:00,Smart Watches item 6070 priced at 2348.45 with satisfaction 4
+REC-197,6071,Smart Watches,1663.5696464275418,4,0,2026-12-25T15:00:00+00:00,Smart Watches item 6071 priced at 1663.57 with satisfaction 4
+REC-198,6072,Laptops,1861.0008021508352,3,1,2026-12-25T18:00:00+00:00,Laptops item 6072 priced at 1861.0 with satisfaction 3
+REC-199,6073,Headphones,1107.5641068472332,1,0,2026-12-25T21:00:00+00:00,Headphones item 6073 priced at 1107.56 with satisfaction 1
+REC-200,6074,Tablets,1825.6501063808912,5,1,2026-12-26T00:00:00+00:00,Tablets item 6074 priced at 1825.65 with satisfaction 5
+REC-201,6075,Tablets,1815.5627424331751,5,0,2026-12-26T03:00:00+00:00,Tablets item 6075 priced at 1815.56 with satisfaction 5
+REC-202,6076,Tablets,2423.392159911244,3,1,2026-12-26T06:00:00+00:00,Tablets item 6076 priced at 2423.39 with satisfaction 3
+REC-203,6077,Laptops,1782.2762993894548,3,0,2026-12-26T09:00:00+00:00,Laptops item 6077 priced at 1782.28 with satisfaction 3
+REC-204,6078,Headphones,1289.6172730143346,1,0,2026-12-26T12:00:00+00:00,Headphones item 6078 priced at 1289.62 with satisfaction 1
+REC-205,6079,Smart Watches,1210.3090460888272,3,1,2026-12-26T15:00:00+00:00,Smart Watches item 6079 priced at 1210.31 with satisfaction 3
+REC-206,6080,Smartphones,2652.6372495098585,5,1,2026-12-26T18:00:00+00:00,Smartphones item 6080 priced at 2652.64 with satisfaction 5
+REC-207,6081,Laptops,1520.821630356429,3,0,2026-12-26T21:00:00+00:00,Laptops item 6081 priced at 1520.82 with satisfaction 3
+REC-208,6082,Laptops,2342.989265316976,1,0,2026-12-27T00:00:00+00:00,Laptops item 6082 priced at 2342.99 with satisfaction 1
+REC-209,6083,Headphones,1639.669208427792,3,1,2026-12-27T03:00:00+00:00,Headphones item 6083 priced at 1639.67 with satisfaction 3
+REC-210,6084,Laptops,2329.405276066154,1,1,2026-12-27T06:00:00+00:00,Laptops item 6084 priced at 2329.41 with satisfaction 1
+REC-211,6085,Tablets,889.5237021781904,3,1,2026-12-27T09:00:00+00:00,Tablets item 6085 priced at 889.52 with satisfaction 3
+REC-212,6086,Headphones,1852.9166018936335,4,0,2026-12-27T12:00:00+00:00,Headphones item 6086 priced at 1852.92 with satisfaction 4
+REC-213,6087,Tablets,1447.5304186686099,2,0,2026-12-27T15:00:00+00:00,Tablets item 6087 priced at 1447.53 with satisfaction 2
+REC-214,6088,Laptops,909.5710225089148,5,0,2026-12-27T18:00:00+00:00,Laptops item 6088 priced at 909.57 with satisfaction 5
+REC-215,6089,Headphones,2723.0217442587514,4,1,2026-12-27T21:00:00+00:00,Headphones item 6089 priced at 2723.02 with satisfaction 4
+REC-216,6090,Headphones,2939.851329852623,3,1,2026-12-28T00:00:00+00:00,Headphones item 6090 priced at 2939.85 with satisfaction 3
+REC-217,6091,Tablets,1232.2919512767892,1,0,2026-12-28T03:00:00+00:00,Tablets item 6091 priced at 1232.29 with satisfaction 1
+REC-218,6092,Laptops,206.04328427409047,5,1,2026-12-28T06:00:00+00:00,Laptops item 6092 priced at 206.04 with satisfaction 5
+REC-219,6093,Smart Watches,878.5841271051249,3,0,2026-12-28T09:00:00+00:00,Smart Watches item 6093 priced at 878.58 with satisfaction 3
+REC-220,6094,Headphones,682.7500198796579,1,0,2026-12-28T12:00:00+00:00,Headphones item 6094 priced at 682.75 with satisfaction 1
+REC-221,6095,Headphones,1096.9299549052264,1,0,2026-12-28T15:00:00+00:00,Headphones item 6095 priced at 1096.93 with satisfaction 1
+REC-222,6096,Headphones,2897.5463171220085,1,0,2026-12-28T18:00:00+00:00,Headphones item 6096 priced at 2897.55 with satisfaction 1
+REC-223,6097,Headphones,287.64174136547666,2,0,2026-12-28T21:00:00+00:00,Headphones item 6097 priced at 287.64 with satisfaction 2
+REC-224,6098,Smart Watches,2950.631473718646,5,1,2026-12-29T00:00:00+00:00,Smart Watches item 6098 priced at 2950.63 with satisfaction 5
+REC-225,6099,Headphones,1313.8525676031363,3,1,2026-12-29T03:00:00+00:00,Headphones item 6099 priced at 1313.85 with satisfaction 3
+REC-226,6100,Tablets,2256.76514936796,4,1,2026-12-29T06:00:00+00:00,Tablets item 6100 priced at 2256.77 with satisfaction 4
+REC-227,6101,Smartphones,1437.68682077672,3,1,2026-12-29T09:00:00+00:00,Smartphones item 6101 priced at 1437.69 with satisfaction 3
+REC-228,6102,Tablets,1887.3864881556308,3,1,2026-12-29T12:00:00+00:00,Tablets item 6102 priced at 1887.39 with satisfaction 3
+REC-229,6103,Laptops,698.3098589845557,4,1,2026-12-29T15:00:00+00:00,Laptops item 6103 priced at 698.31 with satisfaction 4
+REC-230,6104,Headphones,1854.0354940230677,2,0,2026-12-29T18:00:00+00:00,Headphones item 6104 priced at 1854.04 with satisfaction 2
+REC-231,6105,Tablets,1909.2403601008875,1,0,2026-12-29T21:00:00+00:00,Tablets item 6105 priced at 1909.24 with satisfaction 1
+REC-232,6106,Smart Watches,1315.8592891095043,1,0,2026-12-30T00:00:00+00:00,Smart Watches item 6106 priced at 1315.86 with satisfaction 1
+REC-233,6107,Smartphones,2737.20809694937,2,0,2026-12-30T03:00:00+00:00,Smartphones item 6107 priced at 2737.21 with satisfaction 2
+REC-234,6108,Headphones,1060.3989315014035,5,1,2026-12-30T06:00:00+00:00,Headphones item 6108 priced at 1060.4 with satisfaction 5
+REC-235,6109,Smart Watches,150.12290980472847,3,0,2026-12-30T09:00:00+00:00,Smart Watches item 6109 priced at 150.12 with satisfaction 3
+REC-236,6110,Smartphones,2460.0253275789883,1,1,2026-12-30T12:00:00+00:00,Smartphones item 6110 priced at 2460.03 with satisfaction 1
+REC-237,6111,Headphones,401.8987847703025,1,0,2026-12-30T15:00:00+00:00,Headphones item 6111 priced at 401.9 with satisfaction 1
+REC-238,6112,Tablets,2760.17903975797,3,0,2026-12-30T18:00:00+00:00,Tablets item 6112 priced at 2760.18 with satisfaction 3
+REC-239,6113,Smart Watches,643.5258687199777,1,0,2026-12-30T21:00:00+00:00,Smart Watches item 6113 priced at 643.53 with satisfaction 1
+REC-240,6114,Headphones,2000.112167937795,5,1,2026-12-31T00:00:00+00:00,Headphones item 6114 priced at 2000.11 with satisfaction 5
+REC-241,6115,Smartphones,893.7275241651945,1,1,2026-12-31T03:00:00+00:00,Smartphones item 6115 priced at 893.73 with satisfaction 1
+REC-242,6116,Smartphones,1727.687007782515,4,1,2026-12-31T06:00:00+00:00,Smartphones item 6116 priced at 1727.69 with satisfaction 4
+REC-243,6117,Smartphones,1958.0512066643823,2,0,2026-12-31T09:00:00+00:00,Smartphones item 6117 priced at 1958.05 with satisfaction 2
+REC-244,6118,Smart Watches,2633.152466806863,1,1,2026-12-31T12:00:00+00:00,Smart Watches item 6118 priced at 2633.15 with satisfaction 1
+REC-245,6119,Tablets,2067.063196913815,5,0,2026-12-31T15:00:00+00:00,Tablets item 6119 priced at 2067.06 with satisfaction 5
+REC-246,6120,Smartphones,1722.1063320379726,2,1,2026-12-31T18:00:00+00:00,Smartphones item 6120 priced at 1722.11 with satisfaction 2
+REC-247,6121,Smartphones,1035.9558426552812,1,0,2026-12-31T21:00:00+00:00,Smartphones item 6121 priced at 1035.96 with satisfaction 1
+REC-248,6122,Smartphones,1216.6023794419725,3,1,2027-01-01T00:00:00+00:00,Smartphones item 6122 priced at 1216.6 with satisfaction 3
+REC-249,6123,Smartphones,2078.3751507687184,1,1,2027-01-01T03:00:00+00:00,Smartphones item 6123 priced at 2078.38 with satisfaction 1
+REC-250,6124,Laptops,2298.167263692667,5,1,2027-01-01T06:00:00+00:00,Laptops item 6124 priced at 2298.17 with satisfaction 5
+REC-251,6125,Headphones,2170.241094657143,5,1,2027-01-01T09:00:00+00:00,Headphones item 6125 priced at 2170.24 with satisfaction 5
+REC-252,6126,Smartphones,2855.4022914700477,1,0,2027-01-01T12:00:00+00:00,Smartphones item 6126 priced at 2855.4 with satisfaction 1
+REC-253,6127,Smart Watches,2033.833501103652,1,1,2027-01-01T15:00:00+00:00,Smart Watches item 6127 priced at 2033.83 with satisfaction 1
+REC-254,6128,Smartphones,2442.850601831581,5,1,2027-01-01T18:00:00+00:00,Smartphones item 6128 priced at 2442.85 with satisfaction 5
+REC-255,6129,Headphones,1135.8973641379323,3,1,2027-01-01T21:00:00+00:00,Headphones item 6129 priced at 1135.9 with satisfaction 3
+REC-256,6130,Smartphones,1895.5018491120281,4,1,2027-01-02T00:00:00+00:00,Smartphones item 6130 priced at 1895.5 with satisfaction 4
+REC-257,6131,Smartphones,1113.486262822688,1,0,2027-01-02T03:00:00+00:00,Smartphones item 6131 priced at 1113.49 with satisfaction 1
+REC-258,6132,Smart Watches,1596.9153217008381,4,1,2027-01-02T06:00:00+00:00,Smart Watches item 6132 priced at 1596.92 with satisfaction 4
+REC-259,6133,Laptops,2190.2000996737465,4,1,2027-01-02T09:00:00+00:00,Laptops item 6133 priced at 2190.2 with satisfaction 4
+REC-260,6134,Headphones,2383.316886537613,1,1,2027-01-02T12:00:00+00:00,Headphones item 6134 priced at 2383.32 with satisfaction 1
+REC-261,6135,Smartphones,1606.6135032748168,2,0,2027-01-02T15:00:00+00:00,Smartphones item 6135 priced at 1606.61 with satisfaction 2
+REC-262,6136,Headphones,144.10891955916554,2,0,2027-01-02T18:00:00+00:00,Headphones item 6136 priced at 144.11 with satisfaction 2
+REC-263,6137,Headphones,894.964152034135,2,0,2027-01-02T21:00:00+00:00,Headphones item 6137 priced at 894.96 with satisfaction 2
+REC-264,6138,Smartphones,743.1162539791837,2,0,2027-01-03T00:00:00+00:00,Smartphones item 6138 priced at 743.12 with satisfaction 2
+REC-265,6139,Headphones,2573.5312038552893,3,0,2027-01-03T03:00:00+00:00,Headphones item 6139 priced at 2573.53 with satisfaction 3
+REC-266,6140,Smartphones,2056.106676784643,1,1,2027-01-03T06:00:00+00:00,Smartphones item 6140 priced at 2056.11 with satisfaction 1
+REC-267,6141,Laptops,1357.1308004347939,4,1,2027-01-03T09:00:00+00:00,Laptops item 6141 priced at 1357.13 with satisfaction 4
+REC-268,6142,Smartphones,1041.744225885516,5,1,2027-01-03T12:00:00+00:00,Smartphones item 6142 priced at 1041.74 with satisfaction 5
+REC-269,6143,Headphones,1263.2760528828637,1,0,2027-01-03T15:00:00+00:00,Headphones item 6143 priced at 1263.28 with satisfaction 1
+REC-270,6144,Smart Watches,1946.4266803740854,5,1,2027-01-03T18:00:00+00:00,Smart Watches item 6144 priced at 1946.43 with satisfaction 5
+REC-271,6145,Headphones,2127.800927299534,2,1,2027-01-03T21:00:00+00:00,Headphones item 6145 priced at 2127.8 with satisfaction 2
+REC-272,6146,Laptops,752.9558720085558,3,1,2027-01-04T00:00:00+00:00,Laptops item 6146 priced at 752.96 with satisfaction 3
+REC-273,6147,Tablets,1113.521454347736,4,1,2027-01-04T03:00:00+00:00,Tablets item 6147 priced at 1113.52 with satisfaction 4
+REC-274,6148,Tablets,1541.380253135379,3,1,2027-01-04T06:00:00+00:00,Tablets item 6148 priced at 1541.38 with satisfaction 3
+REC-275,6149,Laptops,2691.3195749173788,4,1,2027-01-04T09:00:00+00:00,Laptops item 6149 priced at 2691.32 with satisfaction 4
+REC-276,6150,Tablets,305.2419232059764,4,0,2027-01-04T12:00:00+00:00,Tablets item 6150 priced at 305.24 with satisfaction 4
+REC-277,6151,Tablets,2004.5072629270949,2,0,2027-01-04T15:00:00+00:00,Tablets item 6151 priced at 2004.51 with satisfaction 2
+REC-278,6152,Laptops,631.2060542250263,3,1,2027-01-04T18:00:00+00:00,Laptops item 6152 priced at 631.21 with satisfaction 3
+REC-279,6153,Headphones,1668.0065950471771,4,1,2027-01-04T21:00:00+00:00,Headphones item 6153 priced at 1668.01 with satisfaction 4
+REC-280,6154,Laptops,306.08504436443775,4,1,2027-01-05T00:00:00+00:00,Laptops item 6154 priced at 306.09 with satisfaction 4
+REC-281,6155,Smartphones,2786.2189940034777,2,0,2027-01-05T03:00:00+00:00,Smartphones item 6155 priced at 2786.22 with satisfaction 2
+REC-282,6156,Smartphones,2437.496069816139,1,0,2027-01-05T06:00:00+00:00,Smartphones item 6156 priced at 2437.5 with satisfaction 1
+REC-283,6157,Smartphones,2285.8923543161404,1,1,2027-01-05T09:00:00+00:00,Smartphones item 6157 priced at 2285.89 with satisfaction 1
+REC-284,6158,Smartphones,1908.8110170317048,5,1,2027-01-05T12:00:00+00:00,Smartphones item 6158 priced at 1908.81 with satisfaction 5
+REC-285,6159,Smart Watches,1872.5148672302244,1,0,2027-01-05T15:00:00+00:00,Smart Watches item 6159 priced at 1872.51 with satisfaction 1
+REC-286,6160,Smart Watches,1909.1553791368242,5,1,2027-01-05T18:00:00+00:00,Smart Watches item 6160 priced at 1909.16 with satisfaction 5
+REC-287,6161,Tablets,2920.143852968892,3,0,2027-01-05T21:00:00+00:00,Tablets item 6161 priced at 2920.14 with satisfaction 3
+REC-288,6162,Headphones,400.1667384346393,2,0,2027-01-06T00:00:00+00:00,Headphones item 6162 priced at 400.17 with satisfaction 2
+REC-289,6163,Smart Watches,2409.107154605812,3,0,2027-01-06T03:00:00+00:00,Smart Watches item 6163 priced at 2409.11 with satisfaction 3
+REC-290,6164,Headphones,141.50328849198087,1,0,2027-01-06T06:00:00+00:00,Headphones item 6164 priced at 141.5 with satisfaction 1
+REC-291,6165,Headphones,2729.6660387787315,3,1,2027-01-06T09:00:00+00:00,Headphones item 6165 priced at 2729.67 with satisfaction 3
+REC-292,6166,Headphones,2330.699143373209,3,1,2027-01-06T12:00:00+00:00,Headphones item 6166 priced at 2330.7 with satisfaction 3
+REC-293,6167,Headphones,2250.6901185315305,4,0,2027-01-06T15:00:00+00:00,Headphones item 6167 priced at 2250.69 with satisfaction 4
+REC-294,6168,Smartphones,864.7020927380277,3,1,2027-01-06T18:00:00+00:00,Smartphones item 6168 priced at 864.7 with satisfaction 3
+REC-295,6169,Smartphones,1879.6279908974916,4,1,2027-01-06T21:00:00+00:00,Smartphones item 6169 priced at 1879.63 with satisfaction 4
+REC-296,6170,Laptops,503.1329167031725,2,1,2027-01-07T00:00:00+00:00,Laptops item 6170 priced at 503.13 with satisfaction 2
+REC-297,6171,Laptops,2247.6993186312548,2,0,2027-01-07T03:00:00+00:00,Laptops item 6171 priced at 2247.7 with satisfaction 2
+REC-298,6172,Tablets,2719.2368895306504,5,1,2027-01-07T06:00:00+00:00,Tablets item 6172 priced at 2719.24 with satisfaction 5
+REC-299,6173,Headphones,1344.4896637162492,3,1,2027-01-07T09:00:00+00:00,Headphones item 6173 priced at 1344.49 with satisfaction 3
+REC-300,6174,Smartphones,733.0443794175014,4,1,2027-01-07T12:00:00+00:00,Smartphones item 6174 priced at 733.04 with satisfaction 4
+REC-301,6175,Smart Watches,614.7603601751732,2,1,2027-01-07T15:00:00+00:00,Smart Watches item 6175 priced at 614.76 with satisfaction 2
+REC-302,6176,Smart Watches,1759.9320488955975,3,1,2027-01-07T18:00:00+00:00,Smart Watches item 6176 priced at 1759.93 with satisfaction 3
+REC-303,6177,Headphones,287.073233047602,1,0,2027-01-07T21:00:00+00:00,Headphones item 6177 priced at 287.07 with satisfaction 1
+REC-304,6178,Laptops,2073.6638301065777,4,1,2027-01-08T00:00:00+00:00,Laptops item 6178 priced at 2073.66 with satisfaction 4
+REC-305,6179,Headphones,1134.9222627812683,2,0,2027-01-08T03:00:00+00:00,Headphones item 6179 priced at 1134.92 with satisfaction 2
+REC-306,6180,Headphones,1506.7137537920432,4,1,2027-01-08T06:00:00+00:00,Headphones item 6180 priced at 1506.71 with satisfaction 4
+REC-307,6181,Headphones,466.3964118000653,4,0,2027-01-08T09:00:00+00:00,Headphones item 6181 priced at 466.4 with satisfaction 4
+REC-308,6182,Smart Watches,1068.4373791064718,3,0,2027-01-08T12:00:00+00:00,Smart Watches item 6182 priced at 1068.44 with satisfaction 3
+REC-309,6183,Smart Watches,558.9930014860902,3,0,2027-01-08T15:00:00+00:00,Smart Watches item 6183 priced at 558.99 with satisfaction 3
+REC-310,6184,Smart Watches,1518.9957788426814,1,0,2027-01-08T18:00:00+00:00,Smart Watches item 6184 priced at 1519.0 with satisfaction 1
+REC-311,6185,Laptops,2417.1205321652064,1,0,2027-01-08T21:00:00+00:00,Laptops item 6185 priced at 2417.12 with satisfaction 1
+REC-312,6186,Laptops,502.40240602816715,4,1,2027-01-09T00:00:00+00:00,Laptops item 6186 priced at 502.4 with satisfaction 4
+REC-313,6187,Smart Watches,1377.9084335957912,2,1,2027-01-09T03:00:00+00:00,Smart Watches item 6187 priced at 1377.91 with satisfaction 2
+REC-314,6188,Laptops,234.6492548635084,2,0,2027-01-09T06:00:00+00:00,Laptops item 6188 priced at 234.65 with satisfaction 2
+REC-315,6189,Headphones,248.2459001027345,3,0,2027-01-09T09:00:00+00:00,Headphones item 6189 priced at 248.25 with satisfaction 3
+REC-316,6190,Laptops,616.5152934185354,1,0,2027-01-09T12:00:00+00:00,Laptops item 6190 priced at 616.52 with satisfaction 1
+REC-317,6191,Headphones,2042.5706142109273,2,0,2027-01-09T15:00:00+00:00,Headphones item 6191 priced at 2042.57 with satisfaction 2
+REC-318,6192,Headphones,1053.4856930544843,3,0,2027-01-09T18:00:00+00:00,Headphones item 6192 priced at 1053.49 with satisfaction 3
+REC-319,6193,Laptops,2759.443938307891,4,1,2027-01-09T21:00:00+00:00,Laptops item 6193 priced at 2759.44 with satisfaction 4
+REC-320,6194,Headphones,548.8076048570358,1,0,2027-01-10T00:00:00+00:00,Headphones item 6194 priced at 548.81 with satisfaction 1
+REC-321,6195,Tablets,541.1608440896716,1,1,2027-01-10T03:00:00+00:00,Tablets item 6195 priced at 541.16 with satisfaction 1
+REC-322,6196,Tablets,2631.290206236958,3,0,2027-01-10T06:00:00+00:00,Tablets item 6196 priced at 2631.29 with satisfaction 3
+REC-323,6197,Laptops,954.3204959371412,1,0,2027-01-10T09:00:00+00:00,Laptops item 6197 priced at 954.32 with satisfaction 1
+REC-324,6198,Laptops,1747.4311972818894,4,1,2027-01-10T12:00:00+00:00,Laptops item 6198 priced at 1747.43 with satisfaction 4
+REC-325,6199,Tablets,1947.5716926642206,2,1,2027-01-10T15:00:00+00:00,Tablets item 6199 priced at 1947.57 with satisfaction 2
+REC-326,6200,Laptops,1474.4139371842914,3,1,2027-01-10T18:00:00+00:00,Laptops item 6200 priced at 1474.41 with satisfaction 3
+REC-327,6201,Laptops,2565.0068759904575,5,1,2027-01-10T21:00:00+00:00,Laptops item 6201 priced at 2565.01 with satisfaction 5
+REC-328,6202,Smartphones,729.0774490097754,4,1,2027-01-11T00:00:00+00:00,Smartphones item 6202 priced at 729.08 with satisfaction 4
+REC-329,6203,Smart Watches,234.38461081838952,2,1,2027-01-11T03:00:00+00:00,Smart Watches item 6203 priced at 234.38 with satisfaction 2
+REC-330,6204,Laptops,1828.5142039140944,3,0,2027-01-11T06:00:00+00:00,Laptops item 6204 priced at 1828.51 with satisfaction 3
+REC-331,6205,Smart Watches,147.86522490401146,3,1,2027-01-11T09:00:00+00:00,Smart Watches item 6205 priced at 147.87 with satisfaction 3
+REC-332,6206,Smart Watches,2698.6241308476115,1,1,2027-01-11T12:00:00+00:00,Smart Watches item 6206 priced at 2698.62 with satisfaction 1
+REC-333,6207,Laptops,2351.4153454801526,4,0,2027-01-11T15:00:00+00:00,Laptops item 6207 priced at 2351.42 with satisfaction 4
+REC-334,6208,Smart Watches,2428.6594354410167,5,1,2027-01-11T18:00:00+00:00,Smart Watches item 6208 priced at 2428.66 with satisfaction 5
+REC-335,6209,Smartphones,1050.9366269067089,1,0,2027-01-11T21:00:00+00:00,Smartphones item 6209 priced at 1050.94 with satisfaction 1
+REC-336,6210,Tablets,856.3016241537734,3,0,2027-01-12T00:00:00+00:00,Tablets item 6210 priced at 856.3 with satisfaction 3
+REC-337,6211,Smartphones,1117.9322486257302,2,1,2027-01-12T03:00:00+00:00,Smartphones item 6211 priced at 1117.93 with satisfaction 2
+REC-338,6212,Headphones,2359.889069462686,2,0,2027-01-12T06:00:00+00:00,Headphones item 6212 priced at 2359.89 with satisfaction 2
+REC-339,6213,Laptops,1153.8597444627526,1,1,2027-01-12T09:00:00+00:00,Laptops item 6213 priced at 1153.86 with satisfaction 1
+REC-340,6214,Smartphones,1526.1321580719653,5,1,2027-01-12T12:00:00+00:00,Smartphones item 6214 priced at 1526.13 with satisfaction 5
+REC-341,6215,Headphones,2434.6578021325236,3,0,2027-01-12T15:00:00+00:00,Headphones item 6215 priced at 2434.66 with satisfaction 3
+REC-342,6216,Smartphones,2164.1356396925808,1,1,2027-01-12T18:00:00+00:00,Smartphones item 6216 priced at 2164.14 with satisfaction 1
+REC-343,6217,Smart Watches,489.08455702975067,3,0,2027-01-12T21:00:00+00:00,Smart Watches item 6217 priced at 489.08 with satisfaction 3
+REC-344,6218,Headphones,1396.3707649774383,3,0,2027-01-13T00:00:00+00:00,Headphones item 6218 priced at 1396.37 with satisfaction 3
+REC-345,6219,Smartphones,1577.8594560958163,2,0,2027-01-13T03:00:00+00:00,Smartphones item 6219 priced at 1577.86 with satisfaction 2
+REC-346,6220,Tablets,1369.2958726832512,2,0,2027-01-13T06:00:00+00:00,Tablets item 6220 priced at 1369.3 with satisfaction 2
+REC-347,6221,Headphones,957.9811806866842,4,1,2027-01-13T09:00:00+00:00,Headphones item 6221 priced at 957.98 with satisfaction 4
+REC-348,6222,Tablets,909.1284396132812,2,0,2027-01-13T12:00:00+00:00,Tablets item 6222 priced at 909.13 with satisfaction 2
+REC-349,6223,Laptops,1602.5361316830117,2,1,2027-01-13T15:00:00+00:00,Laptops item 6223 priced at 1602.54 with satisfaction 2
+REC-350,6224,Laptops,749.9971128269593,4,1,2027-01-13T18:00:00+00:00,Laptops item 6224 priced at 750.0 with satisfaction 4
+REC-351,6225,Smartphones,493.2402862131297,4,1,2027-01-13T21:00:00+00:00,Smartphones item 6225 priced at 493.24 with satisfaction 4
+REC-352,6226,Headphones,2181.1937530265786,5,1,2027-01-14T00:00:00+00:00,Headphones item 6226 priced at 2181.19 with satisfaction 5
+REC-353,6227,Headphones,2964.4839999726332,2,0,2027-01-14T03:00:00+00:00,Headphones item 6227 priced at 2964.48 with satisfaction 2
+REC-354,6228,Smart Watches,481.4994235667157,3,0,2027-01-14T06:00:00+00:00,Smart Watches item 6228 priced at 481.5 with satisfaction 3
+REC-355,6229,Laptops,392.85851852354995,1,1,2027-01-14T09:00:00+00:00,Laptops item 6229 priced at 392.86 with satisfaction 1
+REC-356,6230,Headphones,1085.9168537602618,4,1,2027-01-14T12:00:00+00:00,Headphones item 6230 priced at 1085.92 with satisfaction 4
+REC-357,6231,Laptops,2425.492177716275,1,0,2027-01-14T15:00:00+00:00,Laptops item 6231 priced at 2425.49 with satisfaction 1
+REC-358,6232,Smart Watches,2315.0462879989745,5,1,2027-01-14T18:00:00+00:00,Smart Watches item 6232 priced at 2315.05 with satisfaction 5
+REC-359,6233,Tablets,2704.6716776630024,2,1,2027-01-14T21:00:00+00:00,Tablets item 6233 priced at 2704.67 with satisfaction 2
+REC-360,6234,Laptops,742.4232773944391,3,1,2027-01-15T00:00:00+00:00,Laptops item 6234 priced at 742.42 with satisfaction 3
+REC-361,6235,Smart Watches,1900.3592581713535,3,0,2027-01-15T03:00:00+00:00,Smart Watches item 6235 priced at 1900.36 with satisfaction 3
+REC-362,6236,Headphones,2559.709720154385,2,1,2027-01-15T06:00:00+00:00,Headphones item 6236 priced at 2559.71 with satisfaction 2
+REC-363,6237,Smart Watches,2391.296268645143,4,1,2027-01-15T09:00:00+00:00,Smart Watches item 6237 priced at 2391.3 with satisfaction 4
+REC-364,6238,Laptops,2056.14274470161,3,1,2027-01-15T12:00:00+00:00,Laptops item 6238 priced at 2056.14 with satisfaction 3
+REC-365,6239,Smart Watches,2700.9742506853886,2,1,2027-01-15T15:00:00+00:00,Smart Watches item 6239 priced at 2700.97 with satisfaction 2
+REC-366,6240,Smart Watches,2349.128303809005,2,0,2027-01-15T18:00:00+00:00,Smart Watches item 6240 priced at 2349.13 with satisfaction 2
+REC-367,6241,Smartphones,2329.204374614054,2,0,2027-01-15T21:00:00+00:00,Smartphones item 6241 priced at 2329.2 with satisfaction 2
+REC-368,6242,Tablets,1620.870758360311,1,0,2027-01-16T00:00:00+00:00,Tablets item 6242 priced at 1620.87 with satisfaction 1
+REC-369,6243,Headphones,146.64023576379236,3,0,2027-01-16T03:00:00+00:00,Headphones item 6243 priced at 146.64 with satisfaction 3
+REC-370,6244,Smartphones,2261.7379227979554,5,1,2027-01-16T06:00:00+00:00,Smartphones item 6244 priced at 2261.74 with satisfaction 5
+REC-371,6245,Laptops,2334.8808749629948,2,0,2027-01-16T09:00:00+00:00,Laptops item 6245 priced at 2334.88 with satisfaction 2
+REC-372,6246,Smart Watches,2969.9242547048716,2,1,2027-01-16T12:00:00+00:00,Smart Watches item 6246 priced at 2969.92 with satisfaction 2
+REC-373,6247,Headphones,1827.5656430504491,1,1,2027-01-16T15:00:00+00:00,Headphones item 6247 priced at 1827.57 with satisfaction 1
+REC-374,6248,Tablets,905.0791559499635,4,1,2027-01-16T18:00:00+00:00,Tablets item 6248 priced at 905.08 with satisfaction 4
+REC-375,6249,Smart Watches,737.4244211040563,1,1,2027-01-16T21:00:00+00:00,Smart Watches item 6249 priced at 737.42 with satisfaction 1
+REC-376,6250,Tablets,1142.8860109806087,3,0,2027-01-17T00:00:00+00:00,Tablets item 6250 priced at 1142.89 with satisfaction 3
+REC-377,6251,Smartphones,2283.1671201020754,1,0,2027-01-17T03:00:00+00:00,Smartphones item 6251 priced at 2283.17 with satisfaction 1
+REC-378,6252,Headphones,1434.0021034288457,5,0,2027-01-17T06:00:00+00:00,Headphones item 6252 priced at 1434.0 with satisfaction 5
+REC-379,6253,Smartphones,1478.7443578894863,1,0,2027-01-17T09:00:00+00:00,Smartphones item 6253 priced at 1478.74 with satisfaction 1
+REC-380,6254,Tablets,447.2202787438818,4,1,2027-01-17T12:00:00+00:00,Tablets item 6254 priced at 447.22 with satisfaction 4
+REC-381,6255,Tablets,1092.302671064964,2,0,2027-01-17T15:00:00+00:00,Tablets item 6255 priced at 1092.3 with satisfaction 2
+REC-382,6256,Smart Watches,1629.1434185963892,2,0,2027-01-17T18:00:00+00:00,Smart Watches item 6256 priced at 1629.14 with satisfaction 2
+REC-383,6257,Headphones,1765.1836883485935,1,1,2027-01-17T21:00:00+00:00,Headphones item 6257 priced at 1765.18 with satisfaction 1
+REC-384,6258,Tablets,785.1301395096614,5,1,2027-01-18T00:00:00+00:00,Tablets item 6258 priced at 785.13 with satisfaction 5
+REC-385,6259,Headphones,2823.829792538351,1,0,2027-01-18T03:00:00+00:00,Headphones item 6259 priced at 2823.83 with satisfaction 1
+REC-386,6260,Smart Watches,1983.5439325812574,1,0,2027-01-18T06:00:00+00:00,Smart Watches item 6260 priced at 1983.54 with satisfaction 1
+REC-387,6261,Smartphones,235.08237388702995,5,1,2027-01-18T09:00:00+00:00,Smartphones item 6261 priced at 235.08 with satisfaction 5
+REC-388,6262,Smart Watches,2743.1499030002847,3,0,2027-01-18T12:00:00+00:00,Smart Watches item 6262 priced at 2743.15 with satisfaction 3
+REC-389,6263,Smartphones,105.51729655236598,4,1,2027-01-18T15:00:00+00:00,Smartphones item 6263 priced at 105.52 with satisfaction 4
+REC-390,6264,Smartphones,700.4863231416954,5,1,2027-01-18T18:00:00+00:00,Smartphones item 6264 priced at 700.49 with satisfaction 5
+REC-391,6265,Tablets,1458.531815514107,1,0,2027-01-18T21:00:00+00:00,Tablets item 6265 priced at 1458.53 with satisfaction 1
+REC-392,6266,Tablets,674.2047269824617,3,0,2027-01-19T00:00:00+00:00,Tablets item 6266 priced at 674.2 with satisfaction 3
+REC-393,6267,Smartphones,2576.7175081382784,5,1,2027-01-19T03:00:00+00:00,Smartphones item 6267 priced at 2576.72 with satisfaction 5
+REC-394,6268,Smart Watches,2056.0212087960085,1,1,2027-01-19T06:00:00+00:00,Smart Watches item 6268 priced at 2056.02 with satisfaction 1
+REC-395,6269,Laptops,680.6557390451895,5,1,2027-01-19T09:00:00+00:00,Laptops item 6269 priced at 680.66 with satisfaction 5
+REC-396,6270,Smartphones,510.36311628537146,1,0,2027-01-19T12:00:00+00:00,Smartphones item 6270 priced at 510.36 with satisfaction 1
+REC-397,6271,Smart Watches,1887.8245194289532,3,1,2027-01-19T15:00:00+00:00,Smart Watches item 6271 priced at 1887.82 with satisfaction 3
+REC-398,6272,Laptops,1767.8369130458532,3,0,2027-01-19T18:00:00+00:00,Laptops item 6272 priced at 1767.84 with satisfaction 3
+REC-399,6273,Tablets,846.4880577496289,4,1,2027-01-19T21:00:00+00:00,Tablets item 6273 priced at 846.49 with satisfaction 4
+REC-400,6274,Headphones,1097.9058937626733,3,0,2027-01-20T00:00:00+00:00,Headphones item 6274 priced at 1097.91 with satisfaction 3
+REC-401,6275,Headphones,2891.508845796347,5,1,2027-01-20T03:00:00+00:00,Headphones item 6275 priced at 2891.51 with satisfaction 5
+REC-402,6276,Tablets,223.0126104781877,3,0,2027-01-20T06:00:00+00:00,Tablets item 6276 priced at 223.01 with satisfaction 3
+REC-403,6277,Smart Watches,1825.6795245745132,1,1,2027-01-20T09:00:00+00:00,Smart Watches item 6277 priced at 1825.68 with satisfaction 1
+REC-404,6278,Tablets,580.210298134067,4,1,2027-01-20T12:00:00+00:00,Tablets item 6278 priced at 580.21 with satisfaction 4
+REC-405,6279,Laptops,672.5125591262165,5,1,2027-01-20T15:00:00+00:00,Laptops item 6279 priced at 672.51 with satisfaction 5
+REC-406,6280,Smartphones,2171.7499278766427,5,0,2027-01-20T18:00:00+00:00,Smartphones item 6280 priced at 2171.75 with satisfaction 5
+REC-407,6281,Tablets,1826.048130758952,2,1,2027-01-20T21:00:00+00:00,Tablets item 6281 priced at 1826.05 with satisfaction 2
+REC-408,6282,Smartphones,2443.5894459147216,1,1,2027-01-21T00:00:00+00:00,Smartphones item 6282 priced at 2443.59 with satisfaction 1
+REC-409,6283,Headphones,461.6711286137131,3,1,2027-01-21T03:00:00+00:00,Headphones item 6283 priced at 461.67 with satisfaction 3
+REC-410,6284,Tablets,2650.625999282717,4,0,2027-01-21T06:00:00+00:00,Tablets item 6284 priced at 2650.63 with satisfaction 4
+REC-411,6285,Smart Watches,1375.3584086995293,2,0,2027-01-21T09:00:00+00:00,Smart Watches item 6285 priced at 1375.36 with satisfaction 2
+REC-412,6286,Smart Watches,1375.64105681125,2,1,2027-01-21T12:00:00+00:00,Smart Watches item 6286 priced at 1375.64 with satisfaction 2
+REC-413,6287,Headphones,400.5706814918597,3,0,2027-01-21T15:00:00+00:00,Headphones item 6287 priced at 400.57 with satisfaction 3
+REC-414,6288,Smart Watches,1249.229469190064,3,0,2027-01-21T18:00:00+00:00,Smart Watches item 6288 priced at 1249.23 with satisfaction 3
+REC-415,6289,Headphones,1475.6595747727495,5,1,2027-01-21T21:00:00+00:00,Headphones item 6289 priced at 1475.66 with satisfaction 5
+REC-416,6290,Smart Watches,516.3770629457176,5,1,2027-01-22T00:00:00+00:00,Smart Watches item 6290 priced at 516.38 with satisfaction 5
+REC-417,6291,Laptops,1605.2963565778798,1,0,2027-01-22T03:00:00+00:00,Laptops item 6291 priced at 1605.3 with satisfaction 1
+REC-418,6292,Laptops,543.680291244988,2,1,2027-01-22T06:00:00+00:00,Laptops item 6292 priced at 543.68 with satisfaction 2
+REC-419,6293,Smart Watches,2258.672539626075,3,1,2027-01-22T09:00:00+00:00,Smart Watches item 6293 priced at 2258.67 with satisfaction 3
+REC-420,6294,Smart Watches,1096.7894736286319,4,1,2027-01-22T12:00:00+00:00,Smart Watches item 6294 priced at 1096.79 with satisfaction 4
+REC-421,6295,Smartphones,2448.6625116409245,1,0,2027-01-22T15:00:00+00:00,Smartphones item 6295 priced at 2448.66 with satisfaction 1
+REC-422,6296,Smartphones,2962.2539992184993,5,1,2027-01-22T18:00:00+00:00,Smartphones item 6296 priced at 2962.25 with satisfaction 5
+REC-423,6297,Tablets,2834.6084093820164,4,1,2027-01-22T21:00:00+00:00,Tablets item 6297 priced at 2834.61 with satisfaction 4
+REC-424,6298,Smartphones,561.2255003843326,3,0,2027-01-23T00:00:00+00:00,Smartphones item 6298 priced at 561.23 with satisfaction 3
+REC-425,6299,Laptops,986.8348770604105,1,0,2027-01-23T03:00:00+00:00,Laptops item 6299 priced at 986.83 with satisfaction 1
+REC-426,6300,Headphones,2367.8000017182862,5,1,2027-01-23T06:00:00+00:00,Headphones item 6300 priced at 2367.8 with satisfaction 5
+REC-427,6301,Laptops,1375.055649437845,1,1,2027-01-23T09:00:00+00:00,Laptops item 6301 priced at 1375.06 with satisfaction 1
+REC-428,6302,Smart Watches,2147.826171753404,1,0,2027-01-23T12:00:00+00:00,Smart Watches item 6302 priced at 2147.83 with satisfaction 1
+REC-429,6303,Headphones,2336.6202026350775,3,1,2027-01-23T15:00:00+00:00,Headphones item 6303 priced at 2336.62 with satisfaction 3
+REC-430,6304,Smartphones,1741.9541534636699,4,1,2027-01-23T18:00:00+00:00,Smartphones item 6304 priced at 1741.95 with satisfaction 4
+REC-431,6305,Tablets,1018.7458250710283,5,1,2027-01-23T21:00:00+00:00,Tablets item 6305 priced at 1018.75 with satisfaction 5
+REC-432,6306,Tablets,2645.1954963632165,2,0,2027-01-24T00:00:00+00:00,Tablets item 6306 priced at 2645.2 with satisfaction 2
+REC-433,6307,Tablets,508.72733926485216,4,1,2027-01-24T03:00:00+00:00,Tablets item 6307 priced at 508.73 with satisfaction 4
+REC-434,6308,Smart Watches,110.26709061102534,3,1,2027-01-24T06:00:00+00:00,Smart Watches item 6308 priced at 110.27 with satisfaction 3
+REC-435,6309,Headphones,2102.348723085321,3,0,2027-01-24T09:00:00+00:00,Headphones item 6309 priced at 2102.35 with satisfaction 3
+REC-436,6310,Smart Watches,1675.9165192294076,1,0,2027-01-24T12:00:00+00:00,Smart Watches item 6310 priced at 1675.92 with satisfaction 1
+REC-437,6311,Tablets,1764.8099460121623,4,1,2027-01-24T15:00:00+00:00,Tablets item 6311 priced at 1764.81 with satisfaction 4
+REC-438,6312,Tablets,623.6623058913146,5,1,2027-01-24T18:00:00+00:00,Tablets item 6312 priced at 623.66 with satisfaction 5
+REC-439,6313,Laptops,2486.6972751538297,3,1,2027-01-24T21:00:00+00:00,Laptops item 6313 priced at 2486.7 with satisfaction 3
+REC-440,6314,Smartphones,2345.4069580850014,3,0,2027-01-25T00:00:00+00:00,Smartphones item 6314 priced at 2345.41 with satisfaction 3
+REC-441,6315,Smart Watches,2667.1624224703864,4,0,2027-01-25T03:00:00+00:00,Smart Watches item 6315 priced at 2667.16 with satisfaction 4
+REC-442,6316,Headphones,1003.1592753051636,5,0,2027-01-25T06:00:00+00:00,Headphones item 6316 priced at 1003.16 with satisfaction 5
+REC-443,6317,Smartphones,248.8615517466092,3,0,2027-01-25T09:00:00+00:00,Smartphones item 6317 priced at 248.86 with satisfaction 3
+REC-444,6318,Headphones,905.7513403631904,2,1,2027-01-25T12:00:00+00:00,Headphones item 6318 priced at 905.75 with satisfaction 2
+REC-445,6319,Headphones,1054.6658826855605,5,1,2027-01-25T15:00:00+00:00,Headphones item 6319 priced at 1054.67 with satisfaction 5
+REC-446,6320,Laptops,699.8201563401212,4,1,2027-01-25T18:00:00+00:00,Laptops item 6320 priced at 699.82 with satisfaction 4
+REC-447,6321,Tablets,2371.5348709501695,1,1,2027-01-25T21:00:00+00:00,Tablets item 6321 priced at 2371.53 with satisfaction 1
+REC-448,6322,Tablets,2763.5971033765227,2,1,2027-01-26T00:00:00+00:00,Tablets item 6322 priced at 2763.6 with satisfaction 2
+REC-449,6323,Smart Watches,1112.8179705274292,2,1,2027-01-26T03:00:00+00:00,Smart Watches item 6323 priced at 1112.82 with satisfaction 2
+REC-450,6324,Smart Watches,158.71809420111856,2,1,2027-01-26T06:00:00+00:00,Smart Watches item 6324 priced at 158.72 with satisfaction 2
+REC-451,6325,Smart Watches,969.2203065825446,3,0,2027-01-26T09:00:00+00:00,Smart Watches item 6325 priced at 969.22 with satisfaction 3
+REC-452,6326,Smart Watches,2385.646867975174,3,1,2027-01-26T12:00:00+00:00,Smart Watches item 6326 priced at 2385.65 with satisfaction 3
+REC-453,6327,Headphones,512.5711284903675,1,0,2027-01-26T15:00:00+00:00,Headphones item 6327 priced at 512.57 with satisfaction 1
+REC-454,6328,Smartphones,1218.161921793456,2,0,2027-01-26T18:00:00+00:00,Smartphones item 6328 priced at 1218.16 with satisfaction 2
+REC-455,6329,Smart Watches,564.0865674220097,3,0,2027-01-26T21:00:00+00:00,Smart Watches item 6329 priced at 564.09 with satisfaction 3
+REC-456,6330,Smartphones,321.0001032797874,4,1,2027-01-27T00:00:00+00:00,Smartphones item 6330 priced at 321.0 with satisfaction 4
+REC-457,6331,Laptops,2039.455630533292,3,0,2027-01-27T03:00:00+00:00,Laptops item 6331 priced at 2039.46 with satisfaction 3
+REC-458,6332,Laptops,425.2356623593815,4,1,2027-01-27T06:00:00+00:00,Laptops item 6332 priced at 425.24 with satisfaction 4
+REC-459,6333,Smartphones,815.3948184767058,5,1,2027-01-27T09:00:00+00:00,Smartphones item 6333 priced at 815.39 with satisfaction 5
+REC-460,6334,Tablets,473.0164030347607,1,1,2027-01-27T12:00:00+00:00,Tablets item 6334 priced at 473.02 with satisfaction 1
+REC-461,6335,Laptops,932.8891399288029,4,1,2027-01-27T15:00:00+00:00,Laptops item 6335 priced at 932.89 with satisfaction 4
+REC-462,6336,Smartphones,1074.0877100162718,5,1,2027-01-27T18:00:00+00:00,Smartphones item 6336 priced at 1074.09 with satisfaction 5
+REC-463,6337,Tablets,2123.2038286263087,4,1,2027-01-27T21:00:00+00:00,Tablets item 6337 priced at 2123.2 with satisfaction 4
+REC-464,6338,Tablets,374.6957670013163,1,0,2027-01-28T00:00:00+00:00,Tablets item 6338 priced at 374.7 with satisfaction 1
+REC-465,6339,Tablets,1564.8673205060245,1,0,2027-01-28T03:00:00+00:00,Tablets item 6339 priced at 1564.87 with satisfaction 1
+REC-466,6340,Smartphones,1683.8534050514575,3,0,2027-01-28T06:00:00+00:00,Smartphones item 6340 priced at 1683.85 with satisfaction 3
+REC-467,6341,Smart Watches,1232.5014825770097,2,1,2027-01-28T09:00:00+00:00,Smart Watches item 6341 priced at 1232.5 with satisfaction 2
+REC-468,6342,Tablets,682.2556840802595,2,0,2027-01-28T12:00:00+00:00,Tablets item 6342 priced at 682.26 with satisfaction 2
+REC-469,6343,Smart Watches,2297.7738788982774,2,0,2027-01-28T15:00:00+00:00,Smart Watches item 6343 priced at 2297.77 with satisfaction 2
+REC-470,6344,Laptops,2836.3146145310175,1,0,2027-01-28T18:00:00+00:00,Laptops item 6344 priced at 2836.31 with satisfaction 1
+REC-471,6345,Laptops,1880.1089743134619,2,0,2027-01-28T21:00:00+00:00,Laptops item 6345 priced at 1880.11 with satisfaction 2
+REC-472,6346,Tablets,2756.6367634998196,5,1,2027-01-29T00:00:00+00:00,Tablets item 6346 priced at 2756.64 with satisfaction 5
+REC-473,6347,Headphones,1773.7318907796084,1,0,2027-01-29T03:00:00+00:00,Headphones item 6347 priced at 1773.73 with satisfaction 1
+REC-474,6348,Tablets,933.4270576631623,5,1,2027-01-29T06:00:00+00:00,Tablets item 6348 priced at 933.43 with satisfaction 5
+REC-475,6349,Smartphones,1226.567618616943,4,1,2027-01-29T09:00:00+00:00,Smartphones item 6349 priced at 1226.57 with satisfaction 4
+REC-476,6350,Smartphones,746.9179913252183,3,1,2027-01-29T12:00:00+00:00,Smartphones item 6350 priced at 746.92 with satisfaction 3
+REC-477,6351,Laptops,1375.7642457826823,5,0,2027-01-29T15:00:00+00:00,Laptops item 6351 priced at 1375.76 with satisfaction 5
+REC-478,6352,Laptops,1106.3122084641695,2,1,2027-01-29T18:00:00+00:00,Laptops item 6352 priced at 1106.31 with satisfaction 2
+REC-479,6353,Smartphones,2876.3355737897264,3,1,2027-01-29T21:00:00+00:00,Smartphones item 6353 priced at 2876.34 with satisfaction 3
+REC-480,6354,Headphones,440.7240407933784,5,1,2027-01-30T00:00:00+00:00,Headphones item 6354 priced at 440.72 with satisfaction 5
+REC-481,6355,Smart Watches,2086.2852888145926,2,1,2027-01-30T03:00:00+00:00,Smart Watches item 6355 priced at 2086.29 with satisfaction 2
+REC-482,6356,Smartphones,1270.4201542029102,4,1,2027-01-30T06:00:00+00:00,Smartphones item 6356 priced at 1270.42 with satisfaction 4
+REC-483,6357,Laptops,2082.612545730102,2,0,2027-01-30T09:00:00+00:00,Laptops item 6357 priced at 2082.61 with satisfaction 2
+REC-484,6358,Laptops,427.11950008313926,4,1,2027-01-30T12:00:00+00:00,Laptops item 6358 priced at 427.12 with satisfaction 4
+REC-485,6359,Smart Watches,662.6562164840468,1,1,2027-01-30T15:00:00+00:00,Smart Watches item 6359 priced at 662.66 with satisfaction 1
+REC-486,6360,Smart Watches,2018.747088517377,3,1,2027-01-30T18:00:00+00:00,Smart Watches item 6360 priced at 2018.75 with satisfaction 3
+REC-487,6361,Tablets,1623.4082051084533,3,0,2027-01-30T21:00:00+00:00,Tablets item 6361 priced at 1623.41 with satisfaction 3
+REC-488,6362,Tablets,333.28482854473395,5,0,2027-01-31T00:00:00+00:00,Tablets item 6362 priced at 333.28 with satisfaction 5
+REC-489,6363,Laptops,252.93448714688975,5,1,2027-01-31T03:00:00+00:00,Laptops item 6363 priced at 252.93 with satisfaction 5
+REC-490,6364,Smart Watches,1804.625123307324,3,0,2027-01-31T06:00:00+00:00,Smart Watches item 6364 priced at 1804.63 with satisfaction 3
+REC-491,6365,Headphones,2181.601923294225,4,1,2027-01-31T09:00:00+00:00,Headphones item 6365 priced at 2181.6 with satisfaction 4
+REC-492,6366,Smart Watches,403.1945088204001,5,1,2027-01-31T12:00:00+00:00,Smart Watches item 6366 priced at 403.19 with satisfaction 5
+REC-493,6367,Smartphones,717.2494984901097,1,0,2027-01-31T15:00:00+00:00,Smartphones item 6367 priced at 717.25 with satisfaction 1
+REC-494,6368,Smart Watches,2637.4644039809505,2,0,2027-01-31T18:00:00+00:00,Smart Watches item 6368 priced at 2637.46 with satisfaction 2
+REC-495,6369,Headphones,849.8871181504637,2,1,2027-01-31T21:00:00+00:00,Headphones item 6369 priced at 849.89 with satisfaction 2
+REC-496,6370,Smartphones,782.3448042209474,2,0,2027-02-01T00:00:00+00:00,Smartphones item 6370 priced at 782.34 with satisfaction 2
+REC-497,6371,Tablets,2026.5690557330054,2,0,2027-02-01T03:00:00+00:00,Tablets item 6371 priced at 2026.57 with satisfaction 2
+REC-498,6372,Smartphones,2922.418067736689,3,1,2027-02-01T06:00:00+00:00,Smartphones item 6372 priced at 2922.42 with satisfaction 3
+REC-499,6373,Laptops,603.5179302514398,4,1,2027-02-01T09:00:00+00:00,Laptops item 6373 priced at 603.52 with satisfaction 4
+REC-500,6374,Laptops,817.5430282780337,4,1,2027-02-01T12:00:00+00:00,Laptops item 6374 priced at 817.54 with satisfaction 4
+REC-501,6375,Headphones,556.4310034844261,4,1,2027-02-01T15:00:00+00:00,Headphones item 6375 priced at 556.43 with satisfaction 4
+REC-502,6376,Smart Watches,525.5869019634222,3,0,2027-02-01T18:00:00+00:00,Smart Watches item 6376 priced at 525.59 with satisfaction 3
+REC-503,6377,Laptops,2766.0066266610825,3,0,2027-02-01T21:00:00+00:00,Laptops item 6377 priced at 2766.01 with satisfaction 3
+REC-504,6378,Smartphones,1187.5787361593625,1,1,2027-02-02T00:00:00+00:00,Smartphones item 6378 priced at 1187.58 with satisfaction 1
+REC-505,6379,Headphones,2070.360452336311,5,1,2027-02-02T03:00:00+00:00,Headphones item 6379 priced at 2070.36 with satisfaction 5
+REC-506,6380,Headphones,1388.064294296956,3,0,2027-02-02T06:00:00+00:00,Headphones item 6380 priced at 1388.06 with satisfaction 3
+REC-507,6381,Smartphones,2584.65568215923,1,0,2027-02-02T09:00:00+00:00,Smartphones item 6381 priced at 2584.66 with satisfaction 1
+REC-508,6382,Headphones,319.2514972586671,2,1,2027-02-02T12:00:00+00:00,Headphones item 6382 priced at 319.25 with satisfaction 2
+REC-509,6383,Headphones,1768.2672870476135,3,1,2027-02-02T15:00:00+00:00,Headphones item 6383 priced at 1768.27 with satisfaction 3
+REC-510,6384,Smart Watches,2623.0108768011037,1,0,2027-02-02T18:00:00+00:00,Smart Watches item 6384 priced at 2623.01 with satisfaction 1
+REC-511,6385,Tablets,1199.696139602517,2,1,2027-02-02T21:00:00+00:00,Tablets item 6385 priced at 1199.7 with satisfaction 2
+REC-512,6386,Headphones,601.8621156629315,2,1,2027-02-03T00:00:00+00:00,Headphones item 6386 priced at 601.86 with satisfaction 2
+REC-513,6387,Tablets,2051.811074211846,4,1,2027-02-03T03:00:00+00:00,Tablets item 6387 priced at 2051.81 with satisfaction 4
+REC-514,6388,Tablets,1700.1490995769614,4,1,2027-02-03T06:00:00+00:00,Tablets item 6388 priced at 1700.15 with satisfaction 4
+REC-515,6389,Laptops,2320.886032143377,1,1,2027-02-03T09:00:00+00:00,Laptops item 6389 priced at 2320.89 with satisfaction 1
+REC-516,6390,Headphones,1473.568475851529,4,1,2027-02-03T12:00:00+00:00,Headphones item 6390 priced at 1473.57 with satisfaction 4
+REC-517,6391,Laptops,419.2960231225935,4,1,2027-02-03T15:00:00+00:00,Laptops item 6391 priced at 419.3 with satisfaction 4
+REC-518,6392,Tablets,2053.0256458359518,2,0,2027-02-03T18:00:00+00:00,Tablets item 6392 priced at 2053.03 with satisfaction 2
+REC-519,6393,Tablets,443.71565995537765,2,0,2027-02-03T21:00:00+00:00,Tablets item 6393 priced at 443.72 with satisfaction 2
+REC-520,6394,Smartphones,1465.2419069468458,4,1,2027-02-04T00:00:00+00:00,Smartphones item 6394 priced at 1465.24 with satisfaction 4
+REC-521,6395,Tablets,2129.937558635694,2,1,2027-02-04T03:00:00+00:00,Tablets item 6395 priced at 2129.94 with satisfaction 2
+REC-522,6396,Smartphones,2124.368612018198,1,0,2027-02-04T06:00:00+00:00,Smartphones item 6396 priced at 2124.37 with satisfaction 1
+REC-523,6397,Smartphones,2280.374051819895,4,1,2027-02-04T09:00:00+00:00,Smartphones item 6397 priced at 2280.37 with satisfaction 4
+REC-524,6398,Tablets,2128.803895069035,4,1,2027-02-04T12:00:00+00:00,Tablets item 6398 priced at 2128.8 with satisfaction 4
+REC-525,6399,Tablets,1670.5456157348578,3,1,2027-02-04T15:00:00+00:00,Tablets item 6399 priced at 1670.55 with satisfaction 3
+REC-526,6400,Headphones,2068.392912238218,2,1,2027-02-04T18:00:00+00:00,Headphones item 6400 priced at 2068.39 with satisfaction 2
+REC-527,6401,Tablets,2775.916897947536,2,1,2027-02-04T21:00:00+00:00,Tablets item 6401 priced at 2775.92 with satisfaction 2
+REC-528,6402,Smartphones,461.94586352919237,1,0,2027-02-05T00:00:00+00:00,Smartphones item 6402 priced at 461.95 with satisfaction 1
+REC-529,6403,Tablets,575.5914556509945,5,1,2027-02-05T03:00:00+00:00,Tablets item 6403 priced at 575.59 with satisfaction 5
+REC-530,6404,Tablets,552.7153850764942,2,1,2027-02-05T06:00:00+00:00,Tablets item 6404 priced at 552.72 with satisfaction 2
+REC-531,6405,Smart Watches,215.17491482002282,2,0,2027-02-05T09:00:00+00:00,Smart Watches item 6405 priced at 215.17 with satisfaction 2
+REC-532,6406,Smartphones,491.1680368985593,4,1,2027-02-05T12:00:00+00:00,Smartphones item 6406 priced at 491.17 with satisfaction 4
+REC-533,6407,Laptops,524.5180544792061,1,1,2027-02-05T15:00:00+00:00,Laptops item 6407 priced at 524.52 with satisfaction 1
+REC-534,6408,Headphones,2757.899644909666,3,1,2027-02-05T18:00:00+00:00,Headphones item 6408 priced at 2757.9 with satisfaction 3
+REC-535,6409,Smart Watches,2799.346438948092,2,0,2027-02-05T21:00:00+00:00,Smart Watches item 6409 priced at 2799.35 with satisfaction 2
+REC-536,6410,Headphones,1114.214987753367,4,1,2027-02-06T00:00:00+00:00,Headphones item 6410 priced at 1114.21 with satisfaction 4
+REC-537,6411,Smartphones,1179.3182428524328,5,1,2027-02-06T03:00:00+00:00,Smartphones item 6411 priced at 1179.32 with satisfaction 5
+REC-538,6412,Headphones,625.7117832001148,3,1,2027-02-06T06:00:00+00:00,Headphones item 6412 priced at 625.71 with satisfaction 3
+REC-539,6413,Smartphones,2486.702964202648,4,1,2027-02-06T09:00:00+00:00,Smartphones item 6413 priced at 2486.7 with satisfaction 4
+REC-540,6414,Laptops,2868.88780823637,1,0,2027-02-06T12:00:00+00:00,Laptops item 6414 priced at 2868.89 with satisfaction 1
+REC-541,6415,Laptops,755.046164709569,3,0,2027-02-06T15:00:00+00:00,Laptops item 6415 priced at 755.05 with satisfaction 3
+REC-542,6416,Smart Watches,2076.17235381794,1,0,2027-02-06T18:00:00+00:00,Smart Watches item 6416 priced at 2076.17 with satisfaction 1
+REC-543,6417,Headphones,2122.3773512012594,3,0,2027-02-06T21:00:00+00:00,Headphones item 6417 priced at 2122.38 with satisfaction 3
+REC-544,6418,Smart Watches,982.1411234780055,3,0,2027-02-07T00:00:00+00:00,Smart Watches item 6418 priced at 982.14 with satisfaction 3
+REC-545,6419,Headphones,779.414017037289,1,0,2027-02-07T03:00:00+00:00,Headphones item 6419 priced at 779.41 with satisfaction 1
+REC-546,6420,Laptops,1656.4964204860717,4,1,2027-02-07T06:00:00+00:00,Laptops item 6420 priced at 1656.5 with satisfaction 4
+REC-547,6421,Laptops,880.8493992782015,4,0,2027-02-07T09:00:00+00:00,Laptops item 6421 priced at 880.85 with satisfaction 4
+REC-548,6422,Tablets,541.8376668976482,2,0,2027-02-07T12:00:00+00:00,Tablets item 6422 priced at 541.84 with satisfaction 2
+REC-549,6423,Tablets,2619.4868048167164,1,0,2027-02-07T15:00:00+00:00,Tablets item 6423 priced at 2619.49 with satisfaction 1
+REC-550,6424,Smartphones,2251.5787085233073,3,1,2027-02-07T18:00:00+00:00,Smartphones item 6424 priced at 2251.58 with satisfaction 3
+REC-551,6425,Smart Watches,929.4303730420954,2,1,2027-02-07T21:00:00+00:00,Smart Watches item 6425 priced at 929.43 with satisfaction 2
+REC-552,6426,Smart Watches,436.3868370779754,2,0,2027-02-08T00:00:00+00:00,Smart Watches item 6426 priced at 436.39 with satisfaction 2
+REC-553,6427,Smartphones,337.10441257729815,1,0,2027-02-08T03:00:00+00:00,Smartphones item 6427 priced at 337.1 with satisfaction 1
+REC-554,6428,Smart Watches,2313.32676954434,3,0,2027-02-08T06:00:00+00:00,Smart Watches item 6428 priced at 2313.33 with satisfaction 3
+REC-555,6429,Laptops,827.5016642893104,4,1,2027-02-08T09:00:00+00:00,Laptops item 6429 priced at 827.5 with satisfaction 4
+REC-556,6430,Smart Watches,1644.2563399647,4,1,2027-02-08T12:00:00+00:00,Smart Watches item 6430 priced at 1644.26 with satisfaction 4
+REC-557,6431,Tablets,2684.6253998517327,3,1,2027-02-08T15:00:00+00:00,Tablets item 6431 priced at 2684.63 with satisfaction 3
+REC-558,6432,Laptops,1709.5707112322962,3,0,2027-02-08T18:00:00+00:00,Laptops item 6432 priced at 1709.57 with satisfaction 3
+REC-559,6433,Laptops,2341.7215380894363,3,0,2027-02-08T21:00:00+00:00,Laptops item 6433 priced at 2341.72 with satisfaction 3
+REC-560,6434,Smartphones,637.1456801378596,2,0,2027-02-09T00:00:00+00:00,Smartphones item 6434 priced at 637.15 with satisfaction 2
+REC-561,6435,Headphones,1448.6685179394576,3,0,2027-02-09T03:00:00+00:00,Headphones item 6435 priced at 1448.67 with satisfaction 3
+REC-562,6436,Headphones,2972.682154817706,2,0,2027-02-09T06:00:00+00:00,Headphones item 6436 priced at 2972.68 with satisfaction 2
+REC-563,6437,Smartphones,1927.9105227072941,3,1,2027-02-09T09:00:00+00:00,Smartphones item 6437 priced at 1927.91 with satisfaction 3
+REC-564,6438,Smart Watches,2993.2855431068865,5,1,2027-02-09T12:00:00+00:00,Smart Watches item 6438 priced at 2993.29 with satisfaction 5
+REC-565,6439,Laptops,147.7220091179177,5,0,2027-02-09T15:00:00+00:00,Laptops item 6439 priced at 147.72 with satisfaction 5
+REC-566,6440,Smart Watches,2886.601286847848,5,1,2027-02-09T18:00:00+00:00,Smart Watches item 6440 priced at 2886.6 with satisfaction 5
+REC-567,6441,Headphones,1330.3815125434378,4,1,2027-02-09T21:00:00+00:00,Headphones item 6441 priced at 1330.38 with satisfaction 4
+REC-568,6442,Tablets,1004.7127213605414,1,0,2027-02-10T00:00:00+00:00,Tablets item 6442 priced at 1004.71 with satisfaction 1
+REC-569,6443,Smartphones,475.9583039735498,5,1,2027-02-10T03:00:00+00:00,Smartphones item 6443 priced at 475.96 with satisfaction 5
+REC-570,6444,Laptops,136.27816731370848,2,1,2027-02-10T06:00:00+00:00,Laptops item 6444 priced at 136.28 with satisfaction 2
+REC-571,6445,Smart Watches,432.23116036065716,2,1,2027-02-10T09:00:00+00:00,Smart Watches item 6445 priced at 432.23 with satisfaction 2
+REC-572,6446,Tablets,2693.5654816536858,1,0,2027-02-10T12:00:00+00:00,Tablets item 6446 priced at 2693.57 with satisfaction 1
+REC-573,6447,Laptops,2077.6915966684187,5,1,2027-02-10T15:00:00+00:00,Laptops item 6447 priced at 2077.69 with satisfaction 5
+REC-574,6448,Headphones,2549.6214872093688,4,1,2027-02-10T18:00:00+00:00,Headphones item 6448 priced at 2549.62 with satisfaction 4
+REC-575,6449,Smart Watches,1360.9954510249158,4,0,2027-02-10T21:00:00+00:00,Smart Watches item 6449 priced at 1361.0 with satisfaction 4
+REC-576,6450,Tablets,1602.6000907799905,3,0,2027-02-11T00:00:00+00:00,Tablets item 6450 priced at 1602.6 with satisfaction 3
+REC-577,6451,Smartphones,2051.7761151562063,4,1,2027-02-11T03:00:00+00:00,Smartphones item 6451 priced at 2051.78 with satisfaction 4
+REC-578,6452,Smartphones,2576.653540881001,5,1,2027-02-11T06:00:00+00:00,Smartphones item 6452 priced at 2576.65 with satisfaction 5
+REC-579,6453,Smartphones,818.095257249494,1,0,2027-02-11T09:00:00+00:00,Smartphones item 6453 priced at 818.1 with satisfaction 1
+REC-580,6454,Laptops,2615.213691628329,2,0,2027-02-11T12:00:00+00:00,Laptops item 6454 priced at 2615.21 with satisfaction 2
+REC-581,6455,Smartphones,2220.495527729198,1,0,2027-02-11T15:00:00+00:00,Smartphones item 6455 priced at 2220.5 with satisfaction 1
+REC-582,6456,Headphones,2192.7830157136273,4,1,2027-02-11T18:00:00+00:00,Headphones item 6456 priced at 2192.78 with satisfaction 4
+REC-583,6457,Tablets,2911.7043375808234,2,1,2027-02-11T21:00:00+00:00,Tablets item 6457 priced at 2911.7 with satisfaction 2
+REC-584,6458,Laptops,1303.3025802771108,4,1,2027-02-12T00:00:00+00:00,Laptops item 6458 priced at 1303.3 with satisfaction 4
+REC-585,6459,Smartphones,2003.186880787124,1,0,2027-02-12T03:00:00+00:00,Smartphones item 6459 priced at 2003.19 with satisfaction 1
+REC-586,6460,Laptops,317.11977650744905,1,1,2027-02-12T06:00:00+00:00,Laptops item 6460 priced at 317.12 with satisfaction 1
+REC-587,6461,Smart Watches,637.8896185116147,5,1,2027-02-12T09:00:00+00:00,Smart Watches item 6461 priced at 637.89 with satisfaction 5
+REC-588,6462,Headphones,2461.1129112152094,3,1,2027-02-12T12:00:00+00:00,Headphones item 6462 priced at 2461.11 with satisfaction 3
+REC-589,6463,Smartphones,674.3737947134676,2,1,2027-02-12T15:00:00+00:00,Smartphones item 6463 priced at 674.37 with satisfaction 2
+REC-590,6464,Smartphones,1911.3435027971973,4,0,2027-02-12T18:00:00+00:00,Smartphones item 6464 priced at 1911.34 with satisfaction 4
+REC-591,6465,Headphones,1474.9387032416348,4,1,2027-02-12T21:00:00+00:00,Headphones item 6465 priced at 1474.94 with satisfaction 4
+REC-592,6466,Tablets,1763.5771140812894,4,1,2027-02-13T00:00:00+00:00,Tablets item 6466 priced at 1763.58 with satisfaction 4
+REC-593,6467,Smart Watches,696.7081631375468,5,1,2027-02-13T03:00:00+00:00,Smart Watches item 6467 priced at 696.71 with satisfaction 5
+REC-594,6468,Smart Watches,838.804482918348,3,1,2027-02-13T06:00:00+00:00,Smart Watches item 6468 priced at 838.8 with satisfaction 3
+REC-595,6469,Smartphones,452.7975372001477,2,1,2027-02-13T09:00:00+00:00,Smartphones item 6469 priced at 452.8 with satisfaction 2
+REC-596,6470,Laptops,770.7156642934658,5,1,2027-02-13T12:00:00+00:00,Laptops item 6470 priced at 770.72 with satisfaction 5
+REC-597,6471,Smart Watches,1881.556904168855,3,1,2027-02-13T15:00:00+00:00,Smart Watches item 6471 priced at 1881.56 with satisfaction 3
+REC-598,6472,Laptops,494.2279015665524,1,0,2027-02-13T18:00:00+00:00,Laptops item 6472 priced at 494.23 with satisfaction 1
+REC-599,6473,Headphones,1016.8021662780061,2,1,2027-02-13T21:00:00+00:00,Headphones item 6473 priced at 1016.8 with satisfaction 2
+REC-600,6474,Laptops,2238.488005982101,3,1,2027-02-14T00:00:00+00:00,Laptops item 6474 priced at 2238.49 with satisfaction 3
+REC-601,6475,Laptops,1438.8199742838158,3,0,2027-02-14T03:00:00+00:00,Laptops item 6475 priced at 1438.82 with satisfaction 3
+REC-602,6476,Headphones,882.1006413393624,3,1,2027-02-14T06:00:00+00:00,Headphones item 6476 priced at 882.1 with satisfaction 3
+REC-603,6477,Laptops,614.9482456562072,1,0,2027-02-14T09:00:00+00:00,Laptops item 6477 priced at 614.95 with satisfaction 1
+REC-604,6478,Headphones,2666.1913047502967,4,1,2027-02-14T12:00:00+00:00,Headphones item 6478 priced at 2666.19 with satisfaction 4
+REC-605,6479,Tablets,552.8265337451097,4,1,2027-02-14T15:00:00+00:00,Tablets item 6479 priced at 552.83 with satisfaction 4
+REC-606,6480,Headphones,594.4186835592377,3,1,2027-02-14T18:00:00+00:00,Headphones item 6480 priced at 594.42 with satisfaction 3
+REC-607,6481,Laptops,1590.982087737582,4,1,2027-02-14T21:00:00+00:00,Laptops item 6481 priced at 1590.98 with satisfaction 4
+REC-608,6482,Laptops,2447.1702103274993,4,1,2027-02-15T00:00:00+00:00,Laptops item 6482 priced at 2447.17 with satisfaction 4
+REC-609,6483,Smart Watches,436.7545388104101,1,0,2027-02-15T03:00:00+00:00,Smart Watches item 6483 priced at 436.75 with satisfaction 1
+REC-610,6484,Laptops,1009.242993840297,4,1,2027-02-15T06:00:00+00:00,Laptops item 6484 priced at 1009.24 with satisfaction 4
+REC-611,6485,Smart Watches,678.936972619985,3,0,2027-02-15T09:00:00+00:00,Smart Watches item 6485 priced at 678.94 with satisfaction 3
+REC-612,6486,Smartphones,1987.9950587706317,2,0,2027-02-15T12:00:00+00:00,Smartphones item 6486 priced at 1988.0 with satisfaction 2
+REC-613,6487,Smartphones,967.7736432458684,1,0,2027-02-15T15:00:00+00:00,Smartphones item 6487 priced at 967.77 with satisfaction 1
+REC-614,6488,Laptops,1576.617834940013,3,0,2027-02-15T18:00:00+00:00,Laptops item 6488 priced at 1576.62 with satisfaction 3
+REC-615,6489,Smart Watches,1110.6237135384008,5,1,2027-02-15T21:00:00+00:00,Smart Watches item 6489 priced at 1110.62 with satisfaction 5
+REC-616,6490,Smartphones,2683.6053189898953,2,0,2027-02-16T00:00:00+00:00,Smartphones item 6490 priced at 2683.61 with satisfaction 2
+REC-617,6491,Laptops,1773.2619306111856,4,1,2027-02-16T03:00:00+00:00,Laptops item 6491 priced at 1773.26 with satisfaction 4
+REC-618,6492,Smartphones,2050.937283202773,2,1,2027-02-16T06:00:00+00:00,Smartphones item 6492 priced at 2050.94 with satisfaction 2
+REC-619,6493,Tablets,1636.4160689339842,5,1,2027-02-16T09:00:00+00:00,Tablets item 6493 priced at 1636.42 with satisfaction 5
+REC-620,6494,Smartphones,2112.418694448786,5,1,2027-02-16T12:00:00+00:00,Smartphones item 6494 priced at 2112.42 with satisfaction 5
+REC-621,6495,Laptops,1805.6479831028548,4,1,2027-02-16T15:00:00+00:00,Laptops item 6495 priced at 1805.65 with satisfaction 4
+REC-622,6496,Headphones,1619.7189913125324,5,1,2027-02-16T18:00:00+00:00,Headphones item 6496 priced at 1619.72 with satisfaction 5
+REC-623,6497,Tablets,1023.1735476640721,3,0,2027-02-16T21:00:00+00:00,Tablets item 6497 priced at 1023.17 with satisfaction 3
+REC-624,6498,Smartphones,2357.1356892237263,2,0,2027-02-17T00:00:00+00:00,Smartphones item 6498 priced at 2357.14 with satisfaction 2
+REC-625,6499,Headphones,1872.005226479973,3,1,2027-02-17T03:00:00+00:00,Headphones item 6499 priced at 1872.01 with satisfaction 3
+REC-626,6500,Smartphones,2856.244335724057,3,0,2027-02-17T06:00:00+00:00,Smartphones item 6500 priced at 2856.24 with satisfaction 3
+REC-627,6501,Smart Watches,1518.775128003837,1,0,2027-02-17T09:00:00+00:00,Smart Watches item 6501 priced at 1518.78 with satisfaction 1
+REC-628,6502,Smart Watches,2239.536320949276,5,1,2027-02-17T12:00:00+00:00,Smart Watches item 6502 priced at 2239.54 with satisfaction 5
+REC-629,6503,Headphones,2809.66266496945,4,0,2027-02-17T15:00:00+00:00,Headphones item 6503 priced at 2809.66 with satisfaction 4
+REC-630,6504,Smartphones,317.9471094400876,3,0,2027-02-17T18:00:00+00:00,Smartphones item 6504 priced at 317.95 with satisfaction 3
+REC-631,6505,Tablets,1724.0225908763264,1,1,2027-02-17T21:00:00+00:00,Tablets item 6505 priced at 1724.02 with satisfaction 1
+REC-632,6506,Headphones,2285.4910047730086,3,0,2027-02-18T00:00:00+00:00,Headphones item 6506 priced at 2285.49 with satisfaction 3
+REC-633,6507,Laptops,2653.1732909926072,1,0,2027-02-18T03:00:00+00:00,Laptops item 6507 priced at 2653.17 with satisfaction 1
+REC-634,6508,Smartphones,1598.3669310654504,5,1,2027-02-18T06:00:00+00:00,Smartphones item 6508 priced at 1598.37 with satisfaction 5
+REC-635,6509,Laptops,1469.1517626971452,3,0,2027-02-18T09:00:00+00:00,Laptops item 6509 priced at 1469.15 with satisfaction 3
+REC-636,6510,Laptops,674.22012801975,1,1,2027-02-18T12:00:00+00:00,Laptops item 6510 priced at 674.22 with satisfaction 1
+REC-637,6511,Laptops,523.5317239219964,4,1,2027-02-18T15:00:00+00:00,Laptops item 6511 priced at 523.53 with satisfaction 4
+REC-638,6512,Laptops,1919.582592925376,5,1,2027-02-18T18:00:00+00:00,Laptops item 6512 priced at 1919.58 with satisfaction 5
+REC-639,6513,Laptops,306.06380846251847,4,1,2027-02-18T21:00:00+00:00,Laptops item 6513 priced at 306.06 with satisfaction 4
+REC-640,6514,Tablets,1575.3246159183366,3,0,2027-02-19T00:00:00+00:00,Tablets item 6514 priced at 1575.32 with satisfaction 3
+REC-641,6515,Laptops,533.7320931252565,2,1,2027-02-19T03:00:00+00:00,Laptops item 6515 priced at 533.73 with satisfaction 2
+REC-642,6516,Laptops,2584.7411181335624,1,0,2027-02-19T06:00:00+00:00,Laptops item 6516 priced at 2584.74 with satisfaction 1
+REC-643,6517,Laptops,1587.5038614278178,2,0,2027-02-19T09:00:00+00:00,Laptops item 6517 priced at 1587.5 with satisfaction 2
+REC-644,6518,Headphones,1024.4839401587458,1,1,2027-02-19T12:00:00+00:00,Headphones item 6518 priced at 1024.48 with satisfaction 1
+REC-645,6519,Laptops,1615.2632473788478,5,1,2027-02-19T15:00:00+00:00,Laptops item 6519 priced at 1615.26 with satisfaction 5
+REC-646,6520,Laptops,126.70677516546196,5,1,2027-02-19T18:00:00+00:00,Laptops item 6520 priced at 126.71 with satisfaction 5
+REC-647,6521,Laptops,167.88112019648702,4,1,2027-02-19T21:00:00+00:00,Laptops item 6521 priced at 167.88 with satisfaction 4
+REC-648,6522,Smartphones,2761.788566712002,5,1,2027-02-20T00:00:00+00:00,Smartphones item 6522 priced at 2761.79 with satisfaction 5
+REC-649,6523,Headphones,1653.185531931932,1,1,2027-02-20T03:00:00+00:00,Headphones item 6523 priced at 1653.19 with satisfaction 1
+REC-650,6524,Laptops,837.7626831130987,5,1,2027-02-20T06:00:00+00:00,Laptops item 6524 priced at 837.76 with satisfaction 5
+REC-651,6525,Laptops,2151.2428676001914,4,1,2027-02-20T09:00:00+00:00,Laptops item 6525 priced at 2151.24 with satisfaction 4
+REC-652,6526,Smart Watches,1789.3751077647719,4,1,2027-02-20T12:00:00+00:00,Smart Watches item 6526 priced at 1789.38 with satisfaction 4
+REC-653,6527,Tablets,2401.3389384629672,2,1,2027-02-20T15:00:00+00:00,Tablets item 6527 priced at 2401.34 with satisfaction 2
+REC-654,6528,Laptops,121.06707289662879,1,0,2027-02-20T18:00:00+00:00,Laptops item 6528 priced at 121.07 with satisfaction 1
+REC-655,6529,Headphones,622.2172548516365,1,1,2027-02-20T21:00:00+00:00,Headphones item 6529 priced at 622.22 with satisfaction 1
+REC-656,6530,Smartphones,2744.0409267457812,1,0,2027-02-21T00:00:00+00:00,Smartphones item 6530 priced at 2744.04 with satisfaction 1
+REC-657,6531,Laptops,584.5843941057724,4,0,2027-02-21T03:00:00+00:00,Laptops item 6531 priced at 584.58 with satisfaction 4
+REC-658,6532,Smartphones,2420.109852328814,5,0,2027-02-21T06:00:00+00:00,Smartphones item 6532 priced at 2420.11 with satisfaction 5
+REC-659,6533,Smartphones,1118.9318523921936,5,1,2027-02-21T09:00:00+00:00,Smartphones item 6533 priced at 1118.93 with satisfaction 5
+REC-660,6534,Smart Watches,903.584241768327,2,0,2027-02-21T12:00:00+00:00,Smart Watches item 6534 priced at 903.58 with satisfaction 2
+REC-661,6535,Smartphones,2971.221828980759,5,1,2027-02-21T15:00:00+00:00,Smartphones item 6535 priced at 2971.22 with satisfaction 5
+REC-662,6536,Smart Watches,2772.174965525605,3,0,2027-02-21T18:00:00+00:00,Smart Watches item 6536 priced at 2772.17 with satisfaction 3
+REC-663,6537,Headphones,973.2698092330284,5,1,2027-02-21T21:00:00+00:00,Headphones item 6537 priced at 973.27 with satisfaction 5
+REC-664,6538,Smartphones,692.5786104876516,1,1,2027-02-22T00:00:00+00:00,Smartphones item 6538 priced at 692.58 with satisfaction 1
+REC-665,6539,Tablets,123.40897045905388,2,0,2027-02-22T03:00:00+00:00,Tablets item 6539 priced at 123.41 with satisfaction 2
+REC-666,6540,Laptops,2806.5863246844465,5,1,2027-02-22T06:00:00+00:00,Laptops item 6540 priced at 2806.59 with satisfaction 5
+REC-667,6541,Tablets,2406.9189849797144,2,0,2027-02-22T09:00:00+00:00,Tablets item 6541 priced at 2406.92 with satisfaction 2
+REC-668,6542,Smartphones,2563.3065366287847,1,1,2027-02-22T12:00:00+00:00,Smartphones item 6542 priced at 2563.31 with satisfaction 1
+REC-669,6543,Smartphones,2264.5380617122373,1,1,2027-02-22T15:00:00+00:00,Smartphones item 6543 priced at 2264.54 with satisfaction 1
+REC-670,6544,Laptops,2934.348919298654,2,1,2027-02-22T18:00:00+00:00,Laptops item 6544 priced at 2934.35 with satisfaction 2
+REC-671,6545,Headphones,1533.7395312974058,5,1,2027-02-22T21:00:00+00:00,Headphones item 6545 priced at 1533.74 with satisfaction 5
+REC-672,6546,Headphones,138.20574191856556,1,0,2027-02-23T00:00:00+00:00,Headphones item 6546 priced at 138.21 with satisfaction 1
+REC-673,6547,Smartphones,1958.880146204148,3,0,2027-02-23T03:00:00+00:00,Smartphones item 6547 priced at 1958.88 with satisfaction 3
+REC-674,6548,Tablets,445.7918972783198,2,0,2027-02-23T06:00:00+00:00,Tablets item 6548 priced at 445.79 with satisfaction 2
+REC-675,6549,Headphones,2443.1105357232777,5,1,2027-02-23T09:00:00+00:00,Headphones item 6549 priced at 2443.11 with satisfaction 5
+REC-676,6550,Smartphones,2493.6397003800575,5,1,2027-02-23T12:00:00+00:00,Smartphones item 6550 priced at 2493.64 with satisfaction 5
+REC-677,6551,Smart Watches,1372.0363169149239,3,1,2027-02-23T15:00:00+00:00,Smart Watches item 6551 priced at 1372.04 with satisfaction 3
+REC-678,6552,Smartphones,1139.9962593169887,4,1,2027-02-23T18:00:00+00:00,Smartphones item 6552 priced at 1140.0 with satisfaction 4
+REC-679,6553,Tablets,1650.134064090313,3,0,2027-02-23T21:00:00+00:00,Tablets item 6553 priced at 1650.13 with satisfaction 3
+REC-680,6554,Smart Watches,1168.2232919451997,4,1,2027-02-24T00:00:00+00:00,Smart Watches item 6554 priced at 1168.22 with satisfaction 4
+REC-681,6555,Tablets,730.7663738500731,3,0,2027-02-24T03:00:00+00:00,Tablets item 6555 priced at 730.77 with satisfaction 3
+REC-682,6556,Smartphones,701.6428661139004,2,0,2027-02-24T06:00:00+00:00,Smartphones item 6556 priced at 701.64 with satisfaction 2
+REC-683,6557,Smartphones,188.3137833238173,4,1,2027-02-24T09:00:00+00:00,Smartphones item 6557 priced at 188.31 with satisfaction 4
+REC-684,6558,Tablets,280.5756424072004,1,1,2027-02-24T12:00:00+00:00,Tablets item 6558 priced at 280.58 with satisfaction 1
+REC-685,6559,Smartphones,2384.681679652931,2,0,2027-02-24T15:00:00+00:00,Smartphones item 6559 priced at 2384.68 with satisfaction 2
+REC-686,6560,Laptops,621.9853507072465,3,1,2027-02-24T18:00:00+00:00,Laptops item 6560 priced at 621.99 with satisfaction 3
+REC-687,6561,Headphones,1175.0254109068212,2,0,2027-02-24T21:00:00+00:00,Headphones item 6561 priced at 1175.03 with satisfaction 2
+REC-688,6562,Smart Watches,863.243984786752,2,0,2027-02-25T00:00:00+00:00,Smart Watches item 6562 priced at 863.24 with satisfaction 2
+REC-689,6563,Smart Watches,262.50615975441997,4,1,2027-02-25T03:00:00+00:00,Smart Watches item 6563 priced at 262.51 with satisfaction 4
+REC-690,6564,Smart Watches,1447.1953604153766,5,1,2027-02-25T06:00:00+00:00,Smart Watches item 6564 priced at 1447.2 with satisfaction 5
+REC-691,6565,Headphones,1192.7587687765633,3,0,2027-02-25T09:00:00+00:00,Headphones item 6565 priced at 1192.76 with satisfaction 3
+REC-692,6566,Headphones,933.4593539203679,3,0,2027-02-25T12:00:00+00:00,Headphones item 6566 priced at 933.46 with satisfaction 3
+REC-693,6567,Headphones,434.7299874096356,5,1,2027-02-25T15:00:00+00:00,Headphones item 6567 priced at 434.73 with satisfaction 5
+REC-694,6568,Smart Watches,963.442741907085,5,1,2027-02-25T18:00:00+00:00,Smart Watches item 6568 priced at 963.44 with satisfaction 5
+REC-695,6569,Headphones,366.4699894140956,4,1,2027-02-25T21:00:00+00:00,Headphones item 6569 priced at 366.47 with satisfaction 4
+REC-696,6570,Laptops,2334.501111285054,2,0,2027-02-26T00:00:00+00:00,Laptops item 6570 priced at 2334.5 with satisfaction 2
+REC-697,6571,Tablets,2302.92283905338,2,0,2027-02-26T03:00:00+00:00,Tablets item 6571 priced at 2302.92 with satisfaction 2
+REC-698,6572,Headphones,2329.3941360036683,1,0,2027-02-26T06:00:00+00:00,Headphones item 6572 priced at 2329.39 with satisfaction 1
+REC-699,6573,Tablets,603.0465638861774,2,0,2027-02-26T09:00:00+00:00,Tablets item 6573 priced at 603.05 with satisfaction 2
+REC-700,6574,Laptops,742.4310068784679,4,1,2027-02-26T12:00:00+00:00,Laptops item 6574 priced at 742.43 with satisfaction 4
+REC-701,6575,Laptops,1790.4672031947355,5,1,2027-02-26T15:00:00+00:00,Laptops item 6575 priced at 1790.47 with satisfaction 5
+REC-702,6576,Smartphones,1396.8844296063332,5,1,2027-02-26T18:00:00+00:00,Smartphones item 6576 priced at 1396.88 with satisfaction 5
+REC-703,6577,Tablets,625.2136013677627,5,1,2027-02-26T21:00:00+00:00,Tablets item 6577 priced at 625.21 with satisfaction 5
+REC-704,6578,Smartphones,1643.371163689996,3,0,2027-02-27T00:00:00+00:00,Smartphones item 6578 priced at 1643.37 with satisfaction 3
+REC-705,6579,Headphones,2117.098343892457,2,1,2027-02-27T03:00:00+00:00,Headphones item 6579 priced at 2117.1 with satisfaction 2
+REC-706,6580,Smart Watches,1199.627939700424,1,1,2027-02-27T06:00:00+00:00,Smart Watches item 6580 priced at 1199.63 with satisfaction 1
+REC-707,6581,Laptops,943.9954240099734,5,1,2027-02-27T09:00:00+00:00,Laptops item 6581 priced at 944.0 with satisfaction 5
+REC-708,6582,Headphones,1994.0529800173263,3,1,2027-02-27T12:00:00+00:00,Headphones item 6582 priced at 1994.05 with satisfaction 3
+REC-709,6583,Laptops,1193.0902215084498,3,0,2027-02-27T15:00:00+00:00,Laptops item 6583 priced at 1193.09 with satisfaction 3
+REC-710,6584,Laptops,2357.5880286932943,3,0,2027-02-27T18:00:00+00:00,Laptops item 6584 priced at 2357.59 with satisfaction 3
+REC-711,6585,Tablets,1149.4278051808126,2,0,2027-02-27T21:00:00+00:00,Tablets item 6585 priced at 1149.43 with satisfaction 2
+REC-712,6586,Smart Watches,1943.108043071709,2,0,2027-02-28T00:00:00+00:00,Smart Watches item 6586 priced at 1943.11 with satisfaction 2
+REC-713,6587,Headphones,546.9005539565394,5,1,2027-02-28T03:00:00+00:00,Headphones item 6587 priced at 546.9 with satisfaction 5
+REC-714,6588,Smart Watches,2201.6291200720166,4,1,2027-02-28T06:00:00+00:00,Smart Watches item 6588 priced at 2201.63 with satisfaction 4
+REC-715,6589,Smartphones,1845.2556530291108,4,1,2027-02-28T09:00:00+00:00,Smartphones item 6589 priced at 1845.26 with satisfaction 4
+REC-716,6590,Tablets,2005.741843366428,4,1,2027-02-28T12:00:00+00:00,Tablets item 6590 priced at 2005.74 with satisfaction 4
+REC-717,6591,Smart Watches,2464.010148607299,5,1,2027-02-28T15:00:00+00:00,Smart Watches item 6591 priced at 2464.01 with satisfaction 5
+REC-718,6592,Smart Watches,776.3304649827161,3,1,2027-02-28T18:00:00+00:00,Smart Watches item 6592 priced at 776.33 with satisfaction 3
+REC-719,6593,Laptops,1159.0257226784242,4,1,2027-02-28T21:00:00+00:00,Laptops item 6593 priced at 1159.03 with satisfaction 4
+REC-720,6594,Laptops,1079.4278118754671,2,0,2027-03-01T00:00:00+00:00,Laptops item 6594 priced at 1079.43 with satisfaction 2
+REC-721,6595,Smartphones,1428.9414583618839,2,1,2027-03-01T03:00:00+00:00,Smartphones item 6595 priced at 1428.94 with satisfaction 2
+REC-722,6596,Tablets,2195.667968329297,4,1,2027-03-01T06:00:00+00:00,Tablets item 6596 priced at 2195.67 with satisfaction 4
+REC-723,6597,Tablets,2040.8577331228396,4,0,2027-03-01T09:00:00+00:00,Tablets item 6597 priced at 2040.86 with satisfaction 4
+REC-724,6598,Smartphones,596.3719771942292,1,0,2027-03-01T12:00:00+00:00,Smartphones item 6598 priced at 596.37 with satisfaction 1
+REC-725,6599,Laptops,2115.9600484174907,5,1,2027-03-01T15:00:00+00:00,Laptops item 6599 priced at 2115.96 with satisfaction 5
+REC-726,6600,Smartphones,495.211511580349,1,0,2027-03-01T18:00:00+00:00,Smartphones item 6600 priced at 495.21 with satisfaction 1
+REC-727,6601,Smart Watches,865.368898656449,1,1,2027-03-01T21:00:00+00:00,Smart Watches item 6601 priced at 865.37 with satisfaction 1
+REC-728,6602,Tablets,1746.8589009500656,5,1,2027-03-02T00:00:00+00:00,Tablets item 6602 priced at 1746.86 with satisfaction 5
+REC-729,6603,Smart Watches,417.8078237618022,4,1,2027-03-02T03:00:00+00:00,Smart Watches item 6603 priced at 417.81 with satisfaction 4
+REC-730,6604,Headphones,878.6607771227608,1,1,2027-03-02T06:00:00+00:00,Headphones item 6604 priced at 878.66 with satisfaction 1
+REC-731,6605,Headphones,2871.3899647980006,3,0,2027-03-02T09:00:00+00:00,Headphones item 6605 priced at 2871.39 with satisfaction 3
+REC-732,6606,Smartphones,2014.1668384163384,3,0,2027-03-02T12:00:00+00:00,Smartphones item 6606 priced at 2014.17 with satisfaction 3
+REC-733,6607,Smart Watches,1411.0542606980266,3,0,2027-03-02T15:00:00+00:00,Smart Watches item 6607 priced at 1411.05 with satisfaction 3
+REC-734,6608,Smart Watches,1893.3324844438448,1,1,2027-03-02T18:00:00+00:00,Smart Watches item 6608 priced at 1893.33 with satisfaction 1
+REC-735,6609,Laptops,814.78623937459,2,0,2027-03-02T21:00:00+00:00,Laptops item 6609 priced at 814.79 with satisfaction 2
+REC-736,6610,Tablets,1012.1238159951268,5,1,2027-03-03T00:00:00+00:00,Tablets item 6610 priced at 1012.12 with satisfaction 5
+REC-737,6611,Smart Watches,2525.227506579265,5,1,2027-03-03T03:00:00+00:00,Smart Watches item 6611 priced at 2525.23 with satisfaction 5
+REC-738,6612,Smartphones,1669.7491991570168,3,0,2027-03-03T06:00:00+00:00,Smartphones item 6612 priced at 1669.75 with satisfaction 3
+REC-739,6613,Laptops,461.94931205407113,2,0,2027-03-03T09:00:00+00:00,Laptops item 6613 priced at 461.95 with satisfaction 2
+REC-740,6614,Headphones,960.5400381046426,5,1,2027-03-03T12:00:00+00:00,Headphones item 6614 priced at 960.54 with satisfaction 5
+REC-741,6615,Headphones,1130.8219028288,1,0,2027-03-03T15:00:00+00:00,Headphones item 6615 priced at 1130.82 with satisfaction 1
+REC-742,6616,Smartphones,2856.8960486829983,1,0,2027-03-03T18:00:00+00:00,Smartphones item 6616 priced at 2856.9 with satisfaction 1
+REC-743,6617,Laptops,2575.501090949293,4,1,2027-03-03T21:00:00+00:00,Laptops item 6617 priced at 2575.5 with satisfaction 4
+REC-744,6618,Smart Watches,2958.834478622364,3,0,2027-03-04T00:00:00+00:00,Smart Watches item 6618 priced at 2958.83 with satisfaction 3
+REC-745,6619,Smartphones,2896.385702147614,4,1,2027-03-04T03:00:00+00:00,Smartphones item 6619 priced at 2896.39 with satisfaction 4
+REC-746,6620,Laptops,657.0504851713699,5,1,2027-03-04T06:00:00+00:00,Laptops item 6620 priced at 657.05 with satisfaction 5
+REC-747,6621,Smart Watches,2364.8940438907866,2,0,2027-03-04T09:00:00+00:00,Smart Watches item 6621 priced at 2364.89 with satisfaction 2
+REC-748,6622,Laptops,174.0961201430231,4,1,2027-03-04T12:00:00+00:00,Laptops item 6622 priced at 174.1 with satisfaction 4
+REC-749,6623,Tablets,1397.6239054824932,1,0,2027-03-04T15:00:00+00:00,Tablets item 6623 priced at 1397.62 with satisfaction 1
+REC-750,6624,Tablets,2193.2423567217465,1,1,2027-03-04T18:00:00+00:00,Tablets item 6624 priced at 2193.24 with satisfaction 1
+REC-751,6625,Tablets,284.49605756733195,4,1,2027-03-04T21:00:00+00:00,Tablets item 6625 priced at 284.5 with satisfaction 4
+REC-752,6626,Laptops,2162.989928159456,5,1,2027-03-05T00:00:00+00:00,Laptops item 6626 priced at 2162.99 with satisfaction 5
+REC-753,6627,Laptops,2069.087412283243,4,1,2027-03-05T03:00:00+00:00,Laptops item 6627 priced at 2069.09 with satisfaction 4
+REC-754,6628,Headphones,1912.4881125241807,4,1,2027-03-05T06:00:00+00:00,Headphones item 6628 priced at 1912.49 with satisfaction 4
+REC-755,6629,Laptops,2527.976106091787,1,0,2027-03-05T09:00:00+00:00,Laptops item 6629 priced at 2527.98 with satisfaction 1
+REC-756,6630,Laptops,2714.0631128332698,2,0,2027-03-05T12:00:00+00:00,Laptops item 6630 priced at 2714.06 with satisfaction 2
+REC-757,6631,Smartphones,693.0721270659614,4,1,2027-03-05T15:00:00+00:00,Smartphones item 6631 priced at 693.07 with satisfaction 4
+REC-758,6632,Laptops,1372.3119247720801,4,1,2027-03-05T18:00:00+00:00,Laptops item 6632 priced at 1372.31 with satisfaction 4
+REC-759,6633,Smartphones,1492.9971443837685,3,0,2027-03-05T21:00:00+00:00,Smartphones item 6633 priced at 1493.0 with satisfaction 3
+REC-760,6634,Laptops,1430.2379408298298,2,0,2027-03-06T00:00:00+00:00,Laptops item 6634 priced at 1430.24 with satisfaction 2
+REC-761,6635,Headphones,2914.9995860087815,4,1,2027-03-06T03:00:00+00:00,Headphones item 6635 priced at 2915.0 with satisfaction 4
+REC-762,6636,Headphones,1324.1998329924163,4,1,2027-03-06T06:00:00+00:00,Headphones item 6636 priced at 1324.2 with satisfaction 4
+REC-763,6637,Smart Watches,1794.6428007491922,3,1,2027-03-06T09:00:00+00:00,Smart Watches item 6637 priced at 1794.64 with satisfaction 3
+REC-764,6638,Smart Watches,2237.7803844168693,4,0,2027-03-06T12:00:00+00:00,Smart Watches item 6638 priced at 2237.78 with satisfaction 4
+REC-765,6639,Tablets,1551.8322373077292,1,0,2027-03-06T15:00:00+00:00,Tablets item 6639 priced at 1551.83 with satisfaction 1
+REC-766,6640,Smartphones,726.3615308819624,5,1,2027-03-06T18:00:00+00:00,Smartphones item 6640 priced at 726.36 with satisfaction 5
+REC-767,6641,Tablets,492.6674461565046,4,1,2027-03-06T21:00:00+00:00,Tablets item 6641 priced at 492.67 with satisfaction 4
+REC-768,6642,Headphones,981.6404001065183,2,0,2027-03-07T00:00:00+00:00,Headphones item 6642 priced at 981.64 with satisfaction 2
+REC-769,6643,Smartphones,2103.0239946583956,3,0,2027-03-07T03:00:00+00:00,Smartphones item 6643 priced at 2103.02 with satisfaction 3
+REC-770,6644,Smart Watches,1002.5787464094601,1,0,2027-03-07T06:00:00+00:00,Smart Watches item 6644 priced at 1002.58 with satisfaction 1
+REC-771,6645,Tablets,984.6574626539038,1,0,2027-03-07T09:00:00+00:00,Tablets item 6645 priced at 984.66 with satisfaction 1
+REC-772,6646,Smartphones,2023.2028506585539,1,0,2027-03-07T12:00:00+00:00,Smartphones item 6646 priced at 2023.2 with satisfaction 1
+REC-773,6647,Smartphones,1918.608626998202,5,1,2027-03-07T15:00:00+00:00,Smartphones item 6647 priced at 1918.61 with satisfaction 5
+REC-774,6648,Tablets,2193.326496775498,1,1,2027-03-07T18:00:00+00:00,Tablets item 6648 priced at 2193.33 with satisfaction 1
+REC-775,6649,Headphones,156.55395402394433,5,1,2027-03-07T21:00:00+00:00,Headphones item 6649 priced at 156.55 with satisfaction 5
+REC-776,6650,Laptops,2686.217424624838,3,0,2027-03-08T00:00:00+00:00,Laptops item 6650 priced at 2686.22 with satisfaction 3
+REC-777,6651,Laptops,572.8638446479192,2,0,2027-03-08T03:00:00+00:00,Laptops item 6651 priced at 572.86 with satisfaction 2
+REC-778,6652,Laptops,2728.8584073170546,1,1,2027-03-08T06:00:00+00:00,Laptops item 6652 priced at 2728.86 with satisfaction 1
+REC-779,6653,Tablets,1588.7704911596586,3,0,2027-03-08T09:00:00+00:00,Tablets item 6653 priced at 1588.77 with satisfaction 3
+REC-780,6654,Laptops,643.4093904712769,2,0,2027-03-08T12:00:00+00:00,Laptops item 6654 priced at 643.41 with satisfaction 2
+REC-781,6655,Laptops,623.6837099362479,1,0,2027-03-08T15:00:00+00:00,Laptops item 6655 priced at 623.68 with satisfaction 1
+REC-782,6656,Tablets,2903.0874426001665,1,0,2027-03-08T18:00:00+00:00,Tablets item 6656 priced at 2903.09 with satisfaction 1
+REC-783,6657,Laptops,2327.918888937055,5,1,2027-03-08T21:00:00+00:00,Laptops item 6657 priced at 2327.92 with satisfaction 5
+REC-784,6658,Tablets,2193.8467260902967,3,0,2027-03-09T00:00:00+00:00,Tablets item 6658 priced at 2193.85 with satisfaction 3
+REC-785,6659,Smartphones,1808.3025057823183,2,0,2027-03-09T03:00:00+00:00,Smartphones item 6659 priced at 1808.3 with satisfaction 2
+REC-786,6660,Headphones,2835.810319664299,5,0,2027-03-09T06:00:00+00:00,Headphones item 6660 priced at 2835.81 with satisfaction 5
+REC-787,6661,Laptops,2923.166549287084,2,1,2027-03-09T09:00:00+00:00,Laptops item 6661 priced at 2923.17 with satisfaction 2
+REC-788,6662,Laptops,2802.623772187438,5,1,2027-03-09T12:00:00+00:00,Laptops item 6662 priced at 2802.62 with satisfaction 5
+REC-789,6663,Smartphones,2690.1723343150725,3,0,2027-03-09T15:00:00+00:00,Smartphones item 6663 priced at 2690.17 with satisfaction 3
+REC-790,6664,Smartphones,2204.037392474621,5,1,2027-03-09T18:00:00+00:00,Smartphones item 6664 priced at 2204.04 with satisfaction 5
+REC-791,6665,Smartphones,1368.8386698579325,2,1,2027-03-09T21:00:00+00:00,Smartphones item 6665 priced at 1368.84 with satisfaction 2
+REC-792,6666,Headphones,605.8415550049963,1,0,2027-03-10T00:00:00+00:00,Headphones item 6666 priced at 605.84 with satisfaction 1
+REC-793,6667,Smartphones,1942.9799238604414,2,0,2027-03-10T03:00:00+00:00,Smartphones item 6667 priced at 1942.98 with satisfaction 2
+REC-794,6668,Smart Watches,1352.1409609185469,3,0,2027-03-10T06:00:00+00:00,Smart Watches item 6668 priced at 1352.14 with satisfaction 3
+REC-795,6669,Tablets,348.1904650618634,3,0,2027-03-10T09:00:00+00:00,Tablets item 6669 priced at 348.19 with satisfaction 3
+REC-796,6670,Tablets,1601.6051087233088,2,0,2027-03-10T12:00:00+00:00,Tablets item 6670 priced at 1601.61 with satisfaction 2
+REC-797,6671,Laptops,1096.811741198789,3,0,2027-03-10T15:00:00+00:00,Laptops item 6671 priced at 1096.81 with satisfaction 3
+REC-798,6672,Smart Watches,2655.443414589237,3,0,2027-03-10T18:00:00+00:00,Smart Watches item 6672 priced at 2655.44 with satisfaction 3
+REC-799,6673,Smartphones,2973.7268598852684,1,1,2027-03-10T21:00:00+00:00,Smartphones item 6673 priced at 2973.73 with satisfaction 1
+REC-800,6674,Laptops,2380.435338488083,2,0,2027-03-11T00:00:00+00:00,Laptops item 6674 priced at 2380.44 with satisfaction 2
+REC-801,6675,Headphones,636.8900731111976,4,1,2027-03-11T03:00:00+00:00,Headphones item 6675 priced at 636.89 with satisfaction 4
+REC-802,6676,Laptops,777.7615068240171,3,1,2027-03-11T06:00:00+00:00,Laptops item 6676 priced at 777.76 with satisfaction 3
+REC-803,6677,Smart Watches,134.01468489800644,1,1,2027-03-11T09:00:00+00:00,Smart Watches item 6677 priced at 134.01 with satisfaction 1
+REC-804,6678,Headphones,428.9957435218934,4,0,2027-03-11T12:00:00+00:00,Headphones item 6678 priced at 429.0 with satisfaction 4
+REC-805,6679,Smart Watches,821.6979683582384,2,0,2027-03-11T15:00:00+00:00,Smart Watches item 6679 priced at 821.7 with satisfaction 2
+REC-806,6680,Headphones,193.54691606632034,3,0,2027-03-11T18:00:00+00:00,Headphones item 6680 priced at 193.55 with satisfaction 3
+REC-807,6681,Smart Watches,2130.3631538755462,5,1,2027-03-11T21:00:00+00:00,Smart Watches item 6681 priced at 2130.36 with satisfaction 5
+REC-808,6682,Smartphones,1682.0024262301486,4,1,2027-03-12T00:00:00+00:00,Smartphones item 6682 priced at 1682.0 with satisfaction 4
+REC-809,6683,Smartphones,825.7585675778981,2,0,2027-03-12T03:00:00+00:00,Smartphones item 6683 priced at 825.76 with satisfaction 2
+REC-810,6684,Headphones,2365.9051521770994,5,1,2027-03-12T06:00:00+00:00,Headphones item 6684 priced at 2365.91 with satisfaction 5
+REC-811,6685,Headphones,971.2657999237407,3,0,2027-03-12T09:00:00+00:00,Headphones item 6685 priced at 971.27 with satisfaction 3
+REC-812,6686,Tablets,1422.7295752156629,2,0,2027-03-12T12:00:00+00:00,Tablets item 6686 priced at 1422.73 with satisfaction 2
+REC-813,6687,Laptops,785.6046982065113,3,0,2027-03-12T15:00:00+00:00,Laptops item 6687 priced at 785.6 with satisfaction 3
+REC-814,6688,Smart Watches,1604.815545356391,5,1,2027-03-12T18:00:00+00:00,Smart Watches item 6688 priced at 1604.82 with satisfaction 5
+REC-815,6689,Headphones,1091.974245107344,3,0,2027-03-12T21:00:00+00:00,Headphones item 6689 priced at 1091.97 with satisfaction 3
+REC-816,6690,Laptops,1935.932251138733,2,1,2027-03-13T00:00:00+00:00,Laptops item 6690 priced at 1935.93 with satisfaction 2
+REC-817,6691,Smart Watches,1086.3880634429388,2,0,2027-03-13T03:00:00+00:00,Smart Watches item 6691 priced at 1086.39 with satisfaction 2
+REC-818,6692,Smart Watches,2553.9217306244036,5,1,2027-03-13T06:00:00+00:00,Smart Watches item 6692 priced at 2553.92 with satisfaction 5
+REC-819,6693,Smart Watches,2429.6656776789155,1,0,2027-03-13T09:00:00+00:00,Smart Watches item 6693 priced at 2429.67 with satisfaction 1
+REC-820,6694,Smartphones,995.7025943407898,1,0,2027-03-13T12:00:00+00:00,Smartphones item 6694 priced at 995.7 with satisfaction 1
+REC-821,6695,Headphones,1180.6579772500502,5,1,2027-03-13T15:00:00+00:00,Headphones item 6695 priced at 1180.66 with satisfaction 5
+REC-822,6696,Tablets,1437.593192175478,5,1,2027-03-13T18:00:00+00:00,Tablets item 6696 priced at 1437.59 with satisfaction 5
+REC-823,6697,Tablets,2082.2676195429913,2,1,2027-03-13T21:00:00+00:00,Tablets item 6697 priced at 2082.27 with satisfaction 2
+REC-824,6698,Smartphones,2884.7567303922615,2,0,2027-03-14T00:00:00+00:00,Smartphones item 6698 priced at 2884.76 with satisfaction 2
+REC-825,6699,Headphones,2899.557670114243,5,1,2027-03-14T03:00:00+00:00,Headphones item 6699 priced at 2899.56 with satisfaction 5
+REC-826,6700,Laptops,2744.778247590754,4,1,2027-03-14T06:00:00+00:00,Laptops item 6700 priced at 2744.78 with satisfaction 4
+REC-827,6701,Laptops,710.5639556755693,2,0,2027-03-14T09:00:00+00:00,Laptops item 6701 priced at 710.56 with satisfaction 2
+REC-828,6702,Smartphones,2270.8443587232755,4,1,2027-03-14T12:00:00+00:00,Smartphones item 6702 priced at 2270.84 with satisfaction 4
+REC-829,6703,Tablets,160.66362772245088,2,0,2027-03-14T15:00:00+00:00,Tablets item 6703 priced at 160.66 with satisfaction 2
+REC-830,6704,Smart Watches,2001.3342239665694,1,1,2027-03-14T18:00:00+00:00,Smart Watches item 6704 priced at 2001.33 with satisfaction 1
+REC-831,6705,Tablets,2311.030264231402,1,0,2027-03-14T21:00:00+00:00,Tablets item 6705 priced at 2311.03 with satisfaction 1
+REC-832,6706,Smartphones,1666.727618167595,3,0,2027-03-15T00:00:00+00:00,Smartphones item 6706 priced at 1666.73 with satisfaction 3
+REC-833,6707,Headphones,1065.3223720653282,2,0,2027-03-15T03:00:00+00:00,Headphones item 6707 priced at 1065.32 with satisfaction 2
+REC-834,6708,Smart Watches,732.9059146585107,4,0,2027-03-15T06:00:00+00:00,Smart Watches item 6708 priced at 732.91 with satisfaction 4
+REC-835,6709,Headphones,2364.386454890622,2,0,2027-03-15T09:00:00+00:00,Headphones item 6709 priced at 2364.39 with satisfaction 2
+REC-836,6710,Smartphones,1839.5554895519126,1,0,2027-03-15T12:00:00+00:00,Smartphones item 6710 priced at 1839.56 with satisfaction 1
+REC-837,6711,Smartphones,1706.758817418636,2,0,2027-03-15T15:00:00+00:00,Smartphones item 6711 priced at 1706.76 with satisfaction 2
+REC-838,6712,Smart Watches,2163.2982078929067,3,0,2027-03-15T18:00:00+00:00,Smart Watches item 6712 priced at 2163.3 with satisfaction 3
+REC-839,6713,Smart Watches,1506.3950681463978,3,0,2027-03-15T21:00:00+00:00,Smart Watches item 6713 priced at 1506.4 with satisfaction 3
+REC-840,6714,Smartphones,1622.1778340248052,5,1,2027-03-16T00:00:00+00:00,Smartphones item 6714 priced at 1622.18 with satisfaction 5
+REC-841,6715,Tablets,548.5547144250365,4,1,2027-03-16T03:00:00+00:00,Tablets item 6715 priced at 548.55 with satisfaction 4
+REC-842,6716,Headphones,1731.655610192806,4,1,2027-03-16T06:00:00+00:00,Headphones item 6716 priced at 1731.66 with satisfaction 4
+REC-843,6717,Smart Watches,904.3877120745856,5,1,2027-03-16T09:00:00+00:00,Smart Watches item 6717 priced at 904.39 with satisfaction 5
+REC-844,6718,Laptops,177.43996158010498,4,0,2027-03-16T12:00:00+00:00,Laptops item 6718 priced at 177.44 with satisfaction 4
+REC-845,6719,Smart Watches,1506.1805780646375,1,0,2027-03-16T15:00:00+00:00,Smart Watches item 6719 priced at 1506.18 with satisfaction 1
+REC-846,6720,Smartphones,2169.1592416611315,1,1,2027-03-16T18:00:00+00:00,Smartphones item 6720 priced at 2169.16 with satisfaction 1
+REC-847,6721,Tablets,508.9536855017266,1,1,2027-03-16T21:00:00+00:00,Tablets item 6721 priced at 508.95 with satisfaction 1
+REC-848,6722,Tablets,1656.0810782099488,2,0,2027-03-17T00:00:00+00:00,Tablets item 6722 priced at 1656.08 with satisfaction 2
+REC-849,6723,Headphones,2622.3436132926736,1,0,2027-03-17T03:00:00+00:00,Headphones item 6723 priced at 2622.34 with satisfaction 1
+REC-850,6724,Smartphones,1670.212437819039,4,1,2027-03-17T06:00:00+00:00,Smartphones item 6724 priced at 1670.21 with satisfaction 4
+REC-851,6725,Headphones,2747.512521284403,2,0,2027-03-17T09:00:00+00:00,Headphones item 6725 priced at 2747.51 with satisfaction 2
+REC-852,6726,Tablets,2772.9837019517418,5,1,2027-03-17T12:00:00+00:00,Tablets item 6726 priced at 2772.98 with satisfaction 5
+REC-853,6727,Tablets,1652.6708826152894,4,1,2027-03-17T15:00:00+00:00,Tablets item 6727 priced at 1652.67 with satisfaction 4
+REC-854,6728,Smart Watches,259.9351750042284,2,1,2027-03-17T18:00:00+00:00,Smart Watches item 6728 priced at 259.94 with satisfaction 2
+REC-855,6729,Tablets,948.316773856861,4,1,2027-03-17T21:00:00+00:00,Tablets item 6729 priced at 948.32 with satisfaction 4
+REC-856,6730,Tablets,1672.483269556065,1,1,2027-03-18T00:00:00+00:00,Tablets item 6730 priced at 1672.48 with satisfaction 1
+REC-857,6731,Smart Watches,2374.4431386524097,3,1,2027-03-18T03:00:00+00:00,Smart Watches item 6731 priced at 2374.44 with satisfaction 3
+REC-858,6732,Headphones,557.0845696283848,3,0,2027-03-18T06:00:00+00:00,Headphones item 6732 priced at 557.08 with satisfaction 3
+REC-859,6733,Laptops,263.8814782820175,1,1,2027-03-18T09:00:00+00:00,Laptops item 6733 priced at 263.88 with satisfaction 1
+REC-860,6734,Laptops,2445.806344938725,1,0,2027-03-18T12:00:00+00:00,Laptops item 6734 priced at 2445.81 with satisfaction 1
+REC-861,6735,Smartphones,764.4397149096578,2,0,2027-03-18T15:00:00+00:00,Smartphones item 6735 priced at 764.44 with satisfaction 2
+REC-862,6736,Tablets,1017.5450759696872,3,0,2027-03-18T18:00:00+00:00,Tablets item 6736 priced at 1017.55 with satisfaction 3
+REC-863,6737,Laptops,767.8908417651915,1,0,2027-03-18T21:00:00+00:00,Laptops item 6737 priced at 767.89 with satisfaction 1
+REC-864,6738,Smart Watches,916.7078551736673,5,1,2027-03-19T00:00:00+00:00,Smart Watches item 6738 priced at 916.71 with satisfaction 5
+REC-865,6739,Smartphones,1903.3331132237133,3,1,2027-03-19T03:00:00+00:00,Smartphones item 6739 priced at 1903.33 with satisfaction 3
+REC-866,6740,Laptops,1622.591281498209,5,1,2027-03-19T06:00:00+00:00,Laptops item 6740 priced at 1622.59 with satisfaction 5
+REC-867,6741,Smart Watches,1716.0237050298324,5,1,2027-03-19T09:00:00+00:00,Smart Watches item 6741 priced at 1716.02 with satisfaction 5
+REC-868,6742,Smartphones,1940.4168652185256,3,0,2027-03-19T12:00:00+00:00,Smartphones item 6742 priced at 1940.42 with satisfaction 3
+REC-869,6743,Smart Watches,2274.7559934632973,5,1,2027-03-19T15:00:00+00:00,Smart Watches item 6743 priced at 2274.76 with satisfaction 5
+REC-870,6744,Laptops,1377.3222980254925,5,1,2027-03-19T18:00:00+00:00,Laptops item 6744 priced at 1377.32 with satisfaction 5
+REC-871,6745,Smartphones,1983.6819485510312,5,1,2027-03-19T21:00:00+00:00,Smartphones item 6745 priced at 1983.68 with satisfaction 5
+REC-872,6746,Laptops,1500.9745091049572,2,1,2027-03-20T00:00:00+00:00,Laptops item 6746 priced at 1500.97 with satisfaction 2
+REC-873,6747,Tablets,2766.429195521464,3,0,2027-03-20T03:00:00+00:00,Tablets item 6747 priced at 2766.43 with satisfaction 3
+REC-874,6748,Headphones,1172.640438132975,2,1,2027-03-20T06:00:00+00:00,Headphones item 6748 priced at 1172.64 with satisfaction 2
+REC-875,6749,Smart Watches,691.6141957427783,1,0,2027-03-20T09:00:00+00:00,Smart Watches item 6749 priced at 691.61 with satisfaction 1
+REC-876,6750,Tablets,685.8900148718301,1,0,2027-03-20T12:00:00+00:00,Tablets item 6750 priced at 685.89 with satisfaction 1
+REC-877,6751,Smartphones,761.2450272414743,5,1,2027-03-20T15:00:00+00:00,Smartphones item 6751 priced at 761.25 with satisfaction 5
+REC-878,6752,Laptops,1784.5709809056611,2,1,2027-03-20T18:00:00+00:00,Laptops item 6752 priced at 1784.57 with satisfaction 2
+REC-879,6753,Headphones,601.1153485093048,1,0,2027-03-20T21:00:00+00:00,Headphones item 6753 priced at 601.12 with satisfaction 1
+REC-880,6754,Smartphones,674.7222090004356,5,1,2027-03-21T00:00:00+00:00,Smartphones item 6754 priced at 674.72 with satisfaction 5
+REC-881,6755,Headphones,1115.5826395724207,4,1,2027-03-21T03:00:00+00:00,Headphones item 6755 priced at 1115.58 with satisfaction 4
+REC-882,6756,Headphones,1153.7824629295926,2,0,2027-03-21T06:00:00+00:00,Headphones item 6756 priced at 1153.78 with satisfaction 2
+REC-883,6757,Smartphones,182.98789795860438,1,0,2027-03-21T09:00:00+00:00,Smartphones item 6757 priced at 182.99 with satisfaction 1
+REC-884,6758,Laptops,1423.519218848026,1,0,2027-03-21T12:00:00+00:00,Laptops item 6758 priced at 1423.52 with satisfaction 1
+REC-885,6759,Smart Watches,396.018245001765,1,1,2027-03-21T15:00:00+00:00,Smart Watches item 6759 priced at 396.02 with satisfaction 1
+REC-886,6760,Laptops,2894.156049590455,3,0,2027-03-21T18:00:00+00:00,Laptops item 6760 priced at 2894.16 with satisfaction 3
+REC-887,6761,Laptops,1544.9011424235034,5,1,2027-03-21T21:00:00+00:00,Laptops item 6761 priced at 1544.9 with satisfaction 5
+REC-888,6762,Laptops,1141.8913131653537,2,1,2027-03-22T00:00:00+00:00,Laptops item 6762 priced at 1141.89 with satisfaction 2
+REC-889,6763,Smart Watches,1890.6570572083367,4,1,2027-03-22T03:00:00+00:00,Smart Watches item 6763 priced at 1890.66 with satisfaction 4
+REC-890,6764,Headphones,944.0395021843602,5,1,2027-03-22T06:00:00+00:00,Headphones item 6764 priced at 944.04 with satisfaction 5
+REC-891,6765,Tablets,518.3847136688485,2,1,2027-03-22T09:00:00+00:00,Tablets item 6765 priced at 518.38 with satisfaction 2
+REC-892,6766,Smartphones,1848.5234273701878,5,1,2027-03-22T12:00:00+00:00,Smartphones item 6766 priced at 1848.52 with satisfaction 5
+REC-893,6767,Laptops,442.64415906176043,1,0,2027-03-22T15:00:00+00:00,Laptops item 6767 priced at 442.64 with satisfaction 1
+REC-894,6768,Smart Watches,2765.8301127806285,3,0,2027-03-22T18:00:00+00:00,Smart Watches item 6768 priced at 2765.83 with satisfaction 3
+REC-895,6769,Smartphones,2698.042410763466,5,1,2027-03-22T21:00:00+00:00,Smartphones item 6769 priced at 2698.04 with satisfaction 5
+REC-896,6770,Headphones,1250.0659498476998,3,0,2027-03-23T00:00:00+00:00,Headphones item 6770 priced at 1250.07 with satisfaction 3
+REC-897,6771,Laptops,2894.8019918646223,5,1,2027-03-23T03:00:00+00:00,Laptops item 6771 priced at 2894.8 with satisfaction 5
+REC-898,6772,Tablets,1340.7950743675176,1,0,2027-03-23T06:00:00+00:00,Tablets item 6772 priced at 1340.8 with satisfaction 1
+REC-899,6773,Tablets,1843.7917660266176,1,0,2027-03-23T09:00:00+00:00,Tablets item 6773 priced at 1843.79 with satisfaction 1
+REC-900,6774,Headphones,1928.149179513084,5,1,2027-03-23T12:00:00+00:00,Headphones item 6774 priced at 1928.15 with satisfaction 5
+REC-901,6775,Smartphones,400.10792405377754,5,0,2027-03-23T15:00:00+00:00,Smartphones item 6775 priced at 400.11 with satisfaction 5
+REC-902,6776,Headphones,193.14096961177793,5,1,2027-03-23T18:00:00+00:00,Headphones item 6776 priced at 193.14 with satisfaction 5
+REC-903,6777,Laptops,1015.0008160261518,2,1,2027-03-23T21:00:00+00:00,Laptops item 6777 priced at 1015.0 with satisfaction 2
+REC-904,6778,Smart Watches,1353.4048223441027,4,1,2027-03-24T00:00:00+00:00,Smart Watches item 6778 priced at 1353.4 with satisfaction 4
+REC-905,6779,Laptops,1225.7075325607193,1,0,2027-03-24T03:00:00+00:00,Laptops item 6779 priced at 1225.71 with satisfaction 1
+REC-906,6780,Smartphones,621.992675068948,3,1,2027-03-24T06:00:00+00:00,Smartphones item 6780 priced at 621.99 with satisfaction 3
+REC-907,6781,Smart Watches,1847.7325626072839,5,1,2027-03-24T09:00:00+00:00,Smart Watches item 6781 priced at 1847.73 with satisfaction 5
+REC-908,6782,Headphones,2442.0131408467105,3,0,2027-03-24T12:00:00+00:00,Headphones item 6782 priced at 2442.01 with satisfaction 3
+REC-909,6783,Smart Watches,2034.8381370713219,5,1,2027-03-24T15:00:00+00:00,Smart Watches item 6783 priced at 2034.84 with satisfaction 5
+REC-910,6784,Smart Watches,2345.1022980086973,2,0,2027-03-24T18:00:00+00:00,Smart Watches item 6784 priced at 2345.1 with satisfaction 2
+REC-911,6785,Laptops,849.6193471563861,3,0,2027-03-24T21:00:00+00:00,Laptops item 6785 priced at 849.62 with satisfaction 3
+REC-912,6786,Laptops,2447.0264559711136,5,1,2027-03-25T00:00:00+00:00,Laptops item 6786 priced at 2447.03 with satisfaction 5
+REC-913,6787,Smart Watches,2811.0586786983763,5,1,2027-03-25T03:00:00+00:00,Smart Watches item 6787 priced at 2811.06 with satisfaction 5
+REC-914,6788,Smart Watches,1504.3299992232903,1,0,2027-03-25T06:00:00+00:00,Smart Watches item 6788 priced at 1504.33 with satisfaction 1
+REC-915,6789,Smartphones,1905.0254699589875,2,0,2027-03-25T09:00:00+00:00,Smartphones item 6789 priced at 1905.03 with satisfaction 2
+REC-916,6790,Laptops,299.2493445798294,2,1,2027-03-25T12:00:00+00:00,Laptops item 6790 priced at 299.25 with satisfaction 2
+REC-917,6791,Headphones,2271.81276794817,5,1,2027-03-25T15:00:00+00:00,Headphones item 6791 priced at 2271.81 with satisfaction 5
+REC-918,6792,Tablets,2261.2696772277104,4,1,2027-03-25T18:00:00+00:00,Tablets item 6792 priced at 2261.27 with satisfaction 4
+REC-919,6793,Smartphones,2873.8857446350275,1,1,2027-03-25T21:00:00+00:00,Smartphones item 6793 priced at 2873.89 with satisfaction 1
+REC-920,6794,Laptops,2712.606266236045,5,1,2027-03-26T00:00:00+00:00,Laptops item 6794 priced at 2712.61 with satisfaction 5
+REC-921,6795,Headphones,2523.8827527304406,3,1,2027-03-26T03:00:00+00:00,Headphones item 6795 priced at 2523.88 with satisfaction 3
+REC-922,6796,Laptops,1376.9653388641934,5,1,2027-03-26T06:00:00+00:00,Laptops item 6796 priced at 1376.97 with satisfaction 5
+REC-923,6797,Laptops,1640.209213705847,5,1,2027-03-26T09:00:00+00:00,Laptops item 6797 priced at 1640.21 with satisfaction 5
+REC-924,6798,Smartphones,405.8048442670731,2,0,2027-03-26T12:00:00+00:00,Smartphones item 6798 priced at 405.8 with satisfaction 2
+REC-925,6799,Laptops,2882.734648989419,4,1,2027-03-26T15:00:00+00:00,Laptops item 6799 priced at 2882.73 with satisfaction 4
+REC-926,6800,Headphones,467.8564993001399,2,1,2027-03-26T18:00:00+00:00,Headphones item 6800 priced at 467.86 with satisfaction 2
+REC-927,6801,Smartphones,2991.7320098258456,2,0,2027-03-26T21:00:00+00:00,Smartphones item 6801 priced at 2991.73 with satisfaction 2
+REC-928,6802,Headphones,2548.988311513206,4,1,2027-03-27T00:00:00+00:00,Headphones item 6802 priced at 2548.99 with satisfaction 4
+REC-929,6803,Smart Watches,1047.475714203341,3,1,2027-03-27T03:00:00+00:00,Smart Watches item 6803 priced at 1047.48 with satisfaction 3
+REC-930,6804,Tablets,994.9794343294784,2,1,2027-03-27T06:00:00+00:00,Tablets item 6804 priced at 994.98 with satisfaction 2
+REC-931,6805,Tablets,1647.2313463435223,5,1,2027-03-27T09:00:00+00:00,Tablets item 6805 priced at 1647.23 with satisfaction 5
+REC-932,6806,Headphones,2591.117759096201,3,0,2027-03-27T12:00:00+00:00,Headphones item 6806 priced at 2591.12 with satisfaction 3
+REC-933,6807,Headphones,579.8661341453569,2,0,2027-03-27T15:00:00+00:00,Headphones item 6807 priced at 579.87 with satisfaction 2
+REC-934,6808,Tablets,600.3446335388195,3,1,2027-03-27T18:00:00+00:00,Tablets item 6808 priced at 600.34 with satisfaction 3
+REC-935,6809,Headphones,1408.725559358786,5,1,2027-03-27T21:00:00+00:00,Headphones item 6809 priced at 1408.73 with satisfaction 5
+REC-936,6810,Laptops,673.5499330594075,3,0,2027-03-28T00:00:00+00:00,Laptops item 6810 priced at 673.55 with satisfaction 3
+REC-937,6811,Smartphones,2090.2348387254624,5,1,2027-03-28T03:00:00+00:00,Smartphones item 6811 priced at 2090.23 with satisfaction 5
+REC-938,6812,Tablets,1581.0178904573086,1,1,2027-03-28T06:00:00+00:00,Tablets item 6812 priced at 1581.02 with satisfaction 1
+REC-939,6813,Smartphones,826.9906171562261,4,1,2027-03-28T09:00:00+00:00,Smartphones item 6813 priced at 826.99 with satisfaction 4
+REC-940,6814,Laptops,1956.4847895427574,1,0,2027-03-28T12:00:00+00:00,Laptops item 6814 priced at 1956.48 with satisfaction 1
+REC-941,6815,Smartphones,2706.6388270186308,5,1,2027-03-28T15:00:00+00:00,Smartphones item 6815 priced at 2706.64 with satisfaction 5
+REC-942,6816,Headphones,2235.5812765608607,5,1,2027-03-28T18:00:00+00:00,Headphones item 6816 priced at 2235.58 with satisfaction 5
+REC-943,6817,Headphones,2201.9181089800213,5,1,2027-03-28T21:00:00+00:00,Headphones item 6817 priced at 2201.92 with satisfaction 5
+REC-944,6818,Headphones,273.0532654810883,5,1,2027-03-29T00:00:00+00:00,Headphones item 6818 priced at 273.05 with satisfaction 5
+REC-945,6819,Laptops,485.49266841501185,3,0,2027-03-29T03:00:00+00:00,Laptops item 6819 priced at 485.49 with satisfaction 3
+REC-946,6820,Laptops,144.07551765492042,3,1,2027-03-29T06:00:00+00:00,Laptops item 6820 priced at 144.08 with satisfaction 3
+REC-947,6821,Smart Watches,626.9698256427432,3,0,2027-03-29T09:00:00+00:00,Smart Watches item 6821 priced at 626.97 with satisfaction 3
+REC-948,6822,Headphones,739.9528155082944,3,0,2027-03-29T12:00:00+00:00,Headphones item 6822 priced at 739.95 with satisfaction 3
+REC-949,6823,Smart Watches,484.7970154367657,4,1,2027-03-29T15:00:00+00:00,Smart Watches item 6823 priced at 484.8 with satisfaction 4
+REC-950,6824,Headphones,2808.69411501279,4,1,2027-03-29T18:00:00+00:00,Headphones item 6824 priced at 2808.69 with satisfaction 4
+REC-951,6825,Smartphones,2108.682440831656,3,1,2027-03-29T21:00:00+00:00,Smartphones item 6825 priced at 2108.68 with satisfaction 3
+REC-952,6826,Smart Watches,1720.5102495054628,2,0,2027-03-30T00:00:00+00:00,Smart Watches item 6826 priced at 1720.51 with satisfaction 2
+REC-953,6827,Laptops,1582.8836218286272,4,1,2027-03-30T03:00:00+00:00,Laptops item 6827 priced at 1582.88 with satisfaction 4
+REC-954,6828,Headphones,1963.2783694752263,3,0,2027-03-30T06:00:00+00:00,Headphones item 6828 priced at 1963.28 with satisfaction 3
+REC-955,6829,Tablets,658.7986782573997,2,0,2027-03-30T09:00:00+00:00,Tablets item 6829 priced at 658.8 with satisfaction 2
+REC-956,6830,Smartphones,2400.057019255318,1,0,2027-03-30T12:00:00+00:00,Smartphones item 6830 priced at 2400.06 with satisfaction 1
+REC-957,6831,Laptops,212.2057520557525,2,0,2027-03-30T15:00:00+00:00,Laptops item 6831 priced at 212.21 with satisfaction 2
+REC-958,6832,Smart Watches,937.6183922490674,3,0,2027-03-30T18:00:00+00:00,Smart Watches item 6832 priced at 937.62 with satisfaction 3
+REC-959,6833,Tablets,1008.3055545188513,4,1,2027-03-30T21:00:00+00:00,Tablets item 6833 priced at 1008.31 with satisfaction 4
+REC-960,6834,Laptops,1121.1641957012152,4,1,2027-03-31T00:00:00+00:00,Laptops item 6834 priced at 1121.16 with satisfaction 4
+REC-961,6835,Smartphones,743.5433622764953,4,0,2027-03-31T03:00:00+00:00,Smartphones item 6835 priced at 743.54 with satisfaction 4
+REC-962,6836,Tablets,2620.361114100248,3,1,2027-03-31T06:00:00+00:00,Tablets item 6836 priced at 2620.36 with satisfaction 3
+REC-963,6837,Smartphones,2992.06670933612,2,1,2027-03-31T09:00:00+00:00,Smartphones item 6837 priced at 2992.07 with satisfaction 2
+REC-964,6838,Smartphones,2596.547871702979,1,0,2027-03-31T12:00:00+00:00,Smartphones item 6838 priced at 2596.55 with satisfaction 1
+REC-965,6839,Smart Watches,931.6420497611332,3,1,2027-03-31T15:00:00+00:00,Smart Watches item 6839 priced at 931.64 with satisfaction 3
+REC-966,6840,Headphones,2328.1462883623544,1,0,2027-03-31T18:00:00+00:00,Headphones item 6840 priced at 2328.15 with satisfaction 1
+REC-967,6841,Tablets,2956.4078204004613,3,0,2027-03-31T21:00:00+00:00,Tablets item 6841 priced at 2956.41 with satisfaction 3
+REC-968,6842,Smartphones,2047.978621518866,3,0,2027-04-01T00:00:00+00:00,Smartphones item 6842 priced at 2047.98 with satisfaction 3
+REC-969,6843,Smart Watches,332.2902363821556,3,0,2027-04-01T03:00:00+00:00,Smart Watches item 6843 priced at 332.29 with satisfaction 3
+REC-970,6844,Smart Watches,109.64700994434799,4,1,2027-04-01T06:00:00+00:00,Smart Watches item 6844 priced at 109.65 with satisfaction 4
+REC-971,6845,Tablets,2940.413813195684,3,0,2027-04-01T09:00:00+00:00,Tablets item 6845 priced at 2940.41 with satisfaction 3
+REC-972,6846,Smart Watches,977.1680823381685,4,0,2027-04-01T12:00:00+00:00,Smart Watches item 6846 priced at 977.17 with satisfaction 4
+REC-973,6847,Tablets,655.9131780832163,1,0,2027-04-01T15:00:00+00:00,Tablets item 6847 priced at 655.91 with satisfaction 1
+REC-974,6848,Laptops,1905.5773354319956,2,0,2027-04-01T18:00:00+00:00,Laptops item 6848 priced at 1905.58 with satisfaction 2
+REC-975,6849,Laptops,789.8305971581202,5,1,2027-04-01T21:00:00+00:00,Laptops item 6849 priced at 789.83 with satisfaction 5
+REC-976,6850,Headphones,1330.7107793258554,2,1,2027-04-02T00:00:00+00:00,Headphones item 6850 priced at 1330.71 with satisfaction 2
+REC-977,6851,Headphones,444.99132437679725,4,1,2027-04-02T03:00:00+00:00,Headphones item 6851 priced at 444.99 with satisfaction 4
+REC-978,6852,Headphones,1504.0727823753075,3,0,2027-04-02T06:00:00+00:00,Headphones item 6852 priced at 1504.07 with satisfaction 3
+REC-979,6853,Headphones,414.7915541771442,4,1,2027-04-02T09:00:00+00:00,Headphones item 6853 priced at 414.79 with satisfaction 4
+REC-980,6854,Headphones,556.9726149512842,2,0,2027-04-02T12:00:00+00:00,Headphones item 6854 priced at 556.97 with satisfaction 2
+REC-981,6855,Smartphones,1602.629358558362,4,1,2027-04-02T15:00:00+00:00,Smartphones item 6855 priced at 1602.63 with satisfaction 4
+REC-982,6856,Tablets,406.9191003302724,2,1,2027-04-02T18:00:00+00:00,Tablets item 6856 priced at 406.92 with satisfaction 2
+REC-983,6857,Tablets,2217.123895596283,2,0,2027-04-02T21:00:00+00:00,Tablets item 6857 priced at 2217.12 with satisfaction 2
+REC-984,6858,Smartphones,2084.2849003303354,5,1,2027-04-03T00:00:00+00:00,Smartphones item 6858 priced at 2084.28 with satisfaction 5
+REC-985,6859,Tablets,391.9863373218214,1,1,2027-04-03T03:00:00+00:00,Tablets item 6859 priced at 391.99 with satisfaction 1
+REC-986,6860,Smart Watches,1925.4267980294865,1,0,2027-04-03T06:00:00+00:00,Smart Watches item 6860 priced at 1925.43 with satisfaction 1
+REC-987,6861,Laptops,2017.603293733022,1,0,2027-04-03T09:00:00+00:00,Laptops item 6861 priced at 2017.6 with satisfaction 1
+REC-988,6862,Headphones,1224.2791769449518,4,1,2027-04-03T12:00:00+00:00,Headphones item 6862 priced at 1224.28 with satisfaction 4
+REC-989,6863,Smart Watches,1841.4018984501474,5,1,2027-04-03T15:00:00+00:00,Smart Watches item 6863 priced at 1841.4 with satisfaction 5
+REC-990,6864,Tablets,802.3882285676802,1,1,2027-04-03T18:00:00+00:00,Tablets item 6864 priced at 802.39 with satisfaction 1
+REC-991,6865,Laptops,1323.423452292431,2,1,2027-04-03T21:00:00+00:00,Laptops item 6865 priced at 1323.42 with satisfaction 2
+REC-992,6866,Headphones,1475.8386005782772,5,1,2027-04-04T00:00:00+00:00,Headphones item 6866 priced at 1475.84 with satisfaction 5
+REC-993,6867,Smart Watches,485.8830500365286,1,0,2027-04-04T03:00:00+00:00,Smart Watches item 6867 priced at 485.88 with satisfaction 1
+REC-994,6868,Headphones,2896.9217334469704,2,1,2027-04-04T06:00:00+00:00,Headphones item 6868 priced at 2896.92 with satisfaction 2
+REC-995,6869,Smart Watches,2906.298446591348,3,1,2027-04-04T09:00:00+00:00,Smart Watches item 6869 priced at 2906.3 with satisfaction 3
+REC-996,6870,Headphones,2405.3687581308336,2,1,2027-04-04T12:00:00+00:00,Headphones item 6870 priced at 2405.37 with satisfaction 2
+REC-997,6871,Smartphones,2369.0001667418715,2,0,2027-04-04T15:00:00+00:00,Smartphones item 6871 priced at 2369.0 with satisfaction 2
+REC-998,6872,Laptops,1931.805793038903,5,1,2027-04-04T18:00:00+00:00,Laptops item 6872 priced at 1931.81 with satisfaction 5
+REC-999,6873,Headphones,1022.7176832979759,1,0,2027-04-04T21:00:00+00:00,Headphones item 6873 priced at 1022.72 with satisfaction 1

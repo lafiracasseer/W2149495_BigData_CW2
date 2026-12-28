@@ -1,0 +1,7 @@
+{
+    "azureFunctions.deploySubpath": "phase2_streaming/function_app",
+    "azureFunctions.projectLanguage": "Custom",
+    "azureFunctions.projectRuntime": "~4",
+    "debug.internalConsoleOptions": "neverOpen",
+    "azureFunctions.projectSubpath": "phase2_streaming/function_app"
+}
