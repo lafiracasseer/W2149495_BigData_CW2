@@ -19,4 +19,4 @@
 3. Run the Phase 1 scripts in phase1_lakehouse/
 
 ## Video demo link
-(to be added)
+https://drive.google.com/file/d/1kDz1IA9AUQAdo3ilFohsU6xCHZHo5Nke/view?usp=sharing 
